@@ -95,3 +95,11 @@ recount them from the record on the day it goes out.
 ## Maps And Charts Of Votes (November 27, 2026)
 - Party is always the color: red is Republican, blue is Democrat, grey is Independent. Never use purple for Yea or Nay; readers take purple to mean agreement between the parties.
 - How to show Yea and Nay on a map is not settled. Full and light shades of the party colors were tried and the owner found them confusing. Show the owner a picture before any vote map goes live.
+
+## Social Slide Layout (approved by the owner, November 30, 2026)
+- Pattern to copy: `social/stock_trading_post_example.py`.
+- Every slide has the same three parts in the same places: a headline at the top, one tinted panel that fills the middle, and a source line with progress dots at the bottom. No text floating in white space between thin lines.
+- Rows inside a panel are all the same height. One idea per slide, about 40 words at most, a bold label over one short line.
+- Icons carry meaning: an X for what is banned, a check for what is allowed, numbers only for steps.
+- The last slide is always "The Website" and "The Email" as two panels, then "Both are at floortherecord.com". Subscribers are the goal.
+- Export for Instagram at double size (2160 by 2700) as PNG. No sharpening and no JPEG.
