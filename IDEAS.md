@@ -48,3 +48,4 @@ Restore point: the branch `before-redesign-2026-11-27` is the site exactly as it
 - Every post and every page should point to the email signup, not only to the site.
 - Money later, and only from sources that cannot make the site look partisan: reader support, clearly labeled non-political sponsors, licensing to local newsrooms, paid alerts for professionals, grants. Never political ads, sponsored content about bills, or selling the list.
 - Starting point: 6 subscribers on November 30, 2026. First target: 1,000.
+- November 30, 2026: a signup box ("Free, Twice A Week", email only) now sits partway down every vote, member, and bill page (`templates/_join.html`). It is hidden for people who are signed in. The ZIP code is asked for afterwards on the account page.

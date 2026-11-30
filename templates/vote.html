@@ -64,6 +64,7 @@
 <span class="small muted">{% if pc.nv %}<a href="#voted-nv" data-open="voted-nv" data-only="{{ pc.code }}" data-only-name="{{ pc.name }}">{{ pc.nv }} did not vote</a>{% else %}Everyone voted{% endif %}{% if pc.present %} · {{ pc.present }} present{% endif %}</span>
 </div>{% endfor %}</div>
 </section>
+{% set join_h = "Get Votes Like This In Your Inbox" %}{% set join_p = "One short email on Monday with what is coming up, and one on Friday with how your own representative and senators voted." %}{% include "_join.html" %}
 
 <section class="stack">
 <div class="stack" style="gap:12px"><h2 class="h2">{% if not breakers %}No one broke with their party{% elif breakers|length == 1 %}One member broke with their party{% else %}{{ breakers|length }} members broke with their party{% endif %}</h2>

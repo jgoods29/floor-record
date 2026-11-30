@@ -1,0 +1,9 @@
+{# A short ask to subscribe, shown partway down a page. Hidden for people who are signed in. Set join_h and join_p before including. #}
+{% if acct_on %}<section class="card fr-join" data-acct-out aria-label="Subscribe to the emails">
+<div class="fr-join-t"><span class="fr-join-k">Free, Twice A Week</span><h2 class="h3">{{ join_h }}</h2><p class="muted">{{ join_p }}</p></div>
+<form class="signup fr-join-f" data-signup novalidate>
+<label class="sr" for="fj-email">Email</label><input class="field" id="fj-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+<button class="btn" type="submit">Subscribe, Free</button>
+<input type="checkbox" name="newsletter" checked hidden>
+<p class="small muted" data-signup-note aria-live="polite">No password. Unsubscribe any time.</p>
+</form></section>{% endif %}
