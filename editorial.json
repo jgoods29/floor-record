@@ -1,5 +1,5 @@
 {
-  "_about": "Wording a person has approved. 'pins' puts votes at the top of the home page for 90 days. 'votes' sets the name, outcome and one-line explanation for a vote, and always wins over AI or automatic wording. 'carried' marks a bill the Senate is using to carry a different, larger package: Senate vote pages on or after 'since' show the note in place of the summary of the original bill, and the bill page shows the note at the top. 'bills' holds a one-sentence and a short summary a person wrote from the bill's text; it replaces the AI summary. 'reviewed' lists bills whose text changed a lot and whose summary a person has checked against the latest text, with the date and what was checked.",
+  "_about": "Wording a person has approved. 'pins' puts votes at the top of the home page for 90 days. 'votes' sets the name, outcome and one-line explanation for a vote, and always wins over AI or automatic wording. 'carried' marks a bill the Senate is using to carry a different, larger package: Senate vote pages on or after 'since' show the note in place of the summary of the original bill, and the bill page shows the note at the top. 'bills' holds a one-sentence and a short summary a person wrote from the bill's text; it replaces the AI summary. 'reviewed' lists bills whose text changed a lot and whose summary a person has checked against the latest text, with the date and what was checked. A 'carried' entry may also hold 'upcoming': one line shown in the Week Ahead email when the House schedules a vote on the Senate's version.",
   "pins": [
     "2026-317",
     "2026-320",
@@ -64,7 +64,8 @@
   "carried": {
     "hr-2347": {
       "since": "2026-11-09",
-      "note": "The Senate used this House tax bill to carry a much larger energy permitting package, the Bipartisan American Affordability and Jobs Act. Senate votes on H.R. 2347 since November 9, 2026 are votes on that package. On November 18, 2026, the Senate replaced the bill's text with the package, and on November 19 it passed the bill, 62 to 33. The package changes permit and environmental review rules for energy projects and power lines, and keeps the original tax bill as its last part. The summary of the original House bill does not describe it."
+      "note": "The Senate used this House tax bill to carry a much larger energy permitting package, the Bipartisan American Affordability and Jobs Act. Senate votes on H.R. 2347 since November 9, 2026 are votes on that package. On November 18, 2026, the Senate replaced the bill's text with the package, and on November 19 it passed the bill, 62 to 33. The package changes permit and environmental review rules for energy projects and power lines, and keeps the original tax bill as its last part. The summary of the original House bill does not describe it.",
+      "upcoming": "The Senate turned this bill into a larger energy permitting package and passed it 62 to 33 on November 19. It changes permit and environmental review rules for energy projects and power lines. If the House agrees, it goes to the President."
     },
     "s-1383": {
       "since": "2026-02-11",
@@ -79,6 +80,10 @@
     "s-1318": {
       "one_sentence": "As changed by the House, this bill would extend a foreign surveillance law to April 30, 2029, add checks on FBI searches for Americans' information, and bar the Federal Reserve from issuing its own digital currency.",
       "short": "The Senate passed this bill as the Fallen Servicemembers Religious Heritage Restoration Act, about grave markers for American-Jewish servicemembers buried overseas. On April 29, 2026 the House replaced all of its text. The new text extends Title VII of the Foreign Intelligence Surveillance Act, which includes Section 702, from April 30, 2026 to April 30, 2029. It requires a monthly civil liberties review of FBI searches for Americans' information, requires an attorney to approve those searches, and sets up to 5 years in prison for FBI employees who knowingly and willfully break the search rules. It also bars the Federal Reserve from issuing, testing or developing a central bank digital currency."
+    },
+    "hr-11142": {
+      "one_sentence": "The bill would bar members of Congress, their spouses, and their dependent children from buying stock in publicly traded companies. They could keep stock they already own, but would have to give public notice at least 7 days before selling it.",
+      "short": "The bill would bar members of Congress, their spouses, and their dependent children from buying stock or other securities of publicly traded companies. It does not require them to sell what they already own. To sell, the member would have to file a public notice at least 7 and no more than 14 days ahead. Broad investment funds, small businesses, and trusts the family does not control are not covered, and automatic dividend reinvestment is allowed. A violation would cost $2,000 or 10 percent of the trade's value, whichever is greater, plus any net gain, and could not be paid from office or campaign funds. The rules would take effect 180 days after the bill becomes law. Written from the bill as introduced on November 24, 2026."
     }
   },
   "reviewed": {

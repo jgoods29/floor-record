@@ -335,7 +335,7 @@ FLOOR_HOW = {
 }
 
 
-def upcoming_weeks(raw, votes, bills, measures, topic_keys, today, congress_base, local=None):
+def upcoming_weeks(raw, votes, bills, measures, topic_keys, today, congress_base, local=None, carried=None):
     """The House's posted schedule, minus anything already voted on that week."""
     last_vote = {}
     for v in votes:
@@ -366,12 +366,19 @@ def upcoming_weeks(raw, votes, bills, measures, topic_keys, today, congress_base
                 url, outside = f"{congress_base}{CONGRESS_PATH[kind]}/{number}", True
             else:
                 url, outside = it.get("doc", ""), True
+            # A Senate amendment to a House bill the Senate used to carry a bigger package: a person wrote
+            # a line for it (editorial 'carried'), so link to our own page and use that line, never the old bill's summary.
+            base = re.match(r"senate amendment to (h\.\s?r\.|s\.)\s?(\d+)$", it.get("label", "").strip(), re.I)
+            base = ("hr-" if base.group(1).lower().startswith("h") else "s-") + base.group(2) if base else ""
+            plain = ((carried or {}).get(base) or {}).get("upcoming", "") if not slug else ""
+            if plain and base in measures:
+                url, outside = f"bills/{base}/", False
             track = measures[slug]["track"] if slug in measures else local[slug]["track"] if slug in (local or ()) else bill_track(slug.rsplit("-", 1)[0], rec, scheduled=True) if slug else None
             label, note = FLOOR_HOW[it.get("how", "other")]
             items.append({"name": title_case(title) or it.get("label", ""), "label": it.get("label", ""), "url": url,
                           "outside": outside, "how": it.get("how", "other"), "how_label": label, "how_note": note,
                           "topic": topic, "topic_key": topic_key(topic) if topic and topic_key(topic) in topic_keys else "",
-                          "doc": it.get("doc", ""), "track": track, "slug": slug})
+                          "doc": it.get("doc", ""), "track": track, "slug": slug, "plain": plain})
         items.sort(key=lambda i: ("rule", "fast", "other").index(i["how"]))
         weeks.append({"week": w["week"], "updated": w.get("updated", ""), "items": items, "done": done,
                       "current": start.isoformat() <= today})
@@ -652,7 +659,7 @@ def main():
         topic_pages("senate/", SENATE, svotes)
     congress_root = f"https://www.congress.gov/bill/{ordinal(cfg['congress'])}-congress/"
     weeks = upcoming_weeks(read_json(DATA / "upcoming.json", {}), votes, bills, measures,
-                           {t["key"] for t in all_topics}, today, congress_root, local=ahead)
+                           {t["key"] for t in all_topics}, today, congress_root, local=ahead, carried=editorial.get("carried"))
     for w in weeks:
         for i in w["items"]:
             if i["slug"] in ahead:
@@ -754,7 +761,7 @@ def main():
                  if v["date"] > week_from and v["kind"] == "standard" and not v["info"]["routine"]],
         "upcoming": [{"name": i["name"], "label": i["label"], "how": i["how_label"], "topic": i["topic"], "week": "this week" if w["current"] else "next week",
                       "url": i.get("url") or "upcoming/", "outside": bool(i.get("outside")),
-                      "plain": (summaries.get(i.get("slug") or "") or {}).get("one_sentence", "")}
+                      "plain": i.get("plain") or (summaries.get(i.get("slug") or "") or {}).get("one_sentence", "")}
                      for w in weeks for i in w["items"]]})
     if shared["acct_on"]:
         render("account/index.html", "account.html", 1, section="account", mytopics=[[t["key"], t["name"]] for t in all_topics])
