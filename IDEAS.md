@@ -41,3 +41,10 @@ Restore point: the branch `before-redesign-2026-11-27` is the site exactly as it
 - The owner found the new vote page map too confusing (first purple for Yea, then full and light party colors for Yea and Nay). The whole site, home page included, was put back to the version from before the redesign.
 - The redesign is saved, not lost: branch `redesign-2026-11-27-paused`. To bring it back: `git checkout redesign-2026-11-27-paused -- templates static floorrecord/build.py` and push.
 - Before trying again: show the owner a picture first and get a yes. The map's colors need a clearer idea. People expect red and blue, and one glance must tell them who voted Yea and who voted Nay.
+
+## Direction (decided by the owner, November 30, 2026)
+- The goal for now is reach, measured by one number: email subscribers. Money comes later.
+- The moat is trust plus an audience we own: a record of being right, the email list, the "your three members" personal angle, and plain-English summaries.
+- Every post and every page should point to the email signup, not only to the site.
+- Money later, and only from sources that cannot make the site look partisan: reader support, clearly labeled non-political sponsors, licensing to local newsrooms, paid alerts for professionals, grants. Never political ads, sponsored content about bills, or selling the list.
+- Starting point: 6 subscribers on November 30, 2026. First target: 1,000.
