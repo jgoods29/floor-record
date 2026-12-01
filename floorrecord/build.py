@@ -834,6 +834,10 @@ def main():
             picks.append(v); per[v["chamber"]] += 1
     brief = {"picks": picks, "total": len(wk), "from": (date.fromisoformat(week_from) + timedelta(days=1)).isoformat(), "to": max(v["date"] for v in votes + svotes),
              "coming": (coming["items"][:3] if coming else [])}
+    # the week in three numbers, counted from the same list of votes: how many, how many were close, and how many
+    # different members voted against the side most of their own party took at least once
+    brief["numbers"] = {"votes": len(wk), "closest": min(wk, key=lambda v: v["margin"]) if wk else None,
+                        "crossed": len({b for v in wk for b in v["breakers"]})}
     # "How would you vote?": this week's final votes on bills that have a reviewed, neutrally worded question, closest first
     asks = read_json(DATA / "questions.json", {})
     play = [{"id": v["id"], "pre": v["pre"], "chamber": v["chamber"], "date": nicedate(v["date"]), "name": v["info"]["name"], "ask": asks[v["id"]],

@@ -801,3 +801,21 @@ a.card > .tags { min-height: 26px; align-items: center; }
 .hm-topics { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 8px 10px; }
 .hm-topics .label { margin: 0 4px 0 0; } .hm-topics .pilllink { min-height: 38px; padding: 6px 16px; font-size: 15px; }
 @media (max-width: 820px) { .hm-tgrid { grid-template-columns: 1fr; } .hm-trend { margin-top: -8px; } }
+
+/* home page: how did yours vote, the week in three numbers, coming up (December 2026) */
+.hm-k { font-size: 12px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: var(--purple); }
+.hm-yours { display: flex; flex-direction: column; gap: 20px; padding: 32px; border: 1.5px solid #D9CCFA; background: linear-gradient(180deg, #FAF8FF, #fff); }
+.hm-yours-top { display: grid; grid-template-columns: 1fr auto; gap: 20px 32px; align-items: end; }
+.hm-yours-form { display: flex; gap: 10px; } .hm-yours-form .field { width: 170px; min-height: 52px; font-size: 18px; } .hm-yours-form .btn { min-height: 52px; white-space: nowrap; }
+.hm-onevote { display: grid; grid-template-columns: 1fr auto; gap: 4px 20px; align-items: center; padding: 16px 20px; border-radius: 16px; background: #fff; border: 1px solid var(--line); text-decoration: none; }
+.hm-onevote:hover { border-color: var(--accent); } .hm-onevote .hm-k { grid-column: 1 / -1; color: var(--muted); }
+.hm-onevote-n { font-family: var(--display); font-weight: 700; font-size: 20px; line-height: 1.2; color: var(--ink); }
+.hm-onevote-r { font-size: 16px; color: var(--text-2); white-space: nowrap; } .hm-onevote-r b { color: var(--ink); }
+.hm-nums, .hm-next { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.hm-num { display: flex; flex-direction: column; gap: 6px; padding: 24px; border-radius: 20px; background: #F5F2FC; text-decoration: none; }
+.hm-num:hover { background: #EDE7FB; }
+.hm-num b { font-family: var(--display); font-weight: 700; font-size: 72px; line-height: 1; letter-spacing: -.03em; color: var(--purple); }
+.hm-num span { font-family: var(--display); font-weight: 700; font-size: 18px; line-height: 1.2; color: var(--ink); }
+@media (max-width: 820px) { .hm-yours { padding: 20px; } .hm-yours-top { grid-template-columns: 1fr; } .hm-yours-form .field { flex: 1; width: auto; } .hm-nums, .hm-next { grid-template-columns: 1fr; } .hm-num { flex-direction: row; align-items: center; gap: 16px; padding: 18px 20px; } .hm-num b { font-size: 52px; min-width: 76px; } .hm-onevote { grid-template-columns: 1fr; } }
+.hm-yours-top > * { min-width: 0; } .hm-yours-form .field { min-width: 0; }
+@media (max-width: 820px) { .hm-yours-form .field { width: 100%; } }
