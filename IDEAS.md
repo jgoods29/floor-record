@@ -49,3 +49,9 @@ Restore point: the branch `before-redesign-2026-11-27` is the site exactly as it
 - Money later, and only from sources that cannot make the site look partisan: reader support, clearly labeled non-political sponsors, licensing to local newsrooms, paid alerts for professionals, grants. Never political ads, sponsored content about bills, or selling the list.
 - Starting point: 6 subscribers on November 30, 2026. First target: 1,000.
 - November 30, 2026: a signup box ("Free, Twice A Week", email only) now sits partway down every vote, member, and bill page (`templates/_join.html`). It is hidden for people who are signed in. The ZIP code is asked for afterwards on the account page.
+
+### Site workspace canvas (December 1, 2026)
+- The owner has a design canvas called "Floor The Record: Site Workspace" (https://claude.ai/artifact/LFpckWWLtZz3SxLWnnX5mc) holding copies of the live home page (computer and phone), a vote page, a member page, and a bill page. Every piece can be clicked and changed there.
+- The canvas does not change the live site. When the owner says "apply my canvas changes", read the changed artboard, compare it with the live page, and make the same change in `templates/` and `static/style.css`. Show a picture first for anything that is a judgment call.
+- To refresh the canvas after the site changes: build the site, serve it on port 8765, and run `tools/site_to_canvas.py`. It writes each page with its styles written onto every element.
+- Home page changes made the same day: the Congress bar lost its first sentence, the headline sits on one line on a computer, the search box hint reads "Search: name, bill, topic, ZIP code, state", and Trending is a labeled grid of cards with a row of topics under it. "Congress In 30 Seconds" is to be replaced; ideas were offered and the owner has not picked one yet.
