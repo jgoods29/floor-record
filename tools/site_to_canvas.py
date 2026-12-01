@@ -99,6 +99,8 @@ async def main(jobs):
             await pg.close()
         await b.close()
     json.dump(res, open("/home/claude/sitecanvas-tools/sizes.json", "w"), indent=1); print(json.dumps(res, indent=1))
-JOBS = [("Main", "Home Page", "", 1280), ("HomePhone", "Home Page On A Phone", "", 390), ("Vote", "A Vote Page", "votes/2026-317/", 1280),
-        ("Member", "A Member Page", "members/J000289/", 1280), ("Bill", "A Bill Page", "bills/hr-11142/", 1280)]
+import sys
+ALL = [("Main", "Home Page", "", 1280), ("HomePhone", "Home Page On A Phone", "", 390), ("Vote", "A Vote Page", "votes/2026-317/", 1280),
+       ("Member", "A Member Page", "members/J000289/", 1280), ("Bill", "A Bill Page", "bills/hr-11142/", 1280)]
+JOBS = [j for j in ALL if not sys.argv[1:] or j[0] in sys.argv[1:]]
 asyncio.run(main(JOBS))
