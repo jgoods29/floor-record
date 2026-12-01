@@ -478,6 +478,12 @@
   "one_sentence": "The bill would require the Small Business Administration to issue an annual report on fee-based agents who help businesses apply for its 7(a) loans.",
   "short": "The bill concerns 7(a) loan agents, who charge fees to refer small business borrowers to and help them apply for loans under the SBA's 7(a) Program. Under the bill, the SBA would submit an annual report covering the number and types of these agents, the number of fraudulent loans involving agent assistance, and the purchase rate of such loans. The report would also include the number and total dollar value of referral fees paid to agents."
  },
+ "hr-185": {
+  "basis": "summary",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "The Responsible Legislating Act would change several federal programs, including retirement accounts, penalties for certain sex offenses, foreign investment reviews, and appropriations.",
+  "short": "The bill would raise the maximum amount that can be contributed to a Roth IRA to include certain SIMPLE IRA or SEP plan contributions, subject to limits. It would add up to five years of additional prison time for certain interstate human trafficking or sexual coercion offenses occurring in school zones or related areas. It would also require reports on foreign investment in semiconductor manufacturing and a Federal Maritime Commission evaluation of foreign ownership of marine terminals at the 15 largest U.S. container ports, along with additional appropriations for several federal departments."
+ },
  "hr-186": {
   "model": "claude-haiku-5-5",
   "one_sentence": "This bill would require the authorized national monument honoring Medal of Honor recipients to be placed within the Reserve, the central cross-axis of the National Mall in Washington, D.C.",
