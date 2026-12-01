@@ -103,3 +103,6 @@ recount them from the record on the day it goes out.
 - Icons carry meaning: an X for what is banned, a check for what is allowed, numbers only for steps.
 - The last slide is always "The Website" and "The Email" as two panels, then "Both are at floortherecord.com". Subscribers are the goal.
 - Export for Instagram at double size (2160 by 2700) as PNG. No sharpening and no JPEG.
+
+## Before A New Feature Covers Every Bill (December 1, 2026)
+- Build it, then survey the result across all bills before showing the owner: count the headlines it produces, list every bill it makes a strong claim about (for example "Renamed"), and read a sample against the texts. The bill timeline's first build made three kinds of false claim that only the survey caught.
