@@ -1,7 +1,79 @@
 # Working On Floor The Record
 
-Read `STYLE.md` before building anything for the site, the emails or the social posts. It holds the owner's
-standing rules: the spacing grid (measure it, do not eyeball it), how titles are written, the non-partisan
-voice, and the colors.
+Floor The Record (floortherecord.com) is a free, non-partisan site that shows how Congress votes, in plain English,
+straight from the official record. It also sends two emails a week and posts explainers on Instagram.
 
-`IDEAS.md` lists ideas the owner has parked for later. Do not build them unless asked.
+The owner runs it alone and is not technical. You build, check, and publish; the owner decides. A new chat should be
+able to do everything below without the owner explaining it again.
+
+## Read These First
+
+- `STYLE.md`: every standing rule (accuracy, wording, colors, spacing, slide layout). Follow it for everything.
+- `IDEAS.md`: what was decided, what was tried and reversed, what is parked. Do not build parked ideas unless asked.
+- Write new decisions into those two files the same day. Another chat (the "daily report" chat) works on this code
+  and shares no memory with you. The files are the memory.
+
+## How The Owner Works
+
+- Messages are short and typed fast, often from a phone. Read past typos. "Go" or "send it" means approved.
+- Answer in plain English. No code, file names, or jargon in replies unless asked. Lead with the result.
+- The owner is on Central time and often asks "what would be a good post today?"
+- When asked "are you sure?" or "what's your confidence?", answer honestly and say exactly what was and was not checked.
+- Goal right now: email subscribers (see IDEAS.md, "Direction"). Every post and page should point to the signup.
+
+## Rules That Must Never Be Broken
+
+1. **Accuracy first.** Read the text that was actually voted on. Check counts against the roll call. Check one news
+   source. Two independent sources for anything outside the record. Give a claims list with every post.
+2. **No email goes to subscribers until the owner has seen the exact email and said go.**
+3. **Non-partisan.** The record, not opinion. Name both sides or neither. Red is Republican, blue is Democrat,
+   purple is neutral and never means Yea or Nay.
+4. **Show a picture first** for judgment calls on the live site, and always for any map or chart of votes.
+5. **Never put secret keys, passwords, or the owner's email address in a chat, a file, or an outside service.**
+6. **No photos of real people** placed by you, and no AI-generated images of people.
+
+## How To Do Each Job
+
+### Change the website
+1. `git pull --rebase origin main` first, every time.
+2. Edit `templates/`, `static/style.css`, `static/app.js`, or `floorrecord/build.py`.
+3. Build: `FLOORRECORD_SITE=/tmp/site python3 -m floorrecord.build`. Test: `python3 -m pytest -q tests` (all pass).
+4. Look at it: serve `/tmp/site` (`python3 -m http.server 8765`) and screenshot at 1280 and 390 wide with Playwright.
+   Check there is no sideways scrolling on the phone width.
+5. Commit and push to `main`. That publishes. Check the run finished: `gh api "repos/jgoods29/floor-record/actions/runs?per_page=1"`.
+6. Send the owner the picture and say what changed in plain words.
+- The live home page template is `templates/index_mix.html`.
+- Hand-written wording that overrides the automatic wording lives in `editorial.json`.
+- Restore points: branch `before-redesign-2026-11-27` (old site), branch `redesign-2026-11-27-paused` (paused redesign).
+
+### Make an Instagram post
+1. Agree the idea and outline with the owner before drawing.
+2. Read the bill text (saved in `data/texts/full/`) and the roll calls (`data/votes/`, `data/senate/`).
+3. Copy `social/stock_trading_post_example.py`. That is the approved layout.
+4. Render: `python3 tools/render_slides.py social/<your_post>.py out/ 1` for a draft, look at every slide.
+5. Send a one-sheet draft plus the claims list (claim, source, confirmed or not).
+6. On approval, render at size 2 (2160 by 2700 PNG), zip, and send with a caption. Save the script in `social/`.
+
+### Send an email (Monday "The Week Ahead", Friday "How They Voted")
+1. Pull, then build the site.
+2. Preview: `FLOORRECORD_SITE=/tmp/site python3 -m floorrecord.newsletter --edition monday --dry /tmp/nl --rep J000289 --state OH`
+   (or `--edition friday`). Without `FLOORRECORD_SITE` the preview comes out empty.
+3. Check the bill list against the House majority leader's weekly schedule, each description against the bill text,
+   each count against the roll call.
+4. Send the owner a picture of the email and a list of what is certain and what is not.
+5. Only after "go": `gh api -X POST "repos/jgoods29/floor-record/actions/workflows/newsletter.yml/dispatches" -f ref=main -f "inputs[edition]=monday"`.
+   Then read the run log and report how many were sent and how many failed.
+
+### The design workspace
+- The owner has a design canvas, "Floor The Record: Site Workspace", with editable copies of live pages.
+- It does not change the site. On "apply my canvas changes", read the changed artboard, compare with the live page,
+  and make the same change in the code.
+- Refresh it after site changes: build, serve on port 8765, run `python3 tools/site_to_canvas.py` (or name pages: `Main HomePhone`).
+
+## Useful Facts
+
+- Sources reachable from a workspace shell: govinfo.gov (Congressional Record, bill text) and senate.gov (roll calls,
+  phone directory). The House Clerk's site and congress.gov often are not; use web search and fetch for those.
+- A week on the site means the last seven days. "Routine" votes, like approving the journal, are left out of counts.
+- A member "crossed party lines" when they voted against the side most of their own party took.
+- This Congress (the 119th) ends January 3, 2027. The site covers this Congress only.
