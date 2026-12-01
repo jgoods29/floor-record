@@ -37,7 +37,7 @@
 </div>{% endif %}
 </div>
 </header>
-<div class="termbar"><div class="wrap"><span><strong>{{ term.name }}</strong> · January 3, {{ term.start }} to January 3, {{ term.end }}</span><span class="termnote">Everything here covers this Congress only. The newly elected {{ term.next }} takes over on January 3, {{ term.end }}.</span></div></div>
+<div class="termbar"><div class="wrap"><span><strong>{{ term.name }}</strong> · January 3, {{ term.start }} to January 3, {{ term.end }}</span><span class="termnote">The newly elected {{ term.next }} takes over on January 3, {{ term.end }}.</span></div></div>
 <main>
 {% block main %}{% endblock %}
 {% if act is defined %}{% import "_m.html" as act_m %}<div class="wrap actwrap">{{ act_m.reach(root, reach_states, state_names, act.topic, act.key) }}</div>{% endif %}

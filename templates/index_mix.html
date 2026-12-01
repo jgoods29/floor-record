@@ -3,25 +3,27 @@
 <div class="wrap home homemix">
 
 <section class="center">
-<h1 class="h1">See how your representative <span class="hl">actually</span> votes</h1>
-<p class="lede point">They work for you. Here's what they've been doing.</p>
-<p class="lede" style="font-size:18px;margin-top:-8px">Every vote in Congress, explained in plain English and taken straight from the official record.</p>
+<h1 class="h1 hm-h1">See how your representative <span class="hl">actually</span> votes</h1>
+<p class="lede point hm-sub">They work for you. Here's what they've been doing.</p>
+<p class="lede hm-sub2">Every vote in Congress, explained in plain English and taken straight from the official record.</p>
 <div class="search big" data-search>
 <label class="sr" for="home-search">Search for your ZIP code, a member, a state, a bill or a topic</label>
-<input id="home-search" type="search" placeholder="ZIP code, name, state, bill or topic" autocomplete="off">
+<input id="home-search" type="search" placeholder="Search: name, bill, topic, ZIP code, state" autocomplete="off">
 <div class="results" role="listbox" aria-label="Search results"></div>
 </div>
 <p class="tries"><span class="muted">Try</span>{% for word in examples %}<button type="button" class="linkish" data-example="{{ word }}">{{ word }}</button>{% endfor %}</p>
 <a class="pilllink newhere" href="{{ root }}{{ c }}start/"><b>New to all this?</b> Start Here: Congress in Two Minutes<span aria-hidden="true">→</span></a>
 </section>
 
-{% if featured or trending or matchups or news %}<section class="trendrow" aria-labelledby="trending-h">
+{% if featured or trending or matchups or news %}<section class="hm-trend" aria-labelledby="trending-h">
 <h2 class="label" id="trending-h">Trending</h2>
-{% for x in matchups %}<a class="pilllink news" href="{{ root }}matchups/{{ x.slug }}/"><em>In the news</em>{{ x.label }}</a>{% endfor %}
-{% for n in news %}<a class="pilllink news" href="{{ root }}{{ n.v.pre }}votes/{{ n.v.id }}/"><em>In the news</em>{{ n.label }}</a>{% endfor %}
-{% for v in featured[:3] %}<a class="pilllink hot" href="{{ root }}{{ v.pre }}votes/{{ v.id }}/"><i aria-hidden="true"></i>{{ v.f_name }}: {{ v.info.outcome }}</a>{% endfor %}
-{% for t in trending[:4] %}<a class="pilllink" href="{{ root }}topics/{{ t.key }}/">{{ t.name }}</a>{% endfor %}
-<a class="small" href="{{ root }}topics/">All topics</a>
+{% set cards = namespace(n=0) %}
+<div class="hm-tgrid">
+{% for x in matchups %}{% if cards.n < 6 %}<a class="hm-tcard" href="{{ root }}matchups/{{ x.slug }}/"><span class="hm-tk news">In The News</span><span class="hm-tt">{{ x.label }}</span></a>{% set cards.n = cards.n + 1 %}{% endif %}{% endfor %}
+{% for n in news %}{% if cards.n < 6 %}<a class="hm-tcard" href="{{ root }}{{ n.v.pre }}votes/{{ n.v.id }}/"><span class="hm-tk news">In The News</span><span class="hm-tt">{{ n.label }}</span></a>{% set cards.n = cards.n + 1 %}{% endif %}{% endfor %}
+{% for v in featured[:3] %}{% if cards.n < 6 %}<a class="hm-tcard" href="{{ root }}{{ v.pre }}votes/{{ v.id }}/"><span class="hm-tk">{{ v.chamber }} Vote · {{ v.info.outcome }}</span><span class="hm-tt">{{ v.f_name }}</span></a>{% set cards.n = cards.n + 1 %}{% endif %}{% endfor %}
+</div>
+{% if trending %}<div class="hm-topics"><span class="label">Topics</span>{% for t in trending[:4] %}<a class="pilllink" href="{{ root }}topics/{{ t.key }}/">{{ t.name }}</a>{% endfor %}<a class="pilllink" href="{{ root }}topics/">All Topics</a></div>{% endif %}
 </section>{% endif %}
 
 <section class="stack" aria-labelledby="thirty-h" style="gap:20px">
