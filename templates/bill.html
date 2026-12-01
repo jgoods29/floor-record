@@ -16,6 +16,7 @@
 {% if b.title != b.name %}<p class="fine" style="font-size:14px;max-width:760px">Official title: {{ b.title }}</p>{% endif %}
 </div>
 
+{% include "_changes.html" %}
 <div class="row" style="align-items:flex-start;gap:32px">
 <div class="stack" style="flex:999 1 560px;min-width:0">
 {% if note %}<section class="card stack" style="gap:12px"><h2 class="label">Good to know</h2><p style="max-width:680px">{{ note }}</p></section>{% endif %}

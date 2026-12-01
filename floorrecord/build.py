@@ -16,6 +16,7 @@ from .explain import apply_wording, short_name, title_case
 from .ingest import BILL_LABELS, bill_label, bill_slug, load_votes
 from .senate import load_senate_votes
 from .stats import PARTY_NAMES, compute, pick_featured
+from .changes import bill_changes
 
 STATES = {
     "AL": "Alabama", "AK": "Alaska", "AZ": "Arizona", "AR": "Arkansas", "CA": "California", "CO": "Colorado",
@@ -585,6 +586,7 @@ def main():
         m["topic"] = " · ".join(m["allvotes"][0]["topics"]) if m["allvotes"] else topic_name(m["rec"].get("policy_area", ""))
         m["kind_name"], m["kind_note"] = KIND_NAMES[m["kind"]]
         m["track"] = bill_track(m["kind"], m["rec"], m["votes"], scheduled=scheduled, svotes=m["svotes"], changed=m["slug"] in (editorial.get("carried") or {}))
+        m["changes"] = bill_changes(m, editorial)
         # ---- what the Bills page can be filtered by: where it stands, who introduced it, where it started
         steps = m["track"]["steps"]
         now = next((st["label"] for st in steps if st["state"] == "now"), "")

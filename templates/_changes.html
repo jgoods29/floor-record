@@ -1,0 +1,17 @@
+{# How a bill changed from stop to stop. Built in floorrecord/changes.py from the saved official texts. #}
+{% if b.changes %}<section class="card bt" aria-labelledby="bt-h">
+<div class="bt-head"><span class="bt-k">How It Changed Along The Way</span><h2 class="h2" id="bt-h">{{ b.changes.headline }}</h2><p class="muted">Each stop shows what it was called, how long it was, and what was added. Sizes come from the official text at each step.</p></div>
+<ol class="bt-list">{% for s in b.changes.stops %}
+<li class="bt-stop{% if s.major %} bt-major{% endif %}"><div class="bt-rail"><span class="bt-dot">{{ loop.index }}</span></div><div class="bt-body">
+<div class="bt-when">{% if s.when %}{{ s.when }} · {% endif %}{{ s.label }}{% if s.vote %}, {{ s.vote.totals.yea }} To {{ s.vote.totals.nay }}{% endif %}</div>
+{% if s.name %}<div class="bt-name">{% if s.renamed %}<span class="bt-tag">Renamed</span>{% endif %}{{ s.name }}</div>{% endif %}
+{% if s.words %}<div class="bt-size"><span class="bt-bar" aria-hidden="true"><i style="width:{{ s.bar }}%"></i></span><span class="bt-words"><b>About {{ s.about }} words</b>{% if s.note %} · {{ s.note }}{% endif %}</span></div>{% endif %}
+{% if s.what %}<p class="bt-what">{{ s.what }}</p>{% endif %}
+{% if s.added %}<div class="bt-added"><span class="bt-addk">Added</span>{% for a in s.added %}<span class="bt-chip">{{ a }}</span>{% endfor %}{% if s.more %}<span class="bt-chip">And {{ s.more }} More</span>{% endif %}</div>{% endif %}
+{% if s.kept %}<div class="bt-added"><span class="bt-addk keep">Kept</span>{% for a in s.kept %}<span class="bt-chip keep">{{ a }}</span>{% endfor %}</div>{% endif %}
+<div class="bt-links">{% if s.vote %}<a class="small strong" href="{{ root }}{{ s.vote.pre }}votes/{{ s.vote.id }}/">See who voted how</a>{% endif %}<a class="small" href="{{ s.url }}" rel="noopener">Read this version</a></div>
+</div></li>{% endfor %}
+{% if b.changes.now %}<li class="bt-stop bt-next"><div class="bt-rail"><span class="bt-dot" aria-hidden="true"></span></div><div class="bt-body"><div class="bt-when">Where It Stands Now</div><p class="bt-what">{{ b.changes.now }}</p></div></li>{% endif %}
+</ol>
+<p class="small muted" style="margin:0">Source: the text of each version from the Government Publishing Office. Word counts include the formal opening lines of each version. Changes made in committee between these stops are not shown separately.</p>
+</section>{% endif %}
