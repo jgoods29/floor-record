@@ -3671,6 +3671,18 @@
   "plain": "The House passed the AI for Main Street Act by 395 to 14. The bill would require Small Business Development Centers to help small businesses evaluate artificial intelligence, including sharing best practices for using it and guidance on using it to plan for unexpected circumstances.",
   "v": 2
  },
+ "2026-330": {
+  "model": "claude-haiku-5-5",
+  "name": "Procedural Vote on a Tax Exclusion for Certain Damages",
+  "plain": "The House voted 214 to 211 to end debate and move toward a final vote on a Senate change to a bill about excluding certain damages from taxable income. This vote was procedural and was not a vote on the measure itself.",
+  "v": 2
+ },
+ "2026-331": {
+  "model": "claude-haiku-5-5",
+  "name": "Debate Rules for a Tax Exclusion Bill",
+  "plain": "The House voted 213 to 210 to approve the rules for debating changes the Senate made to a bill excluding certain damages from taxable income, received for sexual acts or sexual contact. This was a procedural step that sets how debate will proceed, not a vote on the bill itself.",
+  "v": 2
+ },
  "2026-34": {
   "model": "claude-haiku-5-5",
   "name": "Rule Package on Pregnancy Centers, Campus Pregnancy Info, and Minnesota Land",
