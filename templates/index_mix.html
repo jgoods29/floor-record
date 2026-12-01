@@ -33,6 +33,7 @@
 </div>
 <div data-brief-out></div>
 {% if brief.picks %}{% set v = brief.picks[0] %}<a class="hm-onevote" href="{{ root }}{{ v.pre }}votes/{{ v.id }}/"><span class="hm-k">One Vote From This Week · {{ v.chamber }}</span><span class="hm-onevote-n">{{ v.briefname }}</span><span class="hm-onevote-r"><b>{{ v.info.outcome }}</b> {{ v.totals.yea }} to {{ v.totals.nay }}</span></a>{% endif %}
+{% if acct_on %}<p class="hm-yours-mail" data-acct-out><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.500"/><path d="M3.500 7l8.500 6 8.500-6"/></svg><span>Want this every week without looking it up? <a href="{{ root }}account/">Get it by email, free, twice a week</a></span></p>{% endif %}
 </section>
 
 {% if brief.numbers.votes %}<section class="stack" aria-labelledby="nums-h" style="gap:16px">
