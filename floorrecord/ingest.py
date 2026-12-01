@@ -175,6 +175,12 @@ def ingest_house(years, log=print):
                 misses += 1
                 roll += 1
                 continue
+            except RuntimeError as err:
+                # The Clerk's site is having trouble (on December 1, 2026 it answered a roll call that does not
+                # exist yet with a server error instead of "not found"). Do not stop the whole update and the
+                # publishing of the site over it: say so, keep what we have, and look again on the next run.
+                log(f"  ! Could not check {year} roll {roll} ({err}). Will look again on the next run.")
+                break
             misses = 0
             write_json(folder / f"{roll:04d}.json", vote)
             if not vote["tally_matches"]:
