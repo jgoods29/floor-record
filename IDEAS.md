@@ -108,4 +108,4 @@ Restore point: the branch `before-redesign-2026-11-27` is the site exactly as it
 - The owner chose to keep the dark "blacked out" redaction slide as slide 1 ("I liked the first slide from yesterday with the redactions"), with slides 2 to 8 in the new look. Still open: whether every new post uses this look.
 
 - Epstein post, first slide wording chosen by the owner on December 2: "The House Voted 419 To 4 To Let Victims Sue Over The Epstein Files." True to the text: victims are one of three groups the bill lets sue (slide 2 names all three).
-- Instagram sharpness is being tested: exact size (1080 by 1350) against double size. Posts are exported both ways until the owner reports which looks better. See "sharpness-test" in the chat of December 2.
+- Instagram sharpness was tested on December 2, 2026: the same slide at exact size (1080 by 1350) PNG, exact size JPEG, and double size (2160 by 2700) PNG. The owner found double size looked best. Double-size PNG stays the standard. Do not switch to exact size on the advice of online guides; it was tried.
