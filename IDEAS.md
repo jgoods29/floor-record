@@ -101,3 +101,8 @@ Restore point: the branch `before-redesign-2026-11-27` is the site exactly as it
 - The owner approved all 17 drafts ("go"). They are in `editorial.json` under `votes`; the working copy is `drafts/held_votes_2026-12-02.json`. No votes are on hold now.
 - Each was written from the text voted on, with the count checked against the roll call and one outside source. Limits told to the owner: the two defense bills and four other long bills were read by contents and key sections, not every line; the EARLY Act count (394 to 6) rests on the roll call alone; "it went to the Senate" lines were not followed up for later action.
 - Found along the way: the House-passed 2027 defense bill carries the SAVE America Act as Division E; H.R. 1834 was turned into the health insurance tax credit extension; H.R. 6500 was an Africa trade bill before the Senate made it the stopgap funding bill.
+
+## Social Slides In The New Look (December 2, 2026)
+
+- `social/epstein_vote_newlook.py` draws the Epstein vote post in the same bold look as the new site: white pages, giant navy numbers, purple labels, pale tiles, and the green "In The News" outline on the first slide. Same checked facts as the earlier Epstein post. `tools/render_slides.py` now loads the heavier font weights it needs.
+- Waiting on the owner: whether this light first slide replaces the dark "blacked out" first slide they chose earlier, and whether new posts use this look from now on.

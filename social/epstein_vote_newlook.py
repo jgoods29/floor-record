@@ -1,0 +1,93 @@
+"""Epstein Files Transparency Act II: House roll call 333, December 1, 2026, passed 419 to 4.
+Every claim is from the House-passed text of H.R. 185 (data/texts/full/hr-185.eh.txt.gz) and the roll call. Same facts as
+epstein_vote_post_example.py. This one is drawn in the December 2026 "bold and clean" look that matches the new site:
+white pages, giant navy numbers, purple labels, pale tiles, and the thin green "In The News" outline on the first slide.
+Render: python3 tools/render_slides.py social/epstein_vote_newlook.py out/ 2"""
+INK, PURPLE, MUTED, TINT, PT, LINE, RED, BLUE, GREEN = '#0B1020', '#6D28D9', '#4B5368', '#F4F6FB', '#F5F2FC', '#E3E7F1', '#D61F45', '#2347F5', '#2EE86F'
+M, N = 64, 8
+CSS = f'''<style>
+.pg{{width:1080px;height:1350px;box-sizing:border-box;background:#fff;color:{INK};font-family:Inter,sans-serif;font-weight:500;display:flex;flex-direction:column;padding:{M}px;gap:34px}}
+.top{{display:flex;align-items:center;justify-content:space-between;flex:none}}
+.brand{{display:flex;align-items:center;gap:14px;font-family:'Inter Tight';font-weight:800;font-size:34px;letter-spacing:-.02em;line-height:1}}
+.sq{{display:flex;gap:6px}}.sq i{{width:18px;height:18px;border-radius:5px;display:block}}
+.tag{{font-size:21px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:{MUTED};line-height:1}}
+.k{{font-size:24px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:{PURPLE};line-height:1.2}}
+.h{{font-family:'Inter Tight';font-weight:800;font-size:104px;line-height:.96;letter-spacing:-.045em;margin:0}}
+.sub{{font-size:36px;line-height:1.3;color:{MUTED};font-weight:500}}
+.body{{flex:1;min-height:0;display:flex;flex-direction:column;gap:22px}}
+.tile{{flex:1;min-height:0;border-radius:36px;background:{PT};padding:0 44px;display:flex;align-items:center;gap:32px}}
+.tile.w{{background:#fff;border:2px solid {LINE};box-shadow:0 14px 40px rgba(11,16,32,.06)}}
+.tile.g{{background:{TINT}}}
+.tile h3{{font-family:'Inter Tight';font-weight:800;font-size:48px;line-height:1.04;letter-spacing:-.03em;margin:0}}
+.tile p{{margin:10px 0 0;font-size:32px;line-height:1.25;color:{MUTED};font-weight:500}}
+.n{{font-family:'Inter Tight';font-weight:900;font-size:76px;letter-spacing:-.05em;color:{PURPLE};line-height:1;flex:none;width:96px}}
+.av{{width:104px;height:104px;border-radius:30px;background:{RED};color:#fff;display:flex;align-items:center;justify-content:center;font-family:'Inter Tight';font-weight:800;font-size:40px;flex:none}}
+.foot{{display:flex;align-items:center;justify-content:space-between;gap:24px;flex:none;font-size:22px;color:{MUTED};font-weight:600;line-height:1.25}}
+.dots{{display:flex;gap:8px;flex:none}}.dots i{{height:12px;border-radius:6px;display:block}}
+.pill{{display:inline-block;border-radius:999px;padding:12px 24px;font-size:22px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;line-height:1}}
+.big{{font-family:'Inter Tight';font-weight:900;letter-spacing:-.05em;line-height:.8}}
+</style>'''
+def foot(i, src='Source: H.R. 185 as passed by the House, December 1, 2026'):
+    dots = ''.join(f'<i style="width:{34 if k == i else 12}px;background:{PURPLE if k == i else "#DCD3F3"}"></i>' for k in range(1, N + 1))
+    return f'<div class="foot"><div>{src}</div><div class="dots" aria-hidden="true">{dots}</div></div>'
+def page(title, label, body):
+    return f'''<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>{title}</title><script src="./support.js"></script></head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Inter+Tight:wght@600;700;800;900&display=swap" rel="stylesheet">
+<style>body{{margin:0}}</style>
+</helmet>
+<div class="pg">{CSS}
+<div class="top"><div class="brand"><span class="sq" aria-hidden="true"><i style="background:{RED}"></i><i style="background:{PURPLE}"></i><i style="background:{BLUE}"></i></span>Floor The Record</div><div class="tag">{label}</div></div>
+{body}
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{{"$preview":{{"width":1080,"height":1350}}}}'>
+class Component extends DCLogic {{ renderVals() {{ return {{}}; }} }}
+</script>
+</body></html>
+'''
+def crisp(h): return h
+TAG = 'House · December 1, 2026'
+def head(k, h, sub=''):
+    return f'<div style="flex:none;display:flex;flex-direction:column;gap:20px"><div class="k">{k}</div><h1 class="h">{h}</h1>' + (f'<div class="sub">{sub}</div>' if sub else '') + '</div>'
+def tiles(*rows, cls=''):
+    return '<div class="body">' + ''.join(f'<div class="tile {cls}">{lead}<div><h3>{a}</h3><p>{b}</p></div></div>' for lead, a, b in rows) + '</div>'
+P = f'<span style="color:{PURPLE}">'
+YES = f'<div class="n" style="font-size:60px;width:76px;height:76px;border-radius:22px;background:{PURPLE};color:#fff;display:flex;align-items:center;justify-content:center;letter-spacing:0">&#10003;</div>'
+NO = f'<div class="n" style="font-size:54px;width:76px;height:76px;border-radius:22px;background:{INK};color:#fff;display:flex;align-items:center;justify-content:center;letter-spacing:0">&#10005;</div>'
+def num(i): return f'<div class="n">{i}</div>'
+
+HOOK = ('Epstein 1: The House Voted 419 To 4', TAG,
+    f'<div style="flex:1;min-height:0;border-radius:44px;border:5px solid {GREEN};box-shadow:0 0 0 12px rgba(46,232,111,.14);padding:52px;display:flex;flex-direction:column;justify-content:space-between">'
+    f'<div style="display:flex;gap:12px"><span class="pill" style="background:{GREEN};color:#0A0F24">In The News</span><span class="pill" style="background:{INK};color:#fff">Passed</span></div>'
+    f'<h1 class="h" style="font-size:96px">The House Voted On The Blacked-Out Epstein Files</h1>'
+    f'<div style="display:flex;align-items:flex-end;gap:30px"><div><div class="big" style="font-size:300px">419</div><div class="tag" style="margin-top:26px">Yea</div></div><div class="big" style="font-size:64px;color:#A3ABC0;letter-spacing:0;padding-bottom:76px">to</div><div><div class="big" style="font-size:300px">4</div><div class="tag" style="margin-top:26px">Nay</div></div></div>'
+    f'</div><div class="foot"><div class="k" style="font-size:22px">Swipe For What It Does And Who Voted No &rarr;</div><div class="dots" aria-hidden="true">' + ''.join(f'<i style="width:{34 if k == 1 else 12}px;background:{PURPLE if k == 1 else "#DCD3F3"}"></i>' for k in range(1, N + 1)) + '</div></div>')
+SUE = ('Epstein 2: Who Could Sue', TAG, head('What The Bill Would Do', f'Who Could {P}Sue</span>', 'They could take the U.S. Attorney General to court over Epstein records held back.')
+    + tiles((YES, 'State Attorneys General', 'And local district attorneys.'), (YES, 'Epstein&rsquo;s Victims', 'In a federal court in their own state.'), (YES, 'Members Of Congress', 'After asking for the records first.')) + foot(2))
+VICTIMS = ('Epstein 3: What Victims Would Get', TAG, head('For The Victims', f'What Victims Would {P}Get</span>')
+    + tiles((YES, 'Their Own Full Records', 'Nothing about them blacked out.'), (YES, 'FBI Interview Reports Too', 'The bill names them specifically.'), (YES, 'Other Victims Stay Protected', 'Their names and details can still be blacked out.')) + foot(3))
+DOJ = ('Epstein 4: What The Justice Department Could Not Do', TAG, head('New Limits', f'What The Justice Department {P}Could Not Do</span>')
+    + tiles((NO, 'Use Legal Privileges', 'Such as attorney-client privilege, to hold records back.'), (NO, 'Black Out Text Without A Reason', 'Each one would need its own written reason.'), (NO, 'Refuse State Investigators', 'Even classified records, under court-approved security.'), cls='g') + foot(4))
+def who(ini, name, seat): return (f'<div class="av">{ini}</div>', name, seat)
+NOES = ('Epstein 5: Who Voted No', TAG, head('Against The Grain', f'The 4 Who Voted {P}No</span>')
+    + tiles(who('CH', 'Clay Higgins', 'Republican · Louisiana'), who('TM', 'Tom McClintock', 'Republican · California'), who('JR', 'John Rutherford', 'Republican · Florida'), who('PS', 'Pete Sessions', 'Republican · Texas'), cls='w')
+    + f'<div style="flex:none;border-radius:36px;background:{PT};padding:28px 44px;font-size:30px;line-height:1.35;font-weight:500"><b>Yea:</b> 210 Democrats, 208 Republicans, 1 Independent.<br><b>Did not vote:</b> 6 Republicans and 4 Democrats.</div>'
+    + foot(5, 'Source: House roll call 333. Red is Republican.'))
+def was(cap, name, words, sub):
+    return f'<div class="tile" style="flex-direction:column;align-items:flex-start;justify-content:center;gap:14px"><div class="k">{cap}</div><h3>{name}</h3><div style="display:flex;align-items:baseline;gap:18px"><div class="big" style="font-size:120px;line-height:.9">{words}</div><div class="tag">Words (About)</div></div><p style="margin:0">{sub}</p></div>'
+TWIST = ('Epstein 6: It Passed Under Another Bill Number', TAG, head('One Odd Detail', f'It Passed Under Another Bill&rsquo;s {P}Number</span>')
+    + '<div class="body">' + was('H.R. 185, January 2025', 'Responsible Legislating Act', '30,000', 'An unrelated bill.') + was('H.R. 185, December 2026', 'Epstein Files Transparency Act II', '2,800', 'The House replaced the whole text.') + '</div>'
+    + foot(6, 'Source: official text of H.R. 185 at each step'))
+NEXT = ('Epstein 7: What Happens Next', TAG, head('From Here', f'What Happens {P}Next</span>')
+    + tiles((num(1), 'The Senate', 'It has to pass there too.'), (num(2), 'The President', 'Then it would go to him to sign.'), (num(3), 'Until Then', 'The 2025 Epstein files law stays as it is.')) + foot(7, 'Source: how a bill becomes law'))
+FOLLOW = ('Epstein 8: Two Ways To Follow Along', TAG, head('Check The Record', f'See How {P}Your</span> Representative Voted')
+    + '<div class="body">'
+    + f'<div class="tile w" style="flex-direction:column;align-items:flex-start;justify-content:center;gap:10px"><div class="k">The Website</div><h3>Every Vote, In Plain English</h3><p style="margin:0">Look up any member by ZIP code.</p></div>'
+    + f'<div class="tile w" style="flex-direction:column;align-items:flex-start;justify-content:center;gap:10px"><div class="k">The Email</div><h3>Your Members, In Your Inbox</h3><p style="margin:0">How they voted, twice a week. Free.</p></div>'
+    + f'<div style="flex:none;border-radius:36px;background:{PURPLE};color:#fff;padding:34px 44px;display:flex;align-items:center;justify-content:space-between;gap:24px"><div style="font-size:30px;font-weight:600">Both are at</div><div style="font-family:\'Inter Tight\';font-weight:800;font-size:62px;letter-spacing:-.03em;line-height:1">floortherecord.com</div></div>'
+    + '</div>')
+SLIDES = {'EpsteinHook': HOOK, 'EpsteinSue': SUE, 'EpsteinVictims': VICTIMS, 'EpsteinDoj': DOJ, 'EpsteinNoes': NOES, 'EpsteinTwist': TWIST, 'EpsteinNext': NEXT, 'EpsteinFollow': FOLLOW}
