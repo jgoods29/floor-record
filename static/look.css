@@ -244,3 +244,10 @@ a.numlink:hover { color: var(--purple); }
 .playask { font-family: var(--display); font-weight: 800; letter-spacing: -.03em; line-height: 1.08; }
 .playbtn { border-radius: 18px; }
 .playresult { background: var(--tint); border-radius: 20px; padding: 20px 22px; display: flex; flex-direction: column; gap: 10px; }
+
+/* story cards: always centered, both ways, so cards with different amounts of text line up */
+.nl-story { justify-content: center; align-items: center; text-align: center; }
+.nl-story h3 { text-wrap: balance; }
+.nl-feat { justify-content: center; }
+.nl-fname { margin-bottom: 0; align-self: center; } .nl-feat h3 { margin-top: 8px; } .nl-feat .nl-share { align-self: center; }
+.nl-topics { justify-content: center; }
