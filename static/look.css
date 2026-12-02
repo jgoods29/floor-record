@@ -114,6 +114,7 @@ a.numlink:hover { color: var(--purple); }
 .nl-pts s { text-decoration: none; font-size: 44px; color: #A3ABC0; letter-spacing: 0; font-weight: 700; }
 .nl-split { font-size: 16px; color: var(--muted); }
 .nl-split b { color: var(--ink); }
+.nl-board > .nl-game { justify-content: center; }
 .nl-game.sm { padding: 28px; gap: 14px; flex: 1; justify-content: center; }
 .nl-game.sm h3 { font-size: 26px; }
 .nl-game.sm .nl-pts { gap: 14px; }
