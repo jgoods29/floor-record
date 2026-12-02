@@ -121,3 +121,7 @@ recount them from the record on the day it goes out.
 ## Story Cards All Share One Layout
 
 In the new look, every story, feature, and coming-up card is built the same way: a small label pinned to the top, the headline centered in the middle, and one detail line pinned to the bottom. Text is centered. Cards in a row are the same height, so labels line up with labels and detail lines with detail lines, however long each headline is. Every card has all three rows; never leave one out. The row of topic pills under the cards is centered too. (Owner, December 2, 2026: "Needs to feel more uniform. Every one is different here in terms of alignment.")
+
+## Order Of A Vote Page
+
+In the new look a vote page runs: the score card, How Each Party Voted, What This Vote Meant, who broke with their party, who did not vote, the full roll call, then the bill. (Owner, December 2, 2026.)

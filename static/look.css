@@ -261,3 +261,4 @@ a.numlink:hover { color: var(--purple); }
 .nl-feat h3 { margin: auto 0; }
 .nl-feat .nl-share { align-self: center; }
 @media (max-width: 820px) { .nl-story { min-height: 260px; } .nl-story h3 { font-size: 27px; } }
+@media (max-width: 820px) { .big.xl { font-size: 68px; } .nl-vcard .split3 { gap: 24px 20px; } .nl-vcard .split3 > * { min-width: 0; } }
