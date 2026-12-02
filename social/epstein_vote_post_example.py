@@ -64,14 +64,14 @@ def foot(i, src='Source: H.R. 185 as passed by the House, December 1, 2026'):
 def bar(grow=1, w=0): return f'<div style="height: 64px; {"width: %dpx; flex: none" % w if w else "flex: %s; min-width: 0" % grow}; background: #FFFFFF; border-radius: 6px"></div>'
 def line(*parts): return '<div style="display: flex; align-items: center; gap: 18px; height: 88px; width: 952px">' + ''.join(parts) + '</div>'
 def word(t, c='#FFFFFF'): return f'<div style="{BIG}; font-size: 84px; line-height: 1; color: {c}; white-space: nowrap; flex: none">{t}</div>'
-HOOK = ('Epstein 1: The House Voted 419 To 4', 'DARK', '\n'.join([
+HOOK = ('Epstein 1: The House Voted 419 To 4 To Let Victims Sue', 'DARK', '\n'.join([
     f'<div style="flex: 1; display: flex; flex-direction: column; justify-content: center; gap: 22px">'
     f'<div style="{CAP}; color: {LILAC}; margin-bottom: 14px">The Epstein Files Vote</div>'
     + line(bar())
     + line(word('The House Voted'), bar())
     + line(bar(w=190), word('419 To 4', LILAC), bar())
-    + line(word('On The Blacked-Out'), bar())
-    + line(bar())
+    + line(word('To Let Victims Sue'), bar())
+    + line(bar(w=250), word('Over The'), bar())
     + line(word('Epstein Files.'), bar())
     + line(bar(2), bar(1))
     + '</div>',
