@@ -117,3 +117,5 @@ recount them from the record on the day it goes out.
 - "We want to be topical and quick as we can be without sacrificing due diligence in reporting accurately."
 - Be fast by preparing early: have the slides, the page, and the claims list ready before a vote, with blanks for the count. Never be fast by skipping a check.
 - The owner asked to be kept honest. If a request would trade a check for speed, say so plainly before doing anything, and offer the fastest version that keeps the check.
+
+- Signup buttons say "Subscribe For Free" everywhere (owner, December 2, 2026). Never "Subscribe, Free" or "Sign Up Free".
