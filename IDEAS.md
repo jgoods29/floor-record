@@ -79,3 +79,11 @@ Restore point: the branch `before-redesign-2026-11-27` is the site exactly as it
 - What the owner rejected: dark navy bands and dark cards on the site. They found them jarring. Keep the site light. (Dark is still fine for the first slide of an Instagram post on a big topic.)
 - The highlight for a big item: a thin neon green outline (#2EE86F) on a white card, with a green tag reading "In The News". Green means one thing only, a hand-picked big item, and appears at most once on a page. It is never a party color and never means Yea or Nay.
 - How to roll it out: one page type at a time, a picture and the owner's yes before each goes live. The November 27 redesign was reversed because it went live before the owner had lived with it.
+
+## New Look: Where We Stopped (December 2, 2026)
+
+- The owner likes the vote page and member page mockups in the new look ("I really like this"). Files: `design/vote_concept_december_2026.html`, `design/member_concept_december_2026.html`, and the home page in `design/home_concept_december_2026.html`. Nothing is live yet.
+- Next step: the owner says which page to build for real first (suggested: the vote page). Roll out one page type at a time, picture first.
+- Fix when building: on the home concept the second score number is purple. Purple is never Yea or Nay, so scores are navy on every page.
+- Keep on the real pages, restyled: the click-to-see-who-voted squares, full roll call, and the member topic and year tables.
+- The owner shared https://jellykit.site/ as a site whose feel they like, for how it shows it is helpful.
