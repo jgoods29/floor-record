@@ -136,3 +136,40 @@ Instagram stores a post 1080 pixels wide and recompresses it, so fine detail sme
 - Letters are not squeezed together: headline letter-spacing no tighter than -0.03em, row titles no tighter than -0.02em.
 - On dark slides, small text is white, not lilac or grey-blue.
 - Check a draft with `/home/claude/igsim.py`-style simulation (shrink to 1080, medium-quality JPEG) and look at it zoomed in before sending.
+
+## The Owner's Voice
+
+Saved 2026-12-02 from a message the owner wrote himself, unprompted, to introduce the site. This is how he sounds. Write in this voice wherever the site or its outreach speaks as a person.
+
+His own lines, kept as the reference:
+
+- "Long time listener/reader, first time caller."
+- "I'm a live sports producer so I often look up obscure stats and try to weave them into a greater story."
+- "I wanted to look up [a vote] and was shocked by how hard it was to see basic stats about what had happened."
+- "This feels obviously backwards."
+- "So, I created a website that makes keeping up with Congress very easy (and sort of fun!)."
+- "Just knowledge for free."
+- "Basic stats are a great baseline knowledge level for anyone to start."
+- "I'd be grateful to also learn where you think I'm getting this wrong."
+
+What makes it his:
+
+- Starts with a real moment, not a mission statement. He tried to look something up and could not.
+- Says the judgment plainly and briefly: "This feels obviously backwards." Passion about a wrong that is not talked about enough, stated once, without a speech.
+- Sports producer first. Stats, box scores, weaving numbers into a story.
+- Warm and a little self-deprecating. A light aside in brackets is welcome ("and sort of fun!").
+- Short promises in a row: free, no ads, no data selling.
+- Ends by asking to be corrected. He wants to hear what is wrong.
+- First name only. Conversational, never corporate.
+
+Where it goes:
+
+- Why This Exists, the About page, the welcome email, the opening lines of the Monday and Friday emails, Instagram captions, outreach messages, the signup pitch.
+- Small touches elsewhere: section labels, empty states, error messages, the footer.
+
+Where it never goes:
+
+- Vote descriptions, bill summaries, member pages, scores, and anything that states what Congress did. Those stay neutral and plain, with no personality and no judgment. His voice is about why the record should be easy to see, never about what anyone should think of a vote.
+- "Backwards" and "wrong" describe how hard the record is to find. They are never aimed at a party, a member or a vote.
+
+Any claim made in his voice still has to be true. "No tracking" was caught the same day: the site runs a cookie-free visit counter, so say "no ads, no data selling, no account needed" unless that changes.
