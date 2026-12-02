@@ -564,6 +564,7 @@ def main():
         shutil.rmtree(SITE)
     SITE.mkdir(parents=True)
     shutil.copytree(ROOT / "static", SITE / "static")
+    shutil.copy(ROOT / "static" / "favicon.ico", SITE / "favicon.ico")  # browsers and crawlers also look here
     (SITE / ".nojekyll").write_text("")
 
     def render(path, template, depth, **ctx):  # noqa: E306
