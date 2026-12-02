@@ -4,7 +4,7 @@
 {% block source %}Every number on this page comes from the official {{ ch.name }} record of {{ ch.roll }} {{ v.roll }}, taken {{ v.date|nicedate }}{% if v.time %} at {{ v.time }} ET{% endif %}. <a href="{{ v.source }}">Check it against the Clerk's record</a>.{% endblock %}
 {% block main %}
 <div class="wrap page" style="padding-bottom: 72px">
-<div class="eyebrow"><a href="{{ root }}{{ c }}votes/" style="text-decoration:none;color:inherit">Votes</a>{% if v.topic %}<span aria-hidden="true">·</span><span>{{ v.topic }}</span>{% endif %}<span aria-hidden="true">·</span><span>{{ ch.full }}</span><span aria-hidden="true">·</span><span>{{ v.date|nicedate }}</span></div>
+<div class="eyebrow nl-crumb"><a href="{{ root }}{{ c }}votes/">{{ ch.name }} Votes</a><span aria-hidden="true">·</span><span>{{ v.date|nicedate }}</span>{% if v.topic %}<span aria-hidden="true">·</span><span>{{ v.topic }}</span>{% endif %}</div>
 <div class="nl-vcard{% if v.id in news_ids %} nl-news{% endif %}" style="margin-top:-48px">
 <div class="nl-tagrow">{% if v.id in news_ids %}<span class="pill nl-hot">In The News</span>{% endif %}<span class="pill">{{ v.result }}{% if v.info.result_note %}*{% endif %}</span>{% if v.info.two_thirds %}<span>Needed Two-Thirds</span>{% endif %}<button type="button" class="nl-share" style="margin-left:auto" data-share="{{ v.pre }}votes/{{ v.id }}/" data-share-title="{{ v.info.name }}: {{ v.info.outcome }}, {{ v.totals.yea }} to {{ v.totals.nay }}">Share</button></div>
 <h1 class="h1">{{ v.info.name }}</h1>
@@ -38,21 +38,7 @@
 </div>
 
 {% if v.kind == 'standard' %}
-<<<<<<< HEAD
 <div class="wrap page" style="padding-top:0;padding-bottom:72px">
-=======
-<section class="band"><div class="wrap stack" style="gap:32px">
-<div class="stack" style="gap:16px"><h2 class="label" style="color: var(--accent)">What this vote meant</h2>
-<p class="h2" style="font-weight:600; max-width: 880px; text-wrap: pretty">{{ v.info.what }}</p></div>
-<div class="grid two">
-<div class="card"><span class="h3">A Yea vote</span><p style="font-size:18px;color:var(--text-2)">was a vote to {{ v.info.yea }}.</p></div>
-<div class="card"><span class="h3">A Nay vote</span><p style="font-size:18px;color:var(--text-2)">was a vote to {{ v.info.nay }}.</p></div>
-</div>
-{% if note %}<div class="card"><span class="label">About this bill</span><p style="font-size:18px;margin-top:8px">{{ note }}</p></div>{% elif ai %}<div class="card"><span class="label">What the measure does{% if ai.basis != 'person' %} · AI-written summary{% endif %}</span><p style="font-size:18px;margin-top:8px">{{ ai.one_sentence }}</p>{% if ai.basis == 'person' %}<p class="small muted" style="margin-top:8px">Written from the text of the bill and checked by a person. <a href="{{ root }}{{ c }}bills/{{ v.slug }}/">Read more and check the source</a></p>{% else %}<p class="small muted" style="margin-top:8px">Drafted by AI from the official title and summary. <a href="{{ root }}{{ c }}bills/{{ v.slug }}/">Read more and check the source</a>.</p>{% endif %}{% if unchecked %}<p class="small muted" style="margin-top:8px">This bill's text changed a lot between versions, and this summary has not been checked against the latest text yet. <a href="{{ root }}{{ c }}bills/{{ v.slug }}/">See what each version contains</a>.</p>{% endif %}</div>{% endif %}
-</div></section>
-
-<div class="wrap page">
->>>>>>> main
 <section class="stack">
 <div><div class="nl-k">The Breakdown</div><h2 class="h2" style="margin-top:12px">How Each Party Voted</h2></div>
 <div class="grid">{% for pc in parties %}
@@ -72,7 +58,7 @@
 <div class="card"><span class="nl-k">A Yea Vote</span><p class="nl-mean">Was a vote to {{ v.info.yea }}.</p></div>
 <div class="card"><span class="nl-k">A Nay Vote</span><p class="nl-mean">Was a vote to {{ v.info.nay }}.</p></div>
 </div>
-{% if note %}<div class="card"><span class="label">About this bill</span><p style="font-size:18px;margin-top:8px">{{ note }}</p></div>{% elif ai %}<div class="card"><span class="label">What the measure does · AI-written summary</span><p style="font-size:18px;margin-top:8px">{{ ai.one_sentence }}</p><p class="small muted" style="margin-top:8px">Drafted by AI from the official title and summary. <a href="{{ root }}{{ c }}bills/{{ v.slug }}/">Read more and check the source</a>.</p>{% if unchecked %}<p class="small muted" style="margin-top:8px">This bill's text changed a lot between versions, and this summary has not been checked against the latest text yet. <a href="{{ root }}{{ c }}bills/{{ v.slug }}/">See what each version contains</a>.</p>{% endif %}</div>{% endif %}
+{% if note %}<div class="card"><span class="label">About this bill</span><p style="font-size:18px;margin-top:8px">{{ note }}</p></div>{% elif ai %}<div class="card"><span class="label">What the measure does{% if ai.basis != 'person' %} · AI-written summary{% endif %}</span><p style="font-size:18px;margin-top:8px">{{ ai.one_sentence }}</p>{% if ai.basis == 'person' %}<p class="small muted" style="margin-top:8px">Written from the text of the bill and checked by a person. <a href="{{ root }}{{ c }}bills/{{ v.slug }}/">Read more and check the source</a></p>{% else %}<p class="small muted" style="margin-top:8px">Drafted by AI from the official title and summary. <a href="{{ root }}{{ c }}bills/{{ v.slug }}/">Read more and check the source</a>.</p>{% endif %}{% if unchecked %}<p class="small muted" style="margin-top:8px">This bill's text changed a lot between versions, and this summary has not been checked against the latest text yet. <a href="{{ root }}{{ c }}bills/{{ v.slug }}/">See what each version contains</a>.</p>{% endif %}</div>{% endif %}
 </div></section>
 
 <div class="wrap page" style="padding-bottom:0">
