@@ -3695,6 +3695,36 @@
   "plain": "The House passed the Responsible Legislating Act, 419 to 4. The bill, which combines several measures, would strengthen disclosure requirements for Jeffrey Epstein-related Justice Department records and allow lawsuits to enforce them, along with changes to retirement accounts, penalties for certain sex offenses, and some additional funding for several federal departments.",
   "v": 2
  },
+ "2026-334": {
+  "model": "claude-haiku-5-5",
+  "name": "Recruiting Families Using Data Act",
+  "plain": "The House passed a bill, 382 to 42, that would require state child welfare plans to work on keeping foster placements stable and finding more relatives to care for children. It would also have the federal Children's Bureau report data on foster and adoptive families.",
+  "v": 2
+ },
+ "2026-335": {
+  "model": "claude-haiku-5-5",
+  "name": "Procedural Vote on Stock Trading, Real Estate Agents, and Franchise Bills",
+  "plain": "The House voted 210 to 207 to end debate and move toward a final vote on three bills: one on restrictions for members of Congress and their spouses and dependents on stocks, one clarifying how the Fair Labor Standards Act treats direct sellers and real estate agents, and one to preserve the franchise business model. This was a procedural step, not the final vote on the bills.",
+  "v": 2
+ },
+ "2026-336": {
+  "model": "claude-haiku-5-5",
+  "name": "Debate Rules for Three Bills",
+  "plain": "The House voted 212 to 206 to approve the rules for debating three measures, covering congressional stock restrictions, the definition of employee for direct sellers and real estate agents, and preserving the franchise business model. This was a procedural step, not a vote on the measures themselves.",
+  "v": 2
+ },
+ "2026-337": {
+  "model": "claude-haiku-5-5",
+  "name": "American Franchise Act",
+  "plain": "The House passed the American Franchise Act, 231 to 187. The bill says franchisors are joint employers of franchisee workers under federal labor laws only if they directly and regularly control key terms of employment, such as hiring, firing, or pay.",
+  "v": 2
+ },
+ "2026-338": {
+  "model": "claude-haiku-5-5",
+  "name": "Olympic and Paralympic Games Commemorative Coins Act",
+  "plain": "The House passed the bill 410 to 0. It would require the Treasury to mint and issue commemorative coins for the 2028 Summer Olympic and Paralympic Games in Los Angeles and the 2034 Winter Games in Salt Lake City, and to pay the surcharges from coin sales to the designated Olympic organizations.",
+  "v": 2
+ },
  "2026-34": {
   "model": "claude-haiku-5-5",
   "name": "Rule Package on Pregnancy Centers, Campus Pregnancy Info, and Minnesota Land",
@@ -6717,6 +6747,18 @@
   "model": "claude-haiku-5-5",
   "name": "Tax exclusion for damages from sexual misconduct",
   "plain": "The Senate voted 62 to 33 to pass the Survivor Justice Tax Prevention Act, which would let people exclude from taxable income certain damages awarded for sexual acts or contact, even without observable injuries, and would place the burden of proof on the IRS if a judgment states the damages stem from such conduct.",
+  "v": 1
+ },
+ "s2026-285": {
+  "model": "claude-haiku-5-5",
+  "name": "Senate vote on ending a rule on student and exchange visitor stays",
+  "plain": "The Senate voted on whether to begin considering a resolution to overturn a Homeland Security rule setting fixed time limits on stays for foreign students, exchange visitors and foreign media representatives. The vote was 46 in favor and 52 against, so the Senate did not begin work on it.",
+  "v": 1
+ },
+ "s2026-286": {
+  "model": "claude-haiku-5-5",
+  "name": "Senate sets aside resolution on California ocean-going vessel pollution rule",
+  "plain": "The Senate voted 52 to 47 to set aside a resolution that would have disapproved an Environmental Protection Agency rule on pollution controls for ships at berth in California, which ends that resolution without a direct vote on it.",
   "v": 1
  },
  "s2026-35": {
