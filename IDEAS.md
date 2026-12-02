@@ -105,4 +105,4 @@ Restore point: the branch `before-redesign-2026-11-27` is the site exactly as it
 ## Social Slides In The New Look (December 2, 2026)
 
 - `social/epstein_vote_newlook.py` draws the Epstein vote post in the same bold look as the new site: white pages, giant navy numbers, purple labels, pale tiles, and the green "In The News" outline on the first slide. Same checked facts as the earlier Epstein post. `tools/render_slides.py` now loads the heavier font weights it needs.
-- Waiting on the owner: whether this light first slide replaces the dark "blacked out" first slide they chose earlier, and whether new posts use this look from now on.
+- The owner chose to keep the dark "blacked out" redaction slide as slide 1 ("I liked the first slide from yesterday with the redactions"), with slides 2 to 8 in the new look. Still open: whether every new post uses this look.

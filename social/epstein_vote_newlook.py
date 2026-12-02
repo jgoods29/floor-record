@@ -1,7 +1,7 @@
 """Epstein Files Transparency Act II: House roll call 333, December 1, 2026, passed 419 to 4.
 Every claim is from the House-passed text of H.R. 185 (data/texts/full/hr-185.eh.txt.gz) and the roll call. Same facts as
 epstein_vote_post_example.py. This one is drawn in the December 2026 "bold and clean" look that matches the new site:
-white pages, giant navy numbers, purple labels, pale tiles, and the thin green "In The News" outline on the first slide.
+white pages, giant navy numbers, purple labels, and pale tiles. The first slide is the dark "blacked out" hook the owner chose.
 Render: python3 tools/render_slides.py social/epstein_vote_newlook.py out/ 2"""
 INK, PURPLE, MUTED, TINT, PT, LINE, RED, BLUE, GREEN = '#0B1020', '#6D28D9', '#4B5368', '#F4F6FB', '#F5F2FC', '#E3E7F1', '#D61F45', '#2347F5', '#2EE86F'
 M, N = 64, 8
@@ -31,6 +31,9 @@ def foot(i, src='Source: H.R. 185 as passed by the House, December 1, 2026'):
     dots = ''.join(f'<i style="width:{34 if k == i else 12}px;background:{PURPLE if k == i else "#DCD3F3"}"></i>' for k in range(1, N + 1))
     return f'<div class="foot"><div>{src}</div><div class="dots" aria-hidden="true">{dots}</div></div>'
 def page(title, label, body):
+    if label == 'DARK':   # the owner's pick for the first slide: the dark "blacked out" hook from the first version
+        import epstein_vote_post_example as old
+        return old.crisp(old.dark_page(title, body))
     return f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><title>{title}</title><script src="./support.js"></script></head>
 <body>
@@ -90,4 +93,8 @@ FOLLOW = ('Epstein 8: Two Ways To Follow Along', TAG, head('Check The Record', f
     + f'<div class="tile w" style="flex-direction:column;align-items:flex-start;justify-content:center;gap:10px"><div class="k">The Email</div><h3>Your Members, In Your Inbox</h3><p style="margin:0">How they voted, twice a week. Free.</p></div>'
     + f'<div style="flex:none;border-radius:36px;background:{PURPLE};color:#fff;padding:34px 44px;display:flex;align-items:center;justify-content:space-between;gap:24px"><div style="font-size:30px;font-weight:600">Both are at</div><div style="font-family:\'Inter Tight\';font-weight:800;font-size:62px;letter-spacing:-.03em;line-height:1">floortherecord.com</div></div>'
     + '</div>')
-SLIDES = {'EpsteinHook': HOOK, 'EpsteinSue': SUE, 'EpsteinVictims': VICTIMS, 'EpsteinDoj': DOJ, 'EpsteinNoes': NOES, 'EpsteinTwist': TWIST, 'EpsteinNext': NEXT, 'EpsteinFollow': FOLLOW}
+import pathlib, sys
+sys.path.insert(0, str(pathlib.Path(__file__).parent))
+from epstein_vote_post_example import HOOK as DARK_HOOK
+LIGHT_HOOK = HOOK   # kept in case a light first slide is wanted later
+SLIDES = {'EpsteinHook': DARK_HOOK, 'EpsteinSue': SUE, 'EpsteinVictims': VICTIMS, 'EpsteinDoj': DOJ, 'EpsteinNoes': NOES, 'EpsteinTwist': TWIST, 'EpsteinNext': NEXT, 'EpsteinFollow': FOLLOW}
