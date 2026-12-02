@@ -119,3 +119,13 @@ recount them from the record on the day it goes out.
 - The owner asked to be kept honest. If a request would trade a check for speed, say so plainly before doing anything, and offer the fastest version that keeps the check.
 
 - Signup buttons say "Subscribe For Free" everywhere (owner, December 2, 2026). Never "Subscribe, Free" or "Sign Up Free".
+
+## Slides Built To Survive Instagram
+
+Instagram stores a post 1080 pixels wide and recompresses it, so fine detail smears. Rules for every slide (December 2, 2026):
+- Small text (anything under 40px on a 1080 board) is near-navy (#1F2940) and semibold or heavier. No grey, no light weights.
+- Small purple labels use the deeper purple (#5B21B6) at 27px or larger. Brand purple (#6D28D9) is for large words only.
+- Nothing smaller than 24px.
+- Letters are not squeezed together: headline letter-spacing no tighter than -0.03em, row titles no tighter than -0.02em.
+- On dark slides, small text is white, not lilac or grey-blue.
+- Check a draft with `/home/claude/igsim.py`-style simulation (shrink to 1080, medium-quality JPEG) and look at it zoomed in before sending.

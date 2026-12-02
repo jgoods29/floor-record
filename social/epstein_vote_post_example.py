@@ -7,8 +7,8 @@ from race_carousel_example import page as light_page, INK, T2, MUTED, LINE, RED,
 from weekly_recap_example import crisp
 from stock_trading_post_example import BIGH, TINT, PAD, head, panel, rows, chip, num, CHECK, CROSS, way, WEB, MAIL
 M = 64
-NIGHT, LILAC = '#0D1530', '#B9A2F5'
-BIG = f'{D}; font-weight: 700; letter-spacing: -0.035em'
+NIGHT, LILAC = '#0D1530', '#C9B8FA'
+BIG = f'{D}; font-weight: 700; letter-spacing: -0.02em'
 def dark_page(title, body, tag='The House · December 1, 2026'):
     return f'''<!doctype html>
 <html lang="en">
@@ -29,13 +29,13 @@ body{{margin:0}}
 <div style="display: flex; height: 16px; flex: none" aria-hidden="true"><div style="flex: 1; background: {RED}"></div><div style="flex: 1; background: {PURPLE}"></div><div style="flex: 1; background: {BLUE}"></div></div>
 <div style="display: flex; align-items: center; justify-content: space-between; padding: {M - 16}px {M}px 0 {M}px; flex: none">
 <div style="display: flex; align-items: center; gap: 16px"><div style="display: flex; gap: 6px" aria-hidden="true"><div style="width: 18px; height: 18px; border-radius: 5px; background: {RED}"></div><div style="width: 18px; height: 18px; border-radius: 5px; background: #8B5CF6"></div><div style="width: 18px; height: 18px; border-radius: 5px; background: #4C6FFF"></div></div><div style="{D}; font-weight: 700; font-size: 34px; letter-spacing: -0.02em; line-height: 1">Floor The Record</div></div>
-<div style="font-size: 22px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; line-height: 1; color: {LILAC}; border: 2px solid #3A2F6B; border-radius: 999px; padding: 12px 24px">{tag}</div>
+<div style="font-size: 24px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; line-height: 1; color: #FFFFFF; border: 2px solid #5B4BA8; border-radius: 999px; padding: 12px 24px">{tag}</div>
 </div>
 <div style="flex: 1; min-height: 0; display: flex; flex-direction: column; gap: {G}px; padding: {G}px {M}px {G}px {M}px">
 {body}
 </div>
 <div style="display: flex; align-items: center; justify-content: space-between; margin: 0 {M}px; padding: {G}px 0 {M}px 0; border-top: 2px solid #26305A; flex: none">
-<div style="font-size: 24px; line-height: 1; color: #B7C0DA; font-weight: 500">Straight from the official record. No spin.</div>
+<div style="font-size: 25px; line-height: 1; color: #FFFFFF; font-weight: 600">Straight from the official record. No spin.</div>
 <div style="font-size: 24px; line-height: 1; font-weight: 700">floortherecord.com</div>
 </div>
 </div>
