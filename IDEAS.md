@@ -72,3 +72,10 @@ Restore point: the branch `before-redesign-2026-11-27` is the site exactly as it
 - Backlog to work through, reading the passed text for each and bringing the owner the corrections: hr-9436, hr-6500 (three votes), hr-5334, hr-8800, hr-4541, hr-7726, hr-4638, s-2503, hr-4626, hr-980, hr-7147, hr-1834, hr-4371, hr-3383, hr-3898, hr-3838.
 - H.R. 1681 was cleared as a false alarm: the publisher's "introduced" file for it holds H.R. 1680's text.
 - A scheduled task, "Floor The Record: Votes On Hold Check", runs every morning at 7:13 Central. It reads `/held.json`, and for any vote put on hold in the last seven days it reads the text and reports a proposed title and summary to the owner. It only reports; it never changes or publishes anything.
+
+### New look being explored: bold and clean (December 2, 2026)
+- The owner asked for a site that feels like a sports and culture magazine crossed with a clean product site. A home page concept is saved at `design/home_concept_december_2026.html`. Nothing is live.
+- What the owner approved: one very large headline, a "Final Scores From The Floor" scoreboard with giant vote counts, alternating white and soft grey bands, big numbers, bold story cards, and a pale purple footer.
+- What the owner rejected: dark navy bands and dark cards on the site. They found them jarring. Keep the site light. (Dark is still fine for the first slide of an Instagram post on a big topic.)
+- The highlight for a big item: a thin neon green outline (#2EE86F) on a white card, with a green tag reading "In The News". Green means one thing only, a hand-picked big item, and appears at most once on a page. It is never a party color and never means Yea or Nay.
+- How to roll it out: one page type at a time, a picture and the owner's yes before each goes live. The November 27 redesign was reversed because it went live before the owner had lived with it.
