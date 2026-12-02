@@ -96,8 +96,27 @@ Restore point: the branch `before-redesign-2026-11-27` is the site exactly as it
 - To go live: the owner says go, then merge `test` into `main`.
 - Fixed on the live site the same night: the topic bars on the Big Picture page had lost their fill.
 
-## The 17 Votes On Hold: Published (December 2, 2026)
+## New Look: Second Pass And Open Ideas (December 2, 2026)
 
+- On the test site: member squares on the vote page sit behind a "Show Each Member As A Square" button; the top menu is down to Start Here, Votes, Coming Up, Members, Bills, Topics (Committees, Compare, Big Picture, Why This Exists moved to a "More" row in the footer); member stat tiles show "Typical Member" in a visible pill and the bills tile no longer shows a giant 0 for bills passed.
+- The owner worries a ZIP box at the top feels like giving away data. A line under the box now says the ZIP stays on the device (true: the lookup file is fetched by first digit only). Still open: whether the ZIP box stays the first thing on the home page.
+- Signature number ideas given to the owner (nothing built): Party Line Number with rank, Your Match (answer five real votes, compare with your representative), Crossover Count, Show-Up Rate, bill growth, how close a vote was, Your Three. Advised against grades and predictions.
+
+## New Look: Third Pass, Borrowed From The Ringer (December 2, 2026)
+
+- On the test site only. Three named weekly features on the home page, each picked by a fixed rule in build.py: "The Closest Call" (smallest margin of the week), "Against The Grain" (the vote where the most members voted against their own party), "How It Grew" (a bill voted on this week whose text at least doubled).
+- A "Trending" pill row under the menu on every page. Hand-picked: in-the-news votes with a `short` name in `data/in_the_news.json`, then extra links in `data/pulse.json`. The first pill gets the green outline. The owner has not yet approved the pills that are there.
+- A topic kicker above headlines and a fact line (chamber, date, outcome) under them on vote lists and tiles. Share buttons on features, vote pages, and member pages.
+- "How Would You Vote?" now shows the real result as a score with the party split after each answer. Two draft questions were added to `data/questions.json` on the test branch (2026-333, 2026-332) so it shows this week; the owner has not approved their wording.
+- Not built: showing how other readers answered. It needs a place to store answers and a change to the "nothing is recorded" promise. Waiting on the owner.
+- Ideas from The Ringer not yet built: a dated, filterable ranking page for a signature number; "keep exploring" blocks at the bottom of pages; a hub page for a big event; a "Just Voted" feed.
+
+## New Look: Tighter Home Page And Clearer Signup (December 2, 2026)
+
+- On the test site. The owner said the home page had too much scroll and the call to action was clunky.
+- Home is now about a third shorter on a computer and about half as long on a phone. What changed: less space between sections; the three numbers became a slim strip under the scoreboard; "Worth A Closer Look" was removed (its links are in the trending row) and the topic pills moved under the features; Coming Up became a three-line list; the trust tiles became one slim row; the "Speak Up" card no longer shows on the home page; on phones the feature cards and the smaller score cards swipe sideways.
+- The signup band on every page now says what it is in one breath: "The Free Email. See How Your Members Voted, Every Week. Monday: what Congress will vote on. Friday: how your representative and senators voted." Button: "Sign Up Free". Text on the left, form on the right.
+- Phone header was also tidied the same day (menu no longer slides under the House/Senate switch; "Your Rep" and "Your Senators" on one line).
 - The owner approved all 17 drafts ("go"). They are in `editorial.json` under `votes`; the working copy is `drafts/held_votes_2026-12-02.json`. No votes are on hold now.
 - Each was written from the text voted on, with the count checked against the roll call and one outside source. Limits told to the owner: the two defense bills and four other long bills were read by contents and key sections, not every line; the EARLY Act count (394 to 6) rests on the roll call alone; "it went to the Senate" lines were not followed up for later action.
 - Found along the way: the House-passed 2027 defense bill carries the SAVE America Act as Division E; H.R. 1834 was turned into the health insurance tax credit extension; H.R. 6500 was an Africa trade bill before the Senate made it the stopgap funding bill.

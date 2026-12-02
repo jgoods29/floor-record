@@ -533,11 +533,22 @@ def main():
     acct = dict(cfg.get("accounts") or {})
     acct["supabase_url"] = (os.environ.get("FLOORRECORD_ACCOUNTS_URL") or acct.get("supabase_url") or "").rstrip("/")
     acct["supabase_key"] = os.environ.get("FLOORRECORD_ACCOUNTS_KEY") or acct.get("supabase_key") or ""
-    # The test site (a second address for trying new looks) never collects email addresses and is marked on every page.
+    # The test site (a second address for trying new looks) is marked on every page, and its signup boxes are switched off in app.js.
     test_site = bool(os.environ.get("FLOORRECORD_TEST"))
-    if test_site:
-        acct["supabase_url"] = acct["supabase_key"] = ""
+    today_iso = date.today().isoformat()
+    news_ids = {n.get("vote") for n in read_json(DATA / "in_the_news.json", []) if (n.get("until") or "9999") >= today_iso}
+    # ---- the "trending" row under the menu on every page: hand-picked, never automatic. In-the-news votes that have a
+    # short name come first, then any extra links in data/pulse.json. Each entry drops off after its "until" date.
+    pulse, seen = [], set()
+    for n in read_json(DATA / "in_the_news.json", []):
+        if n.get("short") and n["short"] not in seen and (n.get("until") or "9999") >= today_iso:
+            seen.add(n["short"]); pulse.append({"label": n["short"], "href": ("senate/" if n["vote"].startswith("s") else "") + f"votes/{n['vote']}/", "hot": not pulse})
+    for n in read_json(DATA / "pulse.json", []):
+        if n.get("label") and n["label"] not in seen and (n.get("until") or "9999") >= today_iso:
+            seen.add(n["label"]); pulse.append({"label": n["label"], "href": n["href"], "hot": False})
     shared = {
+        "pulse": pulse[:6],
+        "news_ids": news_ids,
         "test_site": test_site,
         "asset_v": stamp,
         "site": cfg, "span": span, "acct": acct, "acct_on": bool(acct.get("supabase_url") and acct.get("supabase_key")),
@@ -855,10 +866,32 @@ def main():
     # different members voted against the side most of their own party took at least once
     brief["numbers"] = {"votes": len(wk), "closest": min(wk, key=lambda v: v["margin"]) if wk else None,
                         "crossed": len({b for v in wk for b in v["breakers"]})}
+    # ---- the named weekly features: the same three every week, each picked by a fixed rule from the week's votes
+    features = []
+    if wk:
+        cv = brief["numbers"]["closest"]
+        features.append({"key": "The Closest Call", "head": f"{cv.get('briefname') or cv['info']['name']}: Decided By {cv['margin']} {'Vote' if cv['margin'] == 1 else 'Votes'}",
+                         "sub": f"{cv['chamber']} · {nicedate(cv['date'])} · {cv['info']['outcome']} {cv['totals']['yea']} to {cv['totals']['nay']}", "url": f"{cv['pre']}votes/{cv['id']}/"})
+        gv = max(wk, key=lambda v: len(v["breakers"]))
+        if gv["breakers"]:
+            n = len(gv["breakers"])
+            features.append({"key": "Against The Grain", "head": f"{n} {'Member' if n == 1 else 'Members'} Broke With Their Party On The {gv['info']['name']}" if not gv['info']['name'].startswith('The ') else f"{n} {'Member' if n == 1 else 'Members'} Broke With Their Party On {gv['info']['name']}",
+                             "sub": f"{gv['chamber']} · {nicedate(gv['date'])} · {gv['info']['outcome']} {gv['totals']['yea']} to {gv['totals']['nay']}", "url": f"{gv['pre']}votes/{gv['id']}/"})
+        def growth(m):
+            stops = [st for st in ((m.get("changes") or {}).get("stops") or []) if st.get("about")]
+            if len(stops) < 2:
+                return 0
+            first, last = (int(st["about"].replace(",", "")) for st in (stops[0], stops[-1]))
+            return last / first if first else 0
+        grew = sorted({v["slug"]: measures[v["slug"]] for v in wk if v.get("slug") in measures and growth(measures[v["slug"]]) >= 2}.values(), key=growth, reverse=True)
+        if grew:
+            gm = grew[0]
+            features.append({"key": "How It Grew", "head": gm["changes"]["headline"], "sub": f"{gm['name']} · {gm['label']}", "url": f"bills/{gm['slug']}/"})
+    brief["features"] = features
     # "How would you vote?": this week's final votes on bills that have a reviewed, neutrally worded question, closest first
     asks = read_json(DATA / "questions.json", {})
     play = [{"id": v["id"], "pre": v["pre"], "chamber": v["chamber"], "date": nicedate(v["date"]), "name": v["info"]["name"], "ask": asks[v["id"]],
-             "yea": v["totals"]["yea"], "nay": v["totals"]["nay"], "outcome": v["info"]["outcome"], "yea_means": v["info"].get("yea", ""), "nay_means": v["info"].get("nay", "")}
+             "yea": v["totals"]["yea"], "nay": v["totals"]["nay"], "outcome": v["info"]["outcome"], "split_yea": v["mix"]["yea"]["text"], "split_nay": v["mix"]["nay"]["text"], "yea_means": v["info"].get("yea", ""), "nay_means": v["info"].get("nay", "")}
             for v in sorted(wk, key=lambda v: v["margin"]) if v["id"] in asks][:5]
     home_mode = os.environ.get("FLOORRECORD_HOME") or cfg.get("home")
     home_template = {"brief": "index_brief.html", "play": "index_play.html" if play else "index_brief.html", "mix": "index_mix.html"}.get(home_mode, "index.html")

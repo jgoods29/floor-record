@@ -8,8 +8,9 @@
 <meta name="description" content="{% block desc %}{{ site.tagline }}{% endblock %}">
 <link rel="preload" href="{{ root }}static/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{{ root }}static/style.css?v={{ asset_v }}">
+<link rel="stylesheet" href="{{ root }}static/look.css?v={{ asset_v }}">
 </head>
-<body{% if acct_on %} data-sb-url="{{ acct.supabase_url }}" data-sb-key="{{ acct.supabase_key }}"{% if acct.mode == "preview" %} data-acct-preview{% endif %}{% endif %} data-root="{{ root }}" data-c="{{ c }}" data-scope="{{ 'all' if section in ('home', 'about', 'account', 'you', 'matchup') else ('senate' if c else 'house') }}">
+<body{% if test_site %} data-test-site{% endif %}{% if acct_on %} data-sb-url="{{ acct.supabase_url }}" data-sb-key="{{ acct.supabase_key }}"{% if acct.mode == "preview" %} data-acct-preview{% endif %}{% endif %} data-root="{{ root }}" data-c="{{ c }}" data-scope="{{ 'all' if section in ('home', 'about', 'account', 'you', 'matchup') else ('senate' if c else 'house') }}">
 {% if test_site %}<div style="background:#2EE86F;color:#0A0F24;text-align:center;font:700 13px Inter,sans-serif;letter-spacing:.08em;padding:7px 12px">TEST SITE · Not the real Floor The Record. The real site is floortherecord.com</div>{% endif %}
 <header class="top">
 <div class="stripe" aria-hidden="true"><span class="r"></span><span class="p"></span><span class="b"></span></div>
@@ -25,12 +26,8 @@
 {% if c %}<a href="{{ root }}senate/confirmations/"{% if section == 'confirmations' %} aria-current="page"{% endif %}>Confirmations</a>
 {% endif %}<a href="{{ root }}{{ c }}upcoming/"{% if section == 'upcoming' %} aria-current="page"{% endif %}>Coming Up</a>
 <a href="{{ root }}{{ c }}members/"{% if section == 'members' %} aria-current="page"{% endif %}>{{ "Senators" if c else "Members" }}</a>
-<a href="{{ root }}{{ c }}committees/"{% if section == 'committees' %} aria-current="page"{% endif %}>Committees</a>
 <a href="{{ root }}{{ c }}bills/"{% if section == 'bills' %} aria-current="page"{% endif %}>Bills</a>
 <a href="{{ root }}{{ c }}topics/"{% if section == 'topics' %} aria-current="page"{% endif %}>Topics</a>
-<a href="{{ root }}{{ c }}compare/"{% if section == 'compare' %} aria-current="page"{% endif %}>Compare</a>
-<a href="{{ root }}{{ c }}big-picture/"{% if section == 'big' %} aria-current="page"{% endif %}>Big Picture</a>
-<a href="{{ root }}{{ c }}why/"{% if section == 'why' %} aria-current="page"{% endif %}>Why This Exists</a>
 </nav>
 {% if section != 'home' %}<div class="search" data-search>
 <label for="site-search">Search</label>
@@ -39,12 +36,21 @@
 </div>{% endif %}
 </div>
 </header>
+{% if pulse %}<div class="nl-pulse"><div class="wrap"><span class="nl-k">Trending</span>{% for x in pulse %}<a href="{{ root }}{{ x.href }}"{% if x.hot %} class="hot"{% endif %}>{{ x.label }}</a>{% endfor %}</div></div>{% endif %}
 <div class="termbar"><div class="wrap"><span><strong>{{ term.name }}</strong> · January 3, {{ term.start }} to January 3, {{ term.end }}</span><span class="termnote">The newly elected {{ term.next }} takes over on January 3, {{ term.end }}.</span></div></div>
 <main>
 {% block main %}{% endblock %}
-{% if act is defined %}{% import "_m.html" as act_m %}<div class="wrap actwrap">{{ act_m.reach(root, reach_states, state_names, act.topic, act.key) }}</div>{% endif %}
+{% if act is defined and section != 'home' %}{% import "_m.html" as act_m %}<div class="wrap actwrap">{{ act_m.reach(root, reach_states, state_names, act.topic, act.key) }}</div>{% endif %}
 </main>
-<footer class="wrap" style="padding-bottom: 56px">
+{% if acct_on and section not in ('account', 'you') %}<section class="nl-foot" data-acct-out aria-label="Sign up for the emails"><div class="wrap"><div class="nl-cta">
+<div><div class="nl-k">The Free Email</div><h2>See How Your Members Voted, Every Week</h2>
+<ul><li><b>Monday:</b> what Congress will vote on.</li><li><b>Friday:</b> how your representative and senators voted.</li></ul></div>
+<form class="signup" data-signup novalidate><label class="sr" for="ft-email">Your email address</label><input class="field" id="ft-email" name="email" type="email" autocomplete="email" placeholder="Your email address" required>
+<button class="btn" type="submit">Subscribe For Free</button><input type="checkbox" name="newsletter" checked hidden>
+<p class="muted" data-signup-note aria-live="polite">Two short emails a week. No password. Unsubscribe any time.</p></form>
+</div></div></section>{% endif %}
+<footer class="wrap" style="padding-top:40px;padding-bottom: 56px">
+<nav class="nl-flinks" aria-label="More pages"><span class="label">More</span><a href="{{ root }}{{ c }}committees/">Committees</a><a href="{{ root }}{{ c }}compare/">Compare</a><a href="{{ root }}{{ c }}big-picture/">Big Picture</a><a href="{{ root }}{{ c }}why/">Why This Exists</a><a href="{{ root }}about/">How We Count</a></nav>
 <div class="foot">
 <span class="label">Where this comes from</span>
 <p>{% block source %}Every vote on this site comes from the official record kept by the Clerk of the U.S. House of Representatives{% if has_senate %} and the Secretary of the U.S. Senate{% endif %}.{% endblock %} <a href="{{ root }}about/">How we count</a>. Last updated {{ updated }}.</p>

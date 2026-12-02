@@ -4,10 +4,10 @@
 {% macro mrow(r) %}
 <a class="vrow" href="{{ root }}{{ r.v.pre }}votes/{{ r.v.id }}/">
 <span class="when">{{ r.v.date|nicedate }}</span>
-<span class="main"><span class="name">{{ r.v.info.name }}</span>
+<span class="main">{% if r.v.topic %}<span class="nl-kick">{{ r.v.topic }}</span>{% endif %}<span class="name">{{ r.v.info.name }}{% if r.v.id in news_ids %} <span class="tag nl-hot">In The News</span>{% endif %}</span>
 <span class="plain">{{ r.phrase }}</span>
 <span class="fine">{{ r.v.info.fine }}</span></span>
-<span class="end"><span class="pos">{{ m.vword(r.pos) }}</span><span style="font-size:14px;color:var(--muted)">{{ r.v.info.outcome }}, {{ r.v.totals.yea }} to {{ r.v.totals.nay }}</span></span>
+<span class="end"><span class="pos">{{ m.vword(r.pos) }}</span><span>{{ r.v.totals.yea }} to {{ r.v.totals.nay }}</span><span class="nl-res">{{ r.v.info.outcome }}</span></span>
 </a>
 {% endmacro %}
 {% macro billrow(b) %}
@@ -22,24 +22,28 @@
 <div class="wrap page">
 <div class="eyebrow"><a href="{{ root }}{{ c }}members/" style="text-decoration:none;color:inherit">Members</a><span aria-hidden="true">·</span><span>{{ ch.name }}</span><span aria-hidden="true">·</span><span>{{ state_name }}</span></div>
 
-<section class="card row" style="gap:20px 28px">
-<div class="avatar" style="width:96px;height:96px;font-size:38px" aria-hidden="true">{{ p.initials }}</div>
-<div class="stack" style="gap:8px;flex:1 1 320px">
-<h1 class="h1 keepcase" style="font-size:clamp(34px,4.8vw,56px)">{{ p.name }}</h1>
-<div class="row" style="gap:8px 12px"><span class="party {{ p.party }}" style="width:auto;padding:0 10px">{{ p.party_name }}</span><span>{{ 'Delegate' if p.delegate else ch.title }}, {{ seat_long }}</span></div>
-{% if p.house_since %}<div class="small muted">In the {{ ch.name }} since {{ p.house_since|nicedate }}{% if p.term_end %} · {{ 'Left office' if p.left else 'Current term ends' }} {{ p.term_end|nicedate }}{% endif %}</div>{% endif %}
-{% if committees and not p.left %}<div class="mcmte"><span class="label">Committees</span><ul>{% for c in committees %}<li><a href="{{ root }}{{ c.pre }}committees/#{{ c.cid }}">{{ c.name }}</a>{% for role in c.roles %} <span class="role {{ 'chair' if role == 'Chair' else '' }}">{{ role }}</span>{% endfor %}</li>{% endfor %}</ul></div>{% endif %}
-</div>
-{% if not p.left and (p.url or contact.phone) %}<div class="stack contactbox" style="gap:8px"><span class="label">Reach {{ p.last or p.name }}</span>
-{% if contact.phone %}<a class="btn go" href="tel:+1{{ contact.phone|replace('-', '') }}">Call {{ contact.phone }}</a>{% endif %}
-{% if contact.contact_form or p.url %}<a class="btn" style="text-decoration:none;display:inline-flex;align-items:center" href="{{ contact.contact_form or p.url }}" rel="noopener">{{ 'Send a message' if contact.contact_form else 'Write on their website' }}</a>{% endif %}
-{% if contact.office %}<span class="small muted" style="max-width:240px">{{ contact.office }}</span>{% endif %}
-{% if not c %}<button type="button" class="linkish" data-myrep="{{ p.bioguide }}" data-name="{{ p.name }}">This is my representative</button>{% endif %}</div>
+<section class="stack" style="gap:28px;margin-top:-40px">
+<div class="nl-mtop"><div class="nl-mav {{ p.party }}" aria-hidden="true">{{ p.initials }}</div>
+<div><span class="nl-ppill {{ p.party }}">{{ p.party_name }}</span>
+<h1 class="h1 keepcase">{{ p.name }}</h1>
+<div class="nl-role"><b>{{ 'Delegate' if p.delegate else ch.title }}, {{ seat_long }}</b>{% if p.house_since %} · In the {{ ch.name }} since {{ p.house_since|nicedate }}{% if p.term_end %} · {{ 'Left office' if p.left else 'Current term ends' }} {{ p.term_end|nicedate }}{% endif %}{% endif %}</div></div></div>
+{% if not p.left and (p.url or contact.phone) %}<div class="nl-acts">
+{% if not c %}<button type="button" class="btn nl-setrep" data-myrep="{{ p.bioguide }}" data-name="{{ p.name }}">+ Set As My Representative</button>{% endif %}
+{% if contact.phone %}<a class="btn" href="tel:+1{{ contact.phone|replace('-', '') }}">Call {{ contact.phone }}</a>{% endif %}
+{% if contact.contact_form or p.url %}<a class="btn" href="{{ contact.contact_form or p.url }}" rel="noopener">{{ 'Send A Message' if contact.contact_form else 'Write On Their Website' }}</a>{% endif %}
+<button type="button" class="btn nl-share" data-share="{{ c }}members/{{ p.bioguide }}/" data-share-title="How {{ p.name }} Votes">Share</button>
+{% if contact.office %}<span class="small muted">{{ contact.office }}</span>{% endif %}</div>
 {% elif p.url %}<a href="{{ p.url }}">Official website</a>{% endif %}
+<div class="grid nums4">
+<div class="card stat"><span class="label">Showed Up To Vote</span><span class="big">{{ m.pctv(s.attendance_pct) }}</span><span class="small muted">{{ s.cast|comma }} of {{ s.eligible|comma }} roll calls</span>{% if att_median is not none %}<span class="nl-typ">Typical Member: {{ m.pctv(att_median) }}</span>{% endif %}</div>
+{% if s.split_counted %}<div class="card stat"><span class="label">Voted With {{ p.party_name }}s</span><span class="big">{{ m.pctv(s.split_with_pct) }}</span><span class="small muted">On {{ s.split_counted|comma }} votes where the two parties took opposite sides</span>{% if party_median is not none %}<span class="nl-typ">Typical {{ p.party_name }}: {{ m.pctv(party_median) }}</span>{% endif %}</div>{% endif %}
+{% if has_bills %}<div class="card stat"><span class="label">{{ 'Bill' if sponsored|length == 1 else 'Bills' }} Introduced</span><span class="big">{{ sponsored|length }}</span><span class="small muted">{{ passed_n }} passed the {{ ch.name }} · {{ law_n }} became law · Signed onto {{ co_count|comma }} more written by others</span><span class="nl-typ">Most Bills Never Get A Vote</span></div>{% endif %}
+</div>
+{% if committees and not p.left %}<div class="mcmte"><span class="label">Committees</span><ul>{% for c in committees %}<li><a href="{{ root }}{{ c.pre }}committees/#{{ c.cid }}">{{ c.name }}</a>{% for role in c.roles %} <span class="role {{ 'chair' if role == 'Chair' else '' }}">{{ role }}</span>{% endfor %}</li>{% endfor %}</ul></div>{% endif %}
 </section>
 
 <section class="stack" id="topics">
-<div class="stack" style="gap:8px"><h2 class="h2">What {{ p.last or p.name }} has voted on</h2>
+<div class="stack" style="gap:8px"><div class="nl-k">The Record</div><h2 class="h2">What {{ p.last or p.name }} Voted On</h2>
 <p style="font-size:18px;color:var(--text-2);max-width:680px">{% if topics %}Pick a topic to see every vote on it.{% else %}The most recent votes on bills and resolutions, leaving out routine procedural steps.{% endif %}</p></div>
 {% if topics %}
 <div class="row" role="group" aria-label="Topics" style="gap:8px" data-topics data-src="votes.json">
@@ -54,11 +58,10 @@
 </div>
 {% if topics %}<p class="small muted">Topics come from the Library of Congress, which files every bill under one subject area. Votes with no bill attached have no topic.</p>{% endif %}
 </section>
-{% set join_h = "See How Your Own Members Voted" %}{% set join_p = "One short email on Monday with what is coming up, and one on Friday with how your own representative and senators voted." %}{% include "_join.html" %}
 
 {% if has_bills %}
 <section class="stack">
-<h2 class="h2">Bills {{ p.last or p.name }} has worked on</h2>
+<h2 class="h2">Bills {{ p.last or p.name }} Has Worked On</h2>
 <div class="stack" style="gap:16px" data-tabs>
 <div class="row" role="group" aria-label="Bills" style="gap:8px">
 <button class="btn" type="button" aria-pressed="true" data-tab="intro">Introduced ({{ sponsored|length }})</button>
@@ -81,17 +84,7 @@
 {% endif %}
 
 <section class="stack">
-<h2 class="h2">By the numbers</h2>
-<div class="grid nums4">
-<div class="card stat"><span class="label">Showed up to vote</span><span class="big">{{ m.pctv(s.attendance_pct) }}</span><span class="small muted">{{ s.cast|comma }} of {{ s.eligible|comma }} roll calls{% if att_median is not none %}. Typical member: {{ m.pctv(att_median) }}{% endif %}</span></div>
-{% if has_bills %}<div class="card stat"><span class="label">Bills introduced</span><span class="big">{{ sponsored|length }}</span><span class="small muted">Signed onto {{ co_count|comma }} more written by others</span></div>
-<div class="card stat"><span class="label">Passed the House</span><span class="big">{{ passed_n }}</span><span class="small muted">Of the bills introduced. {{ law_n }} became law</span></div>{% endif %}
-{% if s.split_counted %}<div class="card stat"><span class="label">Voted with {{ p.party_name }}s</span><span class="big">{{ m.pctv(s.split_with_pct) }}</span><span class="small muted">On {{ s.split_counted|comma }} votes where the two parties took opposite sides{% if party_median is not none %}. Typical {{ p.party_name }}: {{ m.pctv(party_median) }}{% endif %}</span></div>{% endif %}
-</div>
-</section>
-
-<section class="stack">
-<h2 class="h2">Break it down</h2>
+<h2 class="h2">Break It Down</h2>
 <div class="card stack" style="gap:16px" data-tabs>
 <div class="row" role="group" aria-label="Break down by" style="gap:8px">
 {% if by_issue %}<button class="btn" type="button" aria-pressed="true" data-tab="by-issue">By topic</button>{% endif %}
@@ -108,7 +101,7 @@
 </section>
 
 <section class="stack" id="every-vote">
-<div class="row between"><h2 class="h2">Every vote</h2>
+<div class="row between"><h2 class="h2">Every Vote</h2>
 <div class="row" role="group" aria-label="Which votes to show" style="gap:8px" data-log data-src="votes.json">
 <button class="btn" type="button" aria-pressed="true" data-log-show="recent">Most recent</button>
 <button class="btn" type="button" aria-pressed="false" data-log-show="all">All {{ s.eligible|comma }}</button>
