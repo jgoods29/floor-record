@@ -95,3 +95,9 @@ Restore point: the branch `before-redesign-2026-11-27` is the site exactly as it
 - Left off the new home page for now: the "Your Page" card, the "Try" example searches, and the "New to all this?" link. Start Here is still in the menu.
 - To go live: the owner says go, then merge `test` into `main`.
 - Fixed on the live site the same night: the topic bars on the Big Picture page had lost their fill.
+
+## The 17 Votes On Hold: Published (December 2, 2026)
+
+- The owner approved all 17 drafts ("go"). They are in `editorial.json` under `votes`; the working copy is `drafts/held_votes_2026-12-02.json`. No votes are on hold now.
+- Each was written from the text voted on, with the count checked against the roll call and one outside source. Limits told to the owner: the two defense bills and four other long bills were read by contents and key sections, not every line; the EARLY Act count (394 to 6) rests on the roll call alone; "it went to the Senate" lines were not followed up for later action.
+- Found along the way: the House-passed 2027 defense bill carries the SAVE America Act as Division E; H.R. 1834 was turned into the health insurance tax credit extension; H.R. 6500 was an Africa trade bill before the Senate made it the stopgap funding bill.
