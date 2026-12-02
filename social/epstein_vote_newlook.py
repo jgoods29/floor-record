@@ -12,7 +12,7 @@ CSS = f'''<style>
 .sq{{display:flex;gap:6px}}.sq i{{width:18px;height:18px;border-radius:5px;display:block}}
 .tag{{font-size:21px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:{MUTED};line-height:1}}
 .k{{font-size:24px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:{PURPLE};line-height:1.2}}
-.h{{font-family:'Inter Tight';font-weight:800;font-size:96px;line-height:.96;letter-spacing:-.045em;margin:0}}
+.h{{font-family:'Inter Tight';font-weight:800;font-size:104px;line-height:.96;letter-spacing:-.045em;margin:0}}
 .sub{{font-size:36px;line-height:1.3;color:{MUTED};font-weight:500}}
 .body{{flex:1;min-height:0;display:flex;flex-direction:column;gap:22px}}
 .tile{{flex:1;min-height:0;border-radius:36px;background:{PT};padding:0 44px;display:flex;align-items:center;gap:32px}}
@@ -69,12 +69,12 @@ HOOK = ('Epstein 1: The House Voted 419 To 4', TAG,
     f'<h1 class="h" style="font-size:96px">The House Voted On The Blacked-Out Epstein Files</h1>'
     f'<div style="display:flex;align-items:flex-end;gap:30px"><div><div class="big" style="font-size:300px">419</div><div class="tag" style="margin-top:26px">Yea</div></div><div class="big" style="font-size:64px;color:#A3ABC0;letter-spacing:0;padding-bottom:76px">to</div><div><div class="big" style="font-size:300px">4</div><div class="tag" style="margin-top:26px">Nay</div></div></div>'
     f'</div><div class="foot"><div class="k" style="font-size:22px">Swipe For What It Does And Who Voted No &rarr;</div><div class="dots" aria-hidden="true">' + ''.join(f'<i style="width:{34 if k == 1 else 12}px;background:{PURPLE if k == 1 else "#DCD3F3"}"></i>' for k in range(1, N + 1)) + '</div></div>')
-SUE = ('Epstein 2: Three Groups Could Sue', TAG, head('What The Bill Would Do', f'3 Groups Could {P}Sue</span> If Epstein Records Are Held Back', 'They would sue the U.S. Attorney General, who runs the Justice Department.')
-    + tiles((num(1), 'State And Local Prosecutors', 'State attorneys general and district attorneys.'), (num(2), 'Epstein&rsquo;s Victims', 'In a federal court in the state where they live.'), (num(3), 'Members Of Congress', 'If they ask for records and do not get them.')) + foot(2))
-VICTIMS = ('Epstein 3: Victims Could Get Their Own Records', TAG, head('For Epstein&rsquo;s Victims', f'A Victim Could Get The {P}Full Records</span> About Them', 'They ask, and the Attorney General has to hand them over.')
-    + tiles((YES, 'Nothing About Them Blacked Out', 'Records about the victim and their family.'), (YES, 'FBI Interview Reports Included', 'The bill names those reports specifically.'), (NO, 'Not Other Victims&rsquo; Private Details', 'Those can still be blacked out.')) + foot(3))
-DOJ = ('Epstein 4: What The Justice Department Could Not Do', TAG, head('New Limits', f'What The Justice Department {P}Could Not Do</span>')
-    + tiles((NO, 'Use Legal Privileges', 'Such as attorney-client privilege, to hold records back.'), (NO, 'Black Out Text Without A Reason', 'Each one would need its own written reason.'), (NO, 'Refuse State Investigators', 'Even classified records, under court-approved security.'), cls='g') + foot(4))
+SUE = ('Epstein 2: Three Groups Could Sue', TAG, head('What It Does · 1 Of 3', f'3 Groups Could {P}Sue</span> Over Withheld Files', 'The lawsuit would be against the U.S. Attorney General.')
+    + tiles((num(1), 'State And Local Prosecutors', 'Attorneys general and district attorneys.'), (num(2), 'Epstein&rsquo;s Victims', 'In federal court in their home state.'), (num(3), 'Members Of Congress', 'If they ask for records and do not get them.')) + foot(2))
+VICTIMS = ('Epstein 3: Victims Could Get Their Full Files', TAG, head('What It Does · 2 Of 3', f'Victims Could Get Their {P}Full Files</span>', 'They ask. The Attorney General must hand them over.')
+    + tiles((YES, 'Nothing About Them Blacked Out', 'Includes records about their family.'), (YES, 'FBI Interview Reports Included', 'The bill names them specifically.'), (YES, 'Other Victims Stay Private', 'Their details can still be blacked out.')) + foot(3))
+DOJ = ('Epstein 4: Three New Limits On The Justice Department', TAG, head('What It Does · 3 Of 3', f'3 New Limits On The {P}Justice Department</span>')
+    + tiles((num(1), 'No Hiding Behind Legal Privilege', 'Such as attorney-client privilege.'), (num(2), 'A Written Reason For Every Blackout', 'Each one needs its own.'), (num(3), 'No Refusing State Investigators', 'Even classified records, under court-approved security.'), cls='g') + foot(4))
 def who(ini, name, seat): return (f'<div class="av">{ini}</div>', name, seat)
 NOES = ('Epstein 5: Who Voted No', TAG, head('Against The Grain', f'The 4 Who Voted {P}No</span>')
     + tiles(who('CH', 'Clay Higgins', 'Republican · Louisiana'), who('TM', 'Tom McClintock', 'Republican · California'), who('JR', 'John Rutherford', 'Republican · Florida'), who('PS', 'Pete Sessions', 'Republican · Texas'), cls='w')
@@ -82,11 +82,11 @@ NOES = ('Epstein 5: Who Voted No', TAG, head('Against The Grain', f'The 4 Who Vo
     + foot(5, 'Source: House roll call 333. Red is Republican.'))
 def was(cap, name, words, sub):
     return f'<div class="tile" style="flex-direction:column;align-items:flex-start;justify-content:center;gap:14px"><div class="k">{cap}</div><h3>{name}</h3><div style="display:flex;align-items:baseline;gap:18px"><div class="big" style="font-size:120px;line-height:.9">{words}</div><div class="tag">Words (About)</div></div><p style="margin:0">{sub}</p></div>'
-TWIST = ('Epstein 6: It Passed Under Another Bill Number', TAG, head('One Odd Detail', f'It Passed Under Another Bill&rsquo;s {P}Number</span>')
-    + '<div class="body">' + was('H.R. 185, January 2025', 'Responsible Legislating Act', '30,000', 'An unrelated bill.') + was('H.R. 185, December 2026', 'Epstein Files Transparency Act II', '2,800', 'The House replaced the whole text.') + '</div>'
+TWIST = ('Epstein 6: It Passed Under Another Bill Number', TAG, head('One Odd Detail', f'Same Bill Number, {P}New Bill</span>', 'The House swapped out the entire text of H.R. 185.')
+    + '<div class="body">' + was('H.R. 185, January 2025', 'Responsible Legislating Act', '30,000', 'An unrelated bill.') + was('H.R. 185, December 2026', 'Epstein Files Transparency Act II', '2,800', 'The bill the House passed.') + '</div>'
     + foot(6, 'Source: official text of H.R. 185 at each step'))
-NEXT = ('Epstein 7: What Happens Next', TAG, head('From Here', f'What Happens {P}Next</span>')
-    + tiles((num(1), 'The Senate', 'It has to pass there too.'), (num(2), 'The President', 'Then it would go to him to sign.'), (num(3), 'Until Then', 'The 2025 Epstein files law stays as it is.')) + foot(7, 'Source: how a bill becomes law'))
+NEXT = ('Epstein 7: What Happens Next', TAG, head('What Happens Next', f'Next Stop: {P}The Senate</span>')
+    + tiles((num(1), 'The Senate Votes', 'It has to pass there too.'), (num(2), 'The President Signs', 'Then it would become law.'), (num(3), 'Until Then', 'The 2025 Epstein files law stays as it is.')) + foot(7, 'Source: how a bill becomes law'))
 FOLLOW = ('Epstein 8: Two Ways To Follow Along', TAG, head('Check The Record', f'See How {P}Your</span> Representative Voted')
     + '<div class="body">'
     + f'<div class="tile w" style="flex-direction:column;align-items:flex-start;justify-content:center;gap:10px"><div class="k">The Website</div><h3>Every Vote, In Plain English</h3><p style="margin:0">Look up any member by ZIP code.</p></div>'
