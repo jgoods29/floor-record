@@ -624,6 +624,12 @@
   "one_sentence": "The bill would change the federal definition of a tipped employee so that an employee's job duties no longer affect whether they qualify as tipped.",
   "short": "Under current federal law, employers may pay tipped employees less than the federal minimum wage if tips make up the difference, and a worker counts as tipped if they regularly receive more than $30 a month in tips. This bill would broaden the definition of a tipped employee to include any worker who receives tips and other cash wages for a work period at a rate at least equal to the federal minimum wage, regardless of their duties. The work period would be set by the employer."
  },
+ "hr-2332": {
+  "basis": "summary",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "The SHARE Act of 2026 would require the FBI to give state occupational or professional licensing authorities criminal history records to run background checks on people seeking licenses in states that belong to an interstate licensing compact.",
+  "short": "The bill requires the Federal Bureau of Investigation to provide criminal history record information to a state occupational or professional licensing authority so it can run background checks on applicants seeking a license to practice in a member state of an interstate compact. Interstate compacts are agreements between states that make it easier for license holders in one state to work in other member states. Under the bill, a state licensing authority may not share the criminal history information with the compact's commission, other state entities or licensing authorities, or the public. The licensing authority may, however, tell the commission that a background check was completed and whether the applicant's check was satisfactory."
+ },
  "hr-2347": {
   "basis": "summary",
   "model": "claude-haiku-5-5",
@@ -1009,6 +1015,12 @@
   "one_sentence": "The bill would require HHS to weigh additional safety factors when placing unaccompanied alien children, including secure placement for certain older children with gang-related ties and stricter checks on sponsors.",
   "short": "The bill requires the Department of Health and Human Services to consider a child's danger to self, danger to the community, and flight risk when choosing the least restrictive placement, which is currently optional. It requires secure placement for children aged 13 or older who have gang-related markings or tattoos or a history of gang-related arrests or criminal conduct. For potential sponsors, HHS must collect and share with the Department of Homeland Security information on all adult household members, including background and criminal records check results. The bill also prohibits placing a child with a sponsor who is unlawfully present in the United States."
  },
+ "hr-4382": {
+  "basis": "summary",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "The bill directs the Treasury to mint and issue commemorative coins for the 2028 Summer Olympic and Paralympic Games in Los Angeles and the 2034 Winter Games in Salt Lake City.",
+  "short": "The bill requires the Department of the Treasury to mint and issue commemorative coins marking the 2028 Olympic and Paralympic Games in Los Angeles, California, and the 2034 Olympic and Paralympic Winter Games in Salt Lake City, Utah. Surcharges collected from the sale of these coins would be paid promptly to Olympic organizations named in the bill. The payments are to be used for purposes related to hosting the games and for legacy programs."
+ },
  "hr-4405": {
   "model": "claude-haiku-5-5",
   "one_sentence": "Requires the Justice Department to publish its unclassified records related to the investigation and prosecution of Jeffrey Epstein in a searchable, downloadable format.",
@@ -1018,6 +1030,12 @@
   "model": "claude-haiku-5-5",
   "one_sentence": "The bill would require the U.S. representative at the World Bank's International Bank for Reconstruction and Development to keep pushing for a pause on new loans and payments to Burma, unless the Treasury Department finds this is not in the national interest.",
   "short": "The No New Burma Funds Act directs the U.S. Executive Director at the International Bank for Reconstruction and Development (IBRD), part of the World Bank, to advocate for and vote in favor of a continued pause on disbursements and new financing commitments to Burma. The pause would continue unless the Department of the Treasury determines it is not in the national interest. The World Bank paused disbursements and new financing to Burma after a 2021 military coup there."
+ },
+ "hr-4449": {
+  "basis": "summary",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "The bill would require the Securities and Exchange Commission to create small business offices within three of its divisions, coordinating with its existing small business capital formation advocate.",
+  "short": "The bill directs the Securities and Exchange Commission (SEC) to set up an Office of Small Business in each of three divisions: Corporation Finance, Investment Management, and Trading and Markets. These offices must coordinate with the SEC's existing Office of the Advocate for Small Business Capital Formation on rules and policy priorities related to raising capital."
  },
  "hr-4464": {
   "basis": "summary",
@@ -1647,6 +1665,12 @@
   "one_sentence": "The bill would expand federal tax deductions for personal theft and casualty losses, including losses from fraud, and adjust related refund and retirement plan rules.",
   "short": "The bill removes the current limit that allows personal casualty losses to be deducted only when they stem from a federal or state declared disaster, or when they offset personal casualty gains. It lets taxpayers claim a deduction for theft losses involving fraud, deceit, or misrepresentation in the year the losses occur, rather than the year they are discovered. The bill also extends the deadline for related refund claims to at least one year after discovery, and for early retirement plan withdrawals tied to such losses, it waives the 10% penalty and allows one year to repay the distribution."
  },
+ "hr-9503": {
+  "basis": "summary",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "This bill renames the U.S. Secret Service Uniformed Division as the U.S. Secret Service Police and updates federal legal references to match.",
+  "short": "The bill changes the name of the U.S. Secret Service Uniformed Division to the U.S. Secret Service Police. It also revises federal statutory references so that they use the new name. The official summary is based on draft text and may differ from the bill as introduced."
+ },
  "hr-9576": {
   "model": "claude-haiku-5-5",
   "one_sentence": "The bill would give statutory authority to a National Fraud Enforcement Division in the Department of Justice that investigates and prosecutes fraud against taxpayer dollars and taxpayer-funded programs.",
@@ -2195,6 +2219,12 @@
   "one_sentence": "The Local Access to Courts Act would add College Station, Texas, and El Centro, California, to the places where federal court must be held in their respective districts.",
   "short": "The bill adds College Station to the list of locations where federal court must be held in the Galveston Division of the Southern District of Texas. It also adds El Centro to the list of locations where federal court must be held in the Southern District of California."
  },
+ "s-3296": {
+  "basis": "summary",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "This bill would let nurse practitioners and physician assistants, within their scope of practice, prescribe treatment, certify injuries, and take part in exams for injured federal workers under the federal workers' compensation program.",
+  "short": "Under current law, only physicians can perform certain roles in the federal workers' compensation program for injured federal workers. This bill would allow nurse practitioners and physician assistants, acting within their scope of practice, to prescribe or recommend treatment and provide prescribed treatment. It would also allow them to certify the nature of an injury and its probable extent of disability. In addition, they could take part, together with a physician designated by the Department of Labor, in a mandatory workers' compensation examination of an injured worker."
+ },
  "s-331": {
   "model": "claude-haiku-5-5",
   "one_sentence": "The HALT Fentanyl Act would permanently place fentanyl-related substances as a class into Schedule I of the Controlled Substances Act and apply the same penalties used for fentanyl analogues.",
@@ -2238,6 +2268,12 @@
   "model": "claude-haiku-5-5",
   "one_sentence": "This bill extends until June 12, 2026, the authorities in Title VII of the Foreign Intelligence Surveillance Act, which govern collecting foreign intelligence from targets outside the United States.",
   "short": "The bill extends the authorities of Title VII of the Foreign Intelligence Surveillance Act (FISA) until June 12, 2026. Title VII generally covers surveillance and other methods of gathering foreign intelligence directed at targets outside the United States. It includes Section 702, which concerns acquiring communications of non-U.S. persons believed to be outside the United States. Information about U.S. persons may incidentally be collected this way and later searched under certain circumstances."
+ },
+ "s-4631": {
+  "basis": "summary",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "The bill would extend whistleblower protections for employees of federal contractors and grant recipients to cover refusing unlawful orders and certain current or former state, local, or tribal government workers.",
+  "short": "The bill expands existing whistleblower protections for employees of federal contractors and grant recipients. Under current law, these workers are protected from reprisal, such as firing, demotion, or discrimination, for disclosing certain misconduct involving federal funds. The bill would also protect employees who refuse an order that would require violating a law, rule, or regulation related to a federal contract or grant, and would cover current or former state, local, or tribal government employees. It also bars waiving these protections in predispute arbitration agreements and prohibits executive branch officials from asking contractors or grant recipients to retaliate against protected employees, with agencies authorized to propose discipline against officials who do so."
  },
  "s-4668": {
   "basis": "summary",
@@ -2301,6 +2337,12 @@
   "model": "claude-haiku-5-5",
   "one_sentence": "The bill would bar federally funded schools from letting people whose biological sex at birth was male take part in athletic programs designated for women or girls.",
   "short": "The bill generally prohibits school athletic programs from allowing individuals whose biological sex at birth was male to participate in programs designated for women or girls. It would treat such participation as a violation of Title IX, the federal law that bans sex discrimination in federally funded education programs, including public schools and colleges. Under the bill, sex is defined by an individual's reproductive biology and genetics at birth."
+ },
+ "s-921": {
+  "basis": "summary",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "Tyler's Law would require the federal Substance Abuse and Mental Health Services Administration to study fentanyl testing in hospital emergency departments for overdose patients and then issue guidance based on the results.",
+  "short": "The bill directs the Substance Abuse and Mental Health Services Administration (SAMHSA) to study how often hospital emergency departments test overdose patients for fentanyl or related substances, what resources such testing would require, and how it may affect patients. Within nine months after the study is completed, SAMHSA must issue guidance on whether such testing should be routine, how clinicians can know which substances are being tested for, how testing may affect future overdose risk and other health outcomes, and what federal resources are available to help emergency departments implement it."
  },
  "sconres-22": {
   "basis": "summary",

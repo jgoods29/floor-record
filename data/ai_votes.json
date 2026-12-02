@@ -3683,6 +3683,18 @@
   "plain": "The House voted 213 to 210 to approve the rules for debating changes the Senate made to a bill excluding certain damages from taxable income, received for sexual acts or sexual contact. This was a procedural step that sets how debate will proceed, not a vote on the bill itself.",
   "v": 2
  },
+ "2026-332": {
+  "model": "claude-haiku-5-5",
+  "name": "Bipartisan American Affordability and Jobs Act",
+  "plain": "The House voted 249 to 176 to accept the Senate's changes to the bill. The bill would speed up federal permits for many projects, including energy projects, and limit some environmental and historic-preservation reviews. It would also exclude certain damages from sexual-misconduct lawsuits from federal income tax.",
+  "v": 2
+ },
+ "2026-333": {
+  "model": "claude-haiku-5-5",
+  "name": "Responsible Legislating Act",
+  "plain": "The House passed the Responsible Legislating Act, 419 to 4. The bill, which combines several measures, would strengthen disclosure requirements for Jeffrey Epstein-related Justice Department records and allow lawsuits to enforce them, along with changes to retirement accounts, penalties for certain sex offenses, and some additional funding for several federal departments.",
+  "v": 2
+ },
  "2026-34": {
   "model": "claude-haiku-5-5",
   "name": "Rule Package on Pregnancy Centers, Campus Pregnancy Info, and Minnesota Land",
