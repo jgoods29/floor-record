@@ -87,3 +87,11 @@ Restore point: the branch `before-redesign-2026-11-27` is the site exactly as it
 - Fix when building: on the home concept the second score number is purple. Purple is never Yea or Nay, so scores are navy on every page.
 - Keep on the real pages, restyled: the click-to-see-who-voted squares, full roll call, and the member topic and year tables.
 - The owner shared https://jellykit.site/ as a site whose feel they like, for how it shows it is helpful.
+
+## New Look: Built On The Test Site (December 2, 2026)
+
+- The full new look is on the `test` branch and shows at https://jgoods29.github.io/floor-record-preview/. The live site does not have it.
+- What changed there: `static/look.css` (the whole new look, loaded after style.css), a new home page, a rebuilt vote page top and order, a rebuilt member page top, a signup band at the bottom of every page (the mid-page signup boxes were removed), and all scores in navy.
+- Left off the new home page for now: the "Your Page" card, the "Try" example searches, and the "New to all this?" link. Start Here is still in the menu.
+- To go live: the owner says go, then merge `test` into `main`.
+- Fixed on the live site the same night: the topic bars on the Big Picture page had lost their fill.
