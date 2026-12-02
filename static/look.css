@@ -251,3 +251,13 @@ a.numlink:hover { color: var(--purple); }
 .nl-feat { justify-content: center; }
 .nl-fname { margin-bottom: 0; align-self: center; } .nl-feat h3 { margin-top: 8px; } .nl-feat .nl-share { align-self: center; }
 .nl-topics { justify-content: center; }
+
+/* one layout for every story card: label pinned to the top, headline centered in the middle, detail line pinned to the
+   bottom. Cards in a row are the same height, so the labels line up and the detail lines line up. */
+.nl-story { justify-content: space-between; align-items: center; text-align: center; min-height: 340px; gap: 18px; }
+.nl-story > .nl-k, .nl-story > .nl-fname { margin: 0; align-self: center; }
+.nl-story h3 { margin: auto 0; font-size: 30px; text-wrap: balance; }
+.nl-story p { margin: 0; min-height: 1.5em; }
+.nl-feat h3 { margin: auto 0; }
+.nl-feat .nl-share { align-self: center; }
+@media (max-width: 820px) { .nl-story { min-height: 260px; } .nl-story h3 { font-size: 27px; } }

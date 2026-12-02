@@ -50,16 +50,16 @@
 {% if matchups or news[1:] or featured %}<section class="nl-sec" aria-labelledby="look-h"><div class="wrap">
 <div class="nl-k">From The Record</div><h2 class="h2" id="look-h">Worth A Closer Look</h2>
 <div class="nl-stories">
-{% for n in news[1:] %}{% if cards.n < 3 %}<a class="nl-story" href="{{ root }}{{ n.v.pre }}votes/{{ n.v.id }}/"><div class="nl-k">The Roll Call</div><h3>{{ n.label }}</h3></a>{% set cards.n = cards.n + 1 %}{% endif %}{% endfor %}
-{% for x in matchups %}{% if cards.n < 3 %}<a class="nl-story" href="{{ root }}matchups/{{ x.slug }}/"><div class="nl-k">Head To Head</div><h3>{{ x.label }}</h3></a>{% set cards.n = cards.n + 1 %}{% endif %}{% endfor %}
-{% for v in featured[:3] %}{% if cards.n < 3 and (not big or (v.pre ~ v.id) != (big.pre ~ big.id)) %}<a class="nl-story" href="{{ root }}{{ v.pre }}votes/{{ v.id }}/"><div class="nl-k">{{ v.chamber }} Vote · {{ v.info.outcome }}</div><h3>{{ v.f_name }}</h3><p>{{ v.totals.yea }} to {{ v.totals.nay }}</p></a>{% set cards.n = cards.n + 1 %}{% endif %}{% endfor %}
+{% for n in news[1:] %}{% if cards.n < 3 %}<a class="nl-story" href="{{ root }}{{ n.v.pre }}votes/{{ n.v.id }}/"><div class="nl-k">The Roll Call</div><h3>{{ n.label }}</h3><p>{{ n.v.chamber }} · {{ n.v.date|nicedate }} · {{ n.v.totals.yea }} to {{ n.v.totals.nay }}</p></a>{% set cards.n = cards.n + 1 %}{% endif %}{% endfor %}
+{% for x in matchups %}{% if cards.n < 3 %}<a class="nl-story" href="{{ root }}matchups/{{ x.slug }}/"><div class="nl-k">Head To Head</div><h3>{{ x.label }}</h3><p>Compare their votes side by side</p></a>{% set cards.n = cards.n + 1 %}{% endif %}{% endfor %}
+{% for v in featured[:3] %}{% if cards.n < 3 and (not big or (v.pre ~ v.id) != (big.pre ~ big.id)) %}<a class="nl-story" href="{{ root }}{{ v.pre }}votes/{{ v.id }}/"><div class="nl-k">{{ v.chamber }} Vote · {{ v.info.outcome }}</div><h3>{{ v.f_name }}</h3><p>{{ v.chamber }} · {{ v.date|nicedate }} · {{ v.totals.yea }} to {{ v.totals.nay }}</p></a>{% set cards.n = cards.n + 1 %}{% endif %}{% endfor %}
 </div>
 {% if trending %}<div class="nl-topics"><span class="nl-k">Topics</span>{% for t in trending[:4] %}<a class="pilllink" href="{{ root }}topics/{{ t.key }}/">{{ t.name }}</a>{% endfor %}<a class="pilllink" href="{{ root }}topics/">All Topics</a></div>{% endif %}
 </div></section>{% endif %}
 
 {% if brief.coming %}<section class="nl-sec g" aria-labelledby="next-h"><div class="wrap">
 <div class="nl-k">On The Schedule</div><h2 class="h2" id="next-h">Coming Up</h2>
-<div class="nl-stories">{% for i in brief.coming %}<a class="nl-story" style="min-height:220px" href="{{ root }}{{ i.url if not i.outside else 'upcoming/' }}"><div class="nl-k">House · {{ i.how_label }}</div><h3>{{ i.name }}</h3><p>{{ i.label }}{% if i.topic %} · {{ i.topic }}{% endif %}</p></a>{% endfor %}</div>
+<div class="nl-stories">{% for i in brief.coming %}<a class="nl-story" href="{{ root }}{{ i.url if not i.outside else 'upcoming/' }}"><div class="nl-k">House · {{ i.how_label }}</div><h3>{{ i.name }}</h3><p>{{ i.label }}{% if i.topic %} · {{ i.topic }}{% endif %}</p></a>{% endfor %}</div>
 <p class="small muted" style="margin-top:18px">On the House schedule. The schedule can change.</p>
 <a class="nl-more" style="margin-top:10px" href="{{ root }}upcoming/">Everything coming up &rarr;</a>
 </div></section>{% endif %}
