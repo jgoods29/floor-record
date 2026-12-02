@@ -1,6 +1,12 @@
 {
- "checked": "2026-12-01",
- "compare": null,
+ "checked": "2026-12-02",
+ "compare": {
+  "earlier": "ih",
+  "from_earlier": 0.763,
+  "kept": 0.788,
+  "later": "eh",
+  "verdict": "similar"
+ },
  "review": false,
  "versions": [
   {
@@ -12,6 +18,18 @@
    "short_titles": [],
    "stage": "As introduced in the House",
    "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr3100ih/html/BILLS-119hr3100ih.htm"
+  },
+  {
+   "chars": 2981,
+   "code": "eh",
+   "full_text": true,
+   "parts": [],
+   "sections": 2,
+   "short_titles": [
+    "Comprehensive Health and Integrity in Licensing and Documentation Act of 2026"
+   ],
+   "stage": "As passed by the House",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr3100eh/html/BILLS-119hr3100eh.htm"
   }
  ]
 }
