@@ -128,3 +128,12 @@ Restore point: the branch `before-redesign-2026-11-27` is the site exactly as it
 
 - Epstein post, first slide wording chosen by the owner on December 2: "The House Voted 419 To 4 To Let Victims Sue Over The Epstein Files." True to the text: victims are one of three groups the bill lets sue (slide 2 names all three).
 - Instagram sharpness was tested on December 2, 2026: the same slide at exact size (1080 by 1350) PNG, exact size JPEG, and double size (2160 by 2700) PNG. The owner found double size looked best. Double-size PNG stays the standard. Do not switch to exact size on the advice of online guides; it was tried.
+
+## The New Look Is Live (December 2, 2026)
+
+- The owner said "let's take the new look live to the main site." `test` was merged into `main` the same day. Restore point for the old look: branch `before-new-look-2026-12-02`.
+- Checked before going live: 24 page types at computer and phone width (no sideways scrolling, no script errors), ZIP lookup, search, the subscribe box, the squares toggle, the representative button, all 29 tests, and a Friday email preview (the emails have their own layout and did not change).
+- Held back: the two draft "How Would You Vote?" questions (2026-333, 2026-332) are in `drafts/questions_waiting_for_approval.json`, not on the site, because the owner has not approved their wording. That section stays hidden until a week has approved questions.
+- Live but still the owner's to confirm or change: the five trending pills (`data/in_the_news.json` short names and `data/pulse.json`) and the three feature names.
+- The ZIP line now reads "Your ZIP code stays on your device. We only save it if you subscribe."
+- From here, new looks still go to the test site first (`test` branch), then to `main` on the owner's go.
