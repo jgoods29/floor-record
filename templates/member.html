@@ -23,7 +23,7 @@
 <div class="eyebrow"><a href="{{ root }}{{ c }}members/" style="text-decoration:none;color:inherit">Members</a><span aria-hidden="true">·</span><span>{{ ch.name }}</span><span aria-hidden="true">·</span><span>{{ state_name }}</span></div>
 
 <section class="stack" style="gap:28px;margin-top:-40px">
-<div class="nl-mtop"><div class="nl-mav {{ p.party }}" aria-hidden="true">{{ p.initials }}</div>
+<div class="nl-mtop">{% set shp = state_shape(p.state) %}<div class="nl-mav {{ p.party }}{% if shp %} shape{% endif %}" aria-hidden="true">{% if shp %}{{ shp|safe }}<span>{{ p.state }}</span>{% else %}{{ p.initials }}{% endif %}</div>
 <div><span class="nl-ppill {{ p.party }}">{{ p.party_name }}</span>
 <h1 class="h1 keepcase">{{ p.name }}</h1>
 <div class="nl-role"><b>{{ 'Delegate' if p.delegate else ch.title }}, {{ seat_long }}</b>{% if p.house_since %} · In the {{ ch.name }} since {{ p.house_since|nicedate }}{% if p.term_end %} · {{ 'Left office' if p.left else 'Current term ends' }} {{ p.term_end|nicedate }}{% endif %}{% endif %}</div></div></div>

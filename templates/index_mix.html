@@ -25,7 +25,7 @@
 <a class="nl-game{% if news %} nl-news{% endif %}" href="{{ root }}{{ big.pre }}votes/{{ big.id }}/"><div class="nl-tagrow">{% if news %}<span class="pill nl-hot">In The News</span>{% endif %}<span class="pill">{{ big.info.outcome }}</span>{{ big.chamber }} · {{ big.date|nicedate }}</div>
 <h3>{{ big.info.name }}</h3>
 <div class="nl-pts"><b>{{ big.totals.yea }}</b><s>to</s><b>{{ big.totals.nay }}</b></div>
-<div class="nl-split"><b>Yea:</b> {{ big.mix.yea.text }}{% if big.totals.nay %} · <b>Nay:</b> {{ big.mix.nay.text }}{% endif %}</div></a>
+<div class="nl-split"><b>Yea:</b> {{ big.mix.yea.text }}{% if big.totals.nay %} · <b>Nay:</b> {{ big.mix.nay.text }}{% endif %}</div><div class="nl-gamearc">{{ vote_arc(big, False)|safe }}</div></a>
 <div class="nl-side">{% for v in rest %}
 <a class="nl-game sm" href="{{ root }}{{ v.pre }}votes/{{ v.id }}/"><div class="nl-tagrow"><span class="pill">{{ v.info.outcome }}</span>{{ v.chamber }} · {{ v.date|nicedate }}</div><h3>{{ v.briefname }}</h3><div class="nl-pts"><b>{{ v.totals.yea }}</b><s>to</s><b>{{ v.totals.nay }}</b></div></a>{% endfor %}
 </div></div>

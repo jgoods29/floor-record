@@ -14,6 +14,7 @@
 {% if v.kind == 'standard' %}<input type="checkbox" id="nl-sq" class="sr nl-sqbox"><div class="nl-sqrow"><label for="nl-sq" class="btn"><span class="a">Show Each Member As A Square</span><span class="b">Hide The Squares</span></label><span class="small muted">Select a number to see who voted that way.</span></div>{% endif %}
 
 {% if v.kind == 'standard' %}
+<div class="nl-floor">{{ vote_arc(v)|safe }}<div class="nl-floorkey"><span><i class="aD"></i>Democrat</span><span><i class="aR"></i>Republican</span>{% if v.by_party.get('I') %}<span><i class="aI"></i>Independent</span>{% endif %}{% if v.totals.nv or v.totals.present %}<span><i class="ao"></i>Did Not Vote</span>{% endif %}</div></div>
 <div class="score split3">
 <div><a class="big xl numlink" href="#voted-yea" data-open="voted-yea" aria-label="{{ v.totals.yea }} voted Yea. See who.">{{ v.totals.yea }}</a><div class="name">Yea</div><div class="muted" style="font-size:16px">{{ v.info.yea|capfirst }}</div>
 <div class="who-line">{{ v.mix.yea.text }}</div>
@@ -25,6 +26,7 @@
 <div class="who-line">{{ v.mix.nv.text }}</div>
 <div class="seats" aria-hidden="true">{% for party, who in seats.nv %}<span class="seat out {{ party }}" title="{{ who }}"></span>{% endfor %}</div></div>
 </div>
+{{ margin_bar(v, v.chamber|default('house')|lower)|safe }}
 <div class="legend"><span>Each square is one member.</span><span><i class="seat R"></i>Republican</span><span><i class="seat D"></i>Democrat</span>{% if v.by_party.get('I') %}<span><i class="seat I"></i>Independent</span>{% endif %}</div>
 {% else %}
 <p class="lede">This was a special roll call (such as a quorum call or the election of the Speaker). It is listed for the record but is not counted in any member's statistics.</p>

@@ -301,6 +301,78 @@ def committee_short(name):
     return re.sub(r"^Joint Committee (of Congress )?on (the )?", "", name).strip()
 
 
+def vote_arc(v, label=True):
+    """One vote drawn as the floor: a half-circle with one seat per member. Yea fills from the left,
+    Nay from the right, and anyone who did not vote sits between them as an open ring. Colour is the
+    member's party, never the vote, so a cross-party vote shows up as mixed colours on one side."""
+    import math
+    bp = v.get("by_party") or {}
+    def n(party, key): return int((bp.get(party) or {}).get(key, 0) or 0)
+    def side(key, flip):
+        parts = sorted(((n(p, key), p) for p in ("D", "R", "I")), reverse=True)
+        seq = [p for c, p in parts for _ in range(c)]
+        return seq[::-1] if flip else seq
+    yea, nay = side("yea", False), side("nay", True)
+    mid = [p + "o" for key in ("present", "nv") for p in ("D", "I", "R") for _ in range(n(p, key))]
+    kinds = yea + mid + nay
+    total = len(kinds)
+    if total < 20:
+        return ""
+    rows = 11 if total > 300 else (5 if total > 60 else 4)
+    inner, outer, cx, cy = (92.0, 214.0, 230.0, 222.0)
+    radii = [inner + (outer - inner) * i / (rows - 1) for i in range(rows)]
+    share = [r / sum(radii) for r in radii]
+    per_row = [int(total * sh) for sh in share]
+    for i in sorted(range(rows), key=lambda i: total * share[i] - per_row[i], reverse=True)[: total - sum(per_row)]:
+        per_row[i] += 1
+    spots = []
+    for r, k in zip(radii, per_row):
+        for j in range(k):
+            spots.append((math.pi * (1 - (j + 0.5) / k), r))
+    spots.sort(key=lambda sp: (-sp[0], sp[1]))
+    rad = 4.4 if rows == 11 else (9.0 if rows == 5 else 10.0)
+    dots = "".join(f'<circle class="a{kind}" cx="{cx + r * math.cos(a):.1f}" cy="{cy - r * math.sin(a):.1f}" r="{rad if len(kind) == 1 else rad - 1}"/>'
+                   for (a, r), kind in zip(spots, kinds))
+    t = v["totals"]
+    said = f'{t["yea"]} voted Yea and {t["nay"]} voted Nay. Each dot is one member, coloured by party.'
+    lab = (f'<text x="18" y="252" class="al">Yea</text><text x="442" y="252" text-anchor="end" class="al">Nay</text>' if label else "")
+    return f'<svg class="nl-arc" viewBox="0 0 460 {258 if label else 232}" role="img" aria-label="{said}">{dots}{lab}</svg>'
+
+
+def margin_bar(v, chamber="house"):
+    """A bar of the votes cast: Yea from the left, Nay from the right, each split by party, with a
+    tick at the number needed when the record says what that was."""
+    bp, t = v.get("by_party") or {}, v["totals"]
+    cast = t["yea"] + t["nay"]
+    if not cast:
+        return ""
+    def segs(key):
+        parts = sorted(((int((bp.get(p) or {}).get(key, 0) or 0), p) for p in ("D", "R", "I")), reverse=True)
+        return "".join(f'<i class="m{p}" style="flex:{c}"></i>' for c, p in parts if c)
+    rule = str(v.get("type") or v.get("requirement") or "")
+    need, why = None, ""
+    if "2/3" in rule:
+        need, why = -(-2 * cast // 3), "two-thirds of those voting"
+    elif rule in ("1/2", "YEA-AND-NAY", "RECORDED VOTE"):
+        need, why = cast // 2 + 1, "a majority of those voting"
+    tick = (f'<span class="nl-need" style="left:{100.0 * need / cast:.2f}%"><b>{need} needed</b></span>' if need else "")
+    note = f'<div class="nl-mnote">It needed {need}: {why}.</div>' if need else ""
+    return (f'<div class="nl-margin" aria-hidden="true"><div class="nl-mbar"><span class="y" style="flex:{t["yea"]}">{segs("yea")}</span>'
+            f'<span class="n" style="flex:{t["nay"]}">{segs("nay")}</span>{tick}</div>'
+            f'<div class="nl-mends"><span>Yea {t["yea"]}</span><span>Nay {t["nay"]}</span></div>{note}</div>')
+
+
+_SHAPES = None
+def state_shape(abbr):
+    global _SHAPES
+    if _SHAPES is None:
+        f = ROOT / "data" / "state_shapes.json"
+        import json as _json
+        _SHAPES = _json.loads(f.read_text()) if f.exists() else {}
+    d = _SHAPES.get(abbr)
+    return f'<svg viewBox="0 0 100 100" aria-hidden="true"><path d="{d}"/></svg>' if d else ""
+
+
 def seat_chart(counts, total=435, rows=11):
     """A half-circle of dots, one per voting seat, as SVG. Democrats sit on the left and Republicans
     on the right, as in the chamber; vacant seats and independents fall between them."""
@@ -520,6 +592,7 @@ def main():
             rest, capped = rest[:end], True
         return text[:cut], rest, capped
     env.filters["sumparts"] = sumparts
+    env.globals.update(vote_arc=vote_arc, margin_bar=margin_bar, state_shape=state_shape)
     env.filters.update(nicedate=nicedate, comma=lambda n: f"{n:,}", capfirst=capfirst,
                        times=lambda n: "once" if n == 1 else f"{n:,} times",
                        lcfirst=lambda t: t)  # outcomes keep their capitals after a colon
