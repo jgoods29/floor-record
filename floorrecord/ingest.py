@@ -14,7 +14,7 @@ import re
 import sys
 import time
 import xml.etree.ElementTree as ET
-from datetime import date, datetime
+from datetime import date, datetime, timedelta
 
 from .common import DATA, NotFound, config, fetch, read_json, write_json
 
@@ -562,7 +562,13 @@ def main():
     ingest_bills(votes, cfg["congress"], also=[i["slug"] for w in upcoming.get("weeks", []) for i in w["items"]] + senate_slugs)
     from .texts import ingest_texts
     linked = [g.get("bill") for m in (read_json(DATA / "matchups.json") or []) for g in (m.get("groups") or []) if g.get("bill")]
-    ingest_texts(read_json(DATA / "bills.json", {}), cfg["congress"], first=linked + senate_slugs[::-1])
+    recent = (date.today() - timedelta(days=10)).isoformat()
+    just_voted = []
+    for v in votes:
+        parsed = parse_legis(v.get("legis") or "")
+        if parsed and v.get("date", "") >= recent and re.search(r"pass|concur|agree", v.get("question", ""), re.I):
+            just_voted.append(bill_slug(*parsed))
+    ingest_texts(read_json(DATA / "bills.json", {}), cfg["congress"], first=linked + senate_slugs[::-1], just_voted=just_voted)
     matched = [m.get(k) for m in (read_json(DATA / "matchups.json") or []) for k in ("a", "b")]
     ingest_member_bills({p[0] for v in votes for p in v["positions"]} | set(read_json(DATA / "senators.json") or {}), cfg["congress"], first=set(matched))
     from .explain import ai_summaries, ai_vote_lines

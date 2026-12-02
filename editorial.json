@@ -1,5 +1,5 @@
 {
-  "_about": "Wording a person has approved. 'pins' puts votes at the top of the home page for 90 days. 'votes' sets the name, outcome and one-line explanation for a vote, and always wins over AI or automatic wording. 'carried' marks a bill the Senate is using to carry a different, larger package: Senate vote pages on or after 'since' show the note in place of the summary of the original bill, and the bill page shows the note at the top. 'bills' holds a one-sentence and a short summary a person wrote from the bill's text; it replaces the AI summary. 'reviewed' lists bills whose text changed a lot and whose summary a person has checked against the latest text, with the date and what was checked. A 'carried' entry may also hold 'upcoming': one line shown in the Week Ahead email when the House schedules a vote on the Senate's version. 'changes' holds hand-written lines for the 'How This Bill Changed' timeline on a bill page: per version code, 'what' (one plain sentence), 'added' and 'kept' (short labels). Write them only after reading that version's text.",
+  "_about": "Wording a person has approved. 'pins' puts votes at the top of the home page for 90 days. 'votes' sets the name, outcome and one-line explanation for a vote, and always wins over AI or automatic wording. 'carried' marks a bill the Senate is using to carry a different, larger package: Senate vote pages on or after 'since' show the note in place of the summary of the original bill, and the bill page shows the note at the top. 'bills' holds a one-sentence and a short summary a person wrote from the bill's text; it replaces the AI summary. 'reviewed' lists bills whose text changed a lot and whose summary a person has checked against the latest text, with the date and what was checked. A 'carried' entry may also hold 'upcoming': one line shown in the Week Ahead email when the House schedules a vote on the Senate's version. 'changes' holds hand-written lines for the 'How This Bill Changed' timeline on a bill page: per version code, 'what' (one plain sentence), 'added' and 'kept' (short labels). Write them only after reading that version's text. 'reviewed_votes' is a list of vote ids a person has taken off hold after reading the text voted on (see floorrecord/hold.py).",
   "pins": [
     "2026-317",
     "2026-320",
@@ -122,6 +122,10 @@
     "hr-2347": {
       "on": "2026-11-18",
       "checked": "Saved and read the table of contents and the key sections of the text the Senate is debating: Senate Amendment 6883, printed in the Congressional Record of November 10, 2026, pages S5471 to S5520 (data/texts/full/hr-2347.samdt6883.txt.gz). It has three divisions: environmental review and permitting (NEPA, Clean Water Act, Endangered Species Act, nuclear licensing), energy (power lines, geothermal, hydropower, offshore energy, mining mill sites, historic preservation), and the original Survivor Justice Tax Prevention Act as Division C. Checked the permit deadlines, the 150-day limit on lawsuits, and Division C against the Schumer Vs. Van Hollen row. They match. The whole 499,000 characters were not read word for word."
+    },
+    "hr-1681": {
+      "on": "2026-12-02",
+      "checked": "False alarm. The publisher's file for H.R. 1681 as introduced holds the text of H.R. 1680 (its own heading says 'H. R. 1680'), so the comparison with the House-passed text is between two different bills. The House-passed text is the Expediting Federal Broadband Deployment Reviews Act, matching the site's name."
     }
   },
   "changes": {
@@ -154,5 +158,6 @@
         "what": "The House replaced the whole text with a different bill about the Justice Department's Epstein records, and passed it under the same bill number."
       }
     }
-  }
+  },
+  "reviewed_votes": []
 }

@@ -17,6 +17,7 @@ from .ingest import BILL_LABELS, bill_label, bill_slug, load_votes
 from .senate import load_senate_votes
 from .stats import PARTY_NAMES, compute, pick_featured
 from .changes import bill_changes
+from . import hold
 
 STATES = {
     "AL": "Alabama", "AK": "Alaska", "AZ": "Arizona", "AR": "Arkansas", "CA": "California", "CO": "Colorado",
@@ -443,6 +444,7 @@ def main():
         info = v["info"]
         info["rule_name"], info["rule_plain"] = info["name"], info["plain"]
         apply_wording(info, v["id"], ai_votes, editorial)
+        hold.apply(v, bills.get(v["slug"]), changed_bills, editorial, "House", title_case)
         v["topic"] = topic_name(v["issue"]) if v["issue"] else ""
         names = [v["topic"]] if v["topic"] else []
         if v["slug"]:
@@ -473,6 +475,7 @@ def main():
             info = v["info"]
             info["rule_name"], info["rule_plain"] = info["name"], info["plain"]
             apply_wording(info, v["id"], ai_votes, editorial)
+            hold.apply(v, bills.get(v["slug"]), changed_bills, editorial, "Senate", title_case)
             # Senate votes on bills carry the same topics as House ones, so a senator's votes can be browsed by topic.
             names = [topic_name(v["issue"])] if v["issue"] else []
             if v["slug"]:
@@ -750,6 +753,9 @@ def main():
                                                        [st["label"] for st in m["track"]["steps"]], m["track"]["text"]] for m in list(measures.values()) + list(ahead.values())})
     write_json(SITE / "upcoming.json", [[i["name"], i["url"], i["outside"], i["topic_key"], i["topic"], i["how_label"], "This week" if w["current"] else "Next week"]
                                         for w in weeks for i in w["items"]])
+    # ---- votes on hold until a person reads the text (see hold.py), newest first, for the daily check
+    write_json(SITE / "held.json", [{"id": v["id"], "date": v["date"], "official": v.get("desc") or v["info"].get("rule_name", ""), "bill": v["slug"], "why": v["held"]}
+                                    for v in sorted(votes + svotes, key=lambda v: v["date"], reverse=True) if v.get("held")])
     # ---- what the Monday and Friday emails are written from: the last week of real votes, and who voted how
     week_from = (date.fromisoformat(max(v["date"] for v in votes + svotes)) - timedelta(days=7)).isoformat()
     write_json(SITE / "newsletter-data.json", {
@@ -940,6 +946,8 @@ def main():
             ctx["note"] = carried.get("note", "") if pre and v["date"] >= carried.get("since", "9999") else ""
             # The text changed a lot between versions and nobody has checked the summary against the latest one yet.
             ctx["unchecked"] = bool(v["slug"] in changed_bills and not changed_bills[v["slug"]]["checked"])
+            if v.get("held"):
+                ctx["ai"] = None   # no automatic summary on a vote that is on hold
             sponsor_id = (bills.get(v["slug"]) or {}).get("sponsor")
             ctx["sponsor"] = people.get(sponsor_id)
             seats = sorted(v["positions"], key=lambda r: (ORDER.get(r[3], 4), {"R": 0, "D": 1}.get(r[1], 2), people[r[0]]["sort"]))

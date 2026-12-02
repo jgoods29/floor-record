@@ -7,6 +7,7 @@
 <div class="stack">
 <div class="eyebrow"><a href="{{ root }}{{ c }}votes/" style="text-decoration:none;color:inherit">Votes</a><span aria-hidden="true">·</span><span>{{ ch.full }}</span><span aria-hidden="true">·</span><span>{{ v.date|nicedate }}</span></div>
 <h1 class="h1">{{ v.info.name }}{% if v.kind == 'standard' %}: {{ v.info.outcome|lcfirst }}{% endif %}</h1>
+{% if v.held %}<p class="heldnote"><b>Being Checked</b> We have not yet read the text this vote was on. The count and the names below are from the official record.</p>{% endif %}
 {% if v.info.plain %}<p class="lede">{{ v.info.plain }}</p>{% endif %}
 {% set tg %}{{ m.tags(v) }}{% if v.info.source == 'ai' %}<span class="tag proc">Headline written by AI</span>{% endif %}{% endset %}{% if tg|trim %}<div class="tags">{{ tg }}</div>{% endif %}
 <p class="fine" style="font-size:14px">{% if bill %}<a href="{{ root }}{{ c }}bills/{{ v.slug }}/">{{ bill.label }}</a> · {% endif %}{{ v.question }} · {{ ch.roll }} {{ v.roll }}{% if v.info.title and v.info.title != v.info.name %} · Official title: {{ v.info.title }}{% endif %}{% if sponsor %} · Sponsored by <a href="{{ root }}{{ c }}members/{{ sponsor.bioguide }}/">Rep. {{ sponsor.name }}</a>{% endif %}</p>

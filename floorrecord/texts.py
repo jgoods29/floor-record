@@ -185,18 +185,24 @@ def collect(slug, congress, old=None, get=fetch, save_full=True, redo_outlines=F
     return rec
 
 
-def ingest_texts(bills, congress, first=(), log=print, per_run=40, get=fetch):
+PASSED_CODES = ("eh", "es", "eas", "eah", "enr")
+
+
+def ingest_texts(bills, congress, first=(), log=print, per_run=40, get=fetch, just_voted=()):
     """Save bill texts a batch at a time: bills named in `first` (Senate votes, comparison pages) go first,
     then the ones with the newest activity. A bill is looked at again only after something has happened to it."""
     folder = DATA / "texts"
-    order = [s for s in dict.fromkeys(first) if s in bills]
+    order = [s for s in dict.fromkeys(list(just_voted) + list(first)) if s in bills]
     order += sorted((s for s in bills if s not in order), key=lambda s: bills[s].get("latest_action_date", ""), reverse=True)
     done, flagged = 0, []
     for slug in order:
         if done >= per_run:
             break
         old = read_json(folder / f"{slug}.json")
-        if old and old.get("checked", "") >= (bills[slug].get("latest_action_date") or ""):
+        # A bill voted on in the last few days is looked at on every run until the text that passed is on file.
+        # The Library of Congress can take days to record the vote, and by then a wrong summary may be live.
+        waiting = slug in just_voted and not any(v["code"] in PASSED_CODES for v in (old or {}).get("versions", []))
+        if old and not waiting and old.get("checked", "") >= (bills[slug].get("latest_action_date") or ""):
             continue
         try:
             rec = collect(slug, congress, old, get=get)

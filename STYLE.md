@@ -106,3 +106,9 @@ recount them from the record on the day it goes out.
 
 ## Before A New Feature Covers Every Bill (December 1, 2026)
 - Build it, then survey the result across all bills before showing the owner: count the headlines it produces, list every bill it makes a strong claim about (for example "Renamed"), and read a sample against the texts. The bill timeline's first build made three kinds of false claim that only the survey caught.
+
+## Votes On Hold (December 2, 2026)
+- A vote page is put on hold automatically when there is a sign the bill is not what its title says: the Clerk's description and the bill's title are different names, the Library of Congress summary holds two write-ups, or the saved texts show a later version is mostly new. Code: `floorrecord/hold.py`. The live list is at `/held.json` on the site.
+- A held page shows only the official description, the count, and who voted how, under a "Being Checked" note. No automatic summary.
+- A person takes a vote off hold only after reading the text that was voted on: write its wording under `votes` in `editorial.json`, or deal with the bill under `bills`, `carried`, or `reviewed`, or add the vote id to `reviewed_votes`. Never clear a hold to make a page look better.
+- The daily update fetches the passed text of any bill voted on in the last ten days, and keeps trying until it is on file.

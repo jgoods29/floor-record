@@ -66,3 +66,8 @@ Restore point: the branch `before-redesign-2026-11-27` is the site exactly as it
 ### Epstein Files Transparency Act II vote (December 2, 2026)
 - House roll call 333 (December 1, 2026, 419 to 4) was showing as "Responsible Legislating Act", with an automatic summary that wrongly described the old bill's contents (retirement accounts and more). H.R. 185 was a vehicle: the House replaced its whole text. Fixed by hand in `editorial.json` (vote 2026-333, bill hr-185) after reading the House-passed text in full. Lesson, same as H.R. 2347: when a vote is "as amended" and the Clerk's description names a different act from the bill's title, read the passed text before trusting any summary.
 - Trending on the home page now shows hand-picked "In The News" items (`data/in_the_news.json`) first, then matchups.
+
+### The hold system (December 2, 2026)
+- Built after the Epstein vote was mislabeled. See "Votes On Hold" in STYLE.md. On the day it went live, 17 older votes were on hold, including the AGOA vote (House roll call 14 of 2026) that had been mislabeled as a spending bill.
+- Backlog to work through, reading the passed text for each and bringing the owner the corrections: hr-9436, hr-6500 (three votes), hr-5334, hr-8800, hr-4541, hr-7726, hr-4638, s-2503, hr-4626, hr-980, hr-7147, hr-1834, hr-4371, hr-3383, hr-3898, hr-3838.
+- H.R. 1681 was cleared as a false alarm: the publisher's "introduced" file for it holds H.R. 1680's text.

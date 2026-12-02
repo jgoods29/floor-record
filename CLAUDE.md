@@ -64,6 +64,11 @@ able to do everything below without the owner explaining it again.
 5. Only after "go": `gh api -X POST "repos/jgoods29/floor-record/actions/workflows/newsletter.yml/dispatches" -f ref=main -f "inputs[edition]=monday"`.
    Then read the run log and report how many were sent and how many failed.
 
+### Check votes on hold
+- Look at `https://floortherecord.com/held.json` (or `held.json` in a local build). Each entry is a vote the site refuses to describe until a person reads the text.
+- For each: get the text that was voted on (saved in `data/texts/full/`, or from govinfo.gov), read it, check the count against the roll call and one news source, then draft the name and summary.
+- Show the owner the draft and the claims list. On approval, add it under `votes` in `editorial.json`. See "Votes On Hold" in STYLE.md.
+
 ### The design workspace
 - The owner has a design canvas, "Floor The Record: Site Workspace", with editable copies of live pages.
 - It does not change the site. On "apply my canvas changes", read the changed artboard, compare with the live page,
