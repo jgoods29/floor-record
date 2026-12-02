@@ -82,3 +82,10 @@ able to do everything below without the owner explaining it again.
 - A week on the site means the last seven days. "Routine" votes, like approving the journal, are left out of counts.
 - A member "crossed party lines" when they voted against the side most of their own party took.
 - This Congress (the 119th) ends January 3, 2027. The site covers this Congress only.
+
+## The Test Site
+
+- A second site for trying new looks: https://jgoods29.github.io/floor-record-preview/ (project `jgoods29/floor-record-preview`).
+- It builds from the `test` branch of this project with `FLOORRECORD_TEST=1`: a green "Test Site" banner on every page, hidden from search engines, signup turned off. It never collects votes and never sends email.
+- To show the owner a new look: put the change on the `test` branch and push. The test site rebuilds within the hour, or right away from the "Run workflow" button in the preview project.
+- When the owner says go, bring the same change to `main`. Keep `test` up to date with `main` before starting a new change.
