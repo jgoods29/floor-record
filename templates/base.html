@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head>
+{% if test_site %}<meta name="robots" content="noindex, nofollow">{% endif %}
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{% block title %}{{ site.site_name }}{% endblock %}</title>
@@ -9,6 +10,7 @@
 <link rel="stylesheet" href="{{ root }}static/style.css?v={{ asset_v }}">
 </head>
 <body{% if acct_on %} data-sb-url="{{ acct.supabase_url }}" data-sb-key="{{ acct.supabase_key }}"{% if acct.mode == "preview" %} data-acct-preview{% endif %}{% endif %} data-root="{{ root }}" data-c="{{ c }}" data-scope="{{ 'all' if section in ('home', 'about', 'account', 'you', 'matchup') else ('senate' if c else 'house') }}">
+{% if test_site %}<div style="background:#2EE86F;color:#0A0F24;text-align:center;font:700 13px Inter,sans-serif;letter-spacing:.08em;padding:7px 12px">TEST SITE · Not the real Floor The Record. The real site is floortherecord.com</div>{% endif %}
 <header class="top">
 <div class="stripe" aria-hidden="true"><span class="r"></span><span class="p"></span><span class="b"></span></div>
 <div class="wrap">

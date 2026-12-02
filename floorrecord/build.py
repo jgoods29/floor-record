@@ -529,7 +529,12 @@ def main():
     acct = dict(cfg.get("accounts") or {})
     acct["supabase_url"] = (os.environ.get("FLOORRECORD_ACCOUNTS_URL") or acct.get("supabase_url") or "").rstrip("/")
     acct["supabase_key"] = os.environ.get("FLOORRECORD_ACCOUNTS_KEY") or acct.get("supabase_key") or ""
+    # The test site (a second address for trying new looks) never collects email addresses and is marked on every page.
+    test_site = bool(os.environ.get("FLOORRECORD_TEST"))
+    if test_site:
+        acct["supabase_url"] = acct["supabase_key"] = ""
     shared = {
+        "test_site": test_site,
         "asset_v": stamp,
         "site": cfg, "span": span, "acct": acct, "acct_on": bool(acct.get("supabase_url") and acct.get("supabase_key")),
         # A Congress lasts two years and starts on January 3 of each odd year; the 1st began in 1789.
