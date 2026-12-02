@@ -397,3 +397,7 @@ a.numlink:hover { color: var(--purple); }
 .nl-ig b { color: var(--accent); font-weight: 700; } .nl-flinks a.nl-ig:hover { text-decoration: none; border-color: #C9B5F5; }
 @media (max-width: 820px) { .nl-ig { margin-left: 0; } }
 .nl-flinks { gap: 8px 20px; } .nl-ig { padding: 7px 14px; }
+
+/* hovering a number: the party's colour when one party cast all of it, purple only when it is a mix */
+.nl-score a.numlink.hv-R:hover, a.numlink.pc-R:hover { color: var(--rep); } .nl-score a.numlink.hv-D:hover, a.numlink.pc-D:hover { color: var(--dem); } .nl-score a.numlink.hv-I:hover, a.numlink.pc-I:hover { color: var(--ind); }
+a.numlink.pc-R:hover, a.numlink.pc-D:hover, a.numlink.pc-I:hover, .nl-score a.numlink[class*="hv-"]:hover { text-decoration: underline; text-decoration-thickness: 4px; text-underline-offset: 8px; }

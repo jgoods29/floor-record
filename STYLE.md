@@ -173,3 +173,7 @@ Where it never goes:
 - "Backwards" and "wrong" describe how hard the record is to find. They are never aimed at a party, a member or a vote.
 
 Any claim made in his voice still has to be true. "No tracking" was caught the same day: the site runs a cookie-free visit counter, so say "no ads, no data selling, no account needed" unless that changes.
+
+## Hover Colour On Vote Numbers
+
+Set 2026-12-02. When the pointer is over a Yea, Nay or Did Not Vote number, it turns the party's colour if one party cast all of it (red, blue or grey). If more than one party is in the number, the hover colour is purple, the neutral. The per-party numbers further down a vote page keep their own party colour on hover. At rest, the big scores stay navy.

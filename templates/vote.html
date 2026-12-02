@@ -16,13 +16,13 @@
 {% if v.kind == 'standard' %}
 <div class="nl-floor">{{ vote_arc(v)|safe }}<div class="nl-floorkey"><span><i class="aD"></i>Democrat</span><span><i class="aR"></i>Republican</span>{% if v.by_party.get('I') %}<span><i class="aI"></i>Independent</span>{% endif %}{% if v.totals.nv or v.totals.present %}<span><i class="ao"></i>Did Not Vote</span>{% endif %}</div></div>
 <div class="score split3">
-<div><a class="big xl numlink" href="#voted-yea" data-open="voted-yea" aria-label="{{ v.totals.yea }} voted Yea. See who.">{{ v.totals.yea }}</a><div class="name">Yea</div><div class="muted" style="font-size:16px">{{ v.info.yea|capfirst }}</div>
+<div><a class="big xl numlink{% if v.mix.yea.parts|length == 1 %} hv-{{ v.mix.yea.parts[0][1] }}{% endif %}" href="#voted-yea" data-open="voted-yea" aria-label="{{ v.totals.yea }} voted Yea. See who.">{{ v.totals.yea }}</a><div class="name">Yea</div><div class="muted" style="font-size:16px">{{ v.info.yea|capfirst }}</div>
 <div class="who-line">{{ v.mix.yea.text }}</div>
 <div class="seats" aria-hidden="true">{% for party, who in seats.yea %}<span class="seat {{ party }}" title="{{ who }}"></span>{% endfor %}</div></div>
-<div><a class="big xl numlink" href="#voted-nay" data-open="voted-nay" aria-label="{{ v.totals.nay }} voted Nay. See who.">{{ v.totals.nay }}</a><div class="name">Nay</div><div class="muted" style="font-size:16px">{{ v.info.nay|capfirst }}</div>
+<div><a class="big xl numlink{% if v.mix.nay.parts|length == 1 %} hv-{{ v.mix.nay.parts[0][1] }}{% endif %}" href="#voted-nay" data-open="voted-nay" aria-label="{{ v.totals.nay }} voted Nay. See who.">{{ v.totals.nay }}</a><div class="name">Nay</div><div class="muted" style="font-size:16px">{{ v.info.nay|capfirst }}</div>
 <div class="who-line">{{ v.mix.nay.text }}</div>
 <div class="seats" aria-hidden="true">{% for party, who in seats.nay %}<span class="seat {{ party }}" title="{{ who }}"></span>{% endfor %}</div></div>
-<div>{% if v.totals.nv %}<a class="big md numlink" href="#voted-nv" data-open="voted-nv" aria-label="{{ v.totals.nv }} did not vote. See who.">{{ v.totals.nv }}</a>{% else %}<div class="big md dim">0</div>{% endif %}<div class="name">Did not vote</div><div class="muted{% if not v.totals.present %} spacer{% endif %}" style="font-size:16px">{% if v.totals.present %}{{ v.totals.present }} voted present{% else %}&nbsp;{% endif %}</div>
+<div>{% if v.totals.nv %}<a class="big md numlink{% if v.mix.nv.parts|length == 1 %} hv-{{ v.mix.nv.parts[0][1] }}{% endif %}" href="#voted-nv" data-open="voted-nv" aria-label="{{ v.totals.nv }} did not vote. See who.">{{ v.totals.nv }}</a>{% else %}<div class="big md dim">0</div>{% endif %}<div class="name">Did not vote</div><div class="muted{% if not v.totals.present %} spacer{% endif %}" style="font-size:16px">{% if v.totals.present %}{{ v.totals.present }} voted present{% else %}&nbsp;{% endif %}</div>
 <div class="who-line">{{ v.mix.nv.text }}</div>
 <div class="seats" aria-hidden="true">{% for party, who in seats.nv %}<span class="seat out {{ party }}" title="{{ who }}"></span>{% endfor %}</div></div>
 </div>
