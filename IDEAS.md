@@ -62,3 +62,7 @@ Restore point: the branch `before-redesign-2026-11-27` is the site exactly as it
 - Everything is measured from the saved official texts and the roll calls. The sentence at each stop is automatic and modest. Hand-written sentences and "added" and "kept" labels go under `changes` in `editorial.json`, only after reading that version's text. H.R. 2347 has them.
 - Guards learned the hard way: only the name in a bill's opening section counts as its name (big bills name their inner parts too); a changed year is not a rename; resolutions do not go to the President; and the bill number printed inside each text must match, because the publisher's file for H.R. 1681 as introduced holds the text of H.R. 1680.
 - Limit: a bill is seen at up to four points. Changes made in committee between them are not separate stops.
+
+### Epstein Files Transparency Act II vote (December 2, 2026)
+- House roll call 333 (December 1, 2026, 419 to 4) was showing as "Responsible Legislating Act", with an automatic summary that wrongly described the old bill's contents (retirement accounts and more). H.R. 185 was a vehicle: the House replaced its whole text. Fixed by hand in `editorial.json` (vote 2026-333, bill hr-185) after reading the House-passed text in full. Lesson, same as H.R. 2347: when a vote is "as amended" and the Clerk's description names a different act from the bill's title, read the passed text before trusting any summary.
+- Trending on the home page now shows hand-picked "In The News" items (`data/in_the_news.json`) first, then matchups.

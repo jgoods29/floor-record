@@ -67,6 +67,10 @@
     "s2026-253": {
       "name": "Stock trading limits and voter photo ID bill: vote to take it up",
       "plain": "The Senate voted 53 to 47 to end debate and move ahead on the Stop Insider Trading Act. That was short of the 60 votes needed, so the Senate did not begin work on the bill. As passed by the House, the bill would bar members of Congress, their spouses, and their dependent children from buying stock in publicly traded companies, and would require photo identification to vote in federal elections."
+    },
+    "2026-333": {
+      "name": "Epstein Files Transparency Act II",
+      "plain": "The House passed the Epstein Files Transparency Act II, 419 to 4. The bill would let state attorneys general, Jeffrey Epstein's victims, and members of Congress sue the U.S. Attorney General in federal court over Epstein records that were withheld or blacked out. It would also give victims the full records about themselves and stop the Justice Department from using legal privileges to hold records back. It was voted on under bill number H.R. 185, which used to hold a different, unrelated bill. It now goes to the Senate."
     }
   },
   "carried": {
@@ -96,6 +100,10 @@
     "hr-7008": {
       "one_sentence": "As passed by the House, this bill would bar members of Congress, their spouses, and their dependent children from buying stock in publicly traded companies, and would require photo identification to vote in federal elections.",
       "short": "The bill has two parts. The first would bar members of Congress, their spouses, and their dependent children from buying stock or other securities of publicly traded companies. To sell, the member would have to file a public notice at least 7 and no more than 14 days ahead. Broad investment funds, small businesses, and trusts the family does not control are not covered. A violation would cost $2,000 or 10 percent of the trade's value, whichever is greater, plus any net gain. The second part would require a valid photo identification to vote in federal elections. A person voting in person without one could cast a provisional ballot, which would count only if, within 3 days, they show identification or sign a statement that they have a religious objection to being photographed. A person voting by mail would have to include a copy of a photo identification, or the last four digits of their Social Security number with a signed statement, or have the ballot notarized. The mail rule would not apply to military voters away from home or to some elderly and disabled voters covered by a federal accessibility law. Written from the bill as passed by the House on July 22, 2026."
+    },
+    "hr-185": {
+      "one_sentence": "As passed by the House, this bill would let state attorneys general, Jeffrey Epstein's victims, and members of Congress sue the U.S. Attorney General over Epstein records that were withheld or blacked out.",
+      "short": "This bill number first held the Responsible Legislating Act, a long, unrelated bill introduced on January 3, 2025. On December 1, 2026 the House replaced all of its text with the Epstein Files Transparency Act II and passed it, 419 to 4. The new text adds to the 2025 law that ordered the Justice Department to release its Epstein files. State attorneys general, district attorneys, and victims could sue the U.S. Attorney General in federal court over records that were withheld, blacked out, or delayed. A victim could ask for the full records about themselves, with other victims' details still protected. State officials could get full records, including classified ones under court-approved security, for their own investigations. Any member of Congress could ask for full access and should get it within 7 days, and could sue if refused. The Justice Department could not use legal privileges, such as attorney-client privilege, to hold records back, and each blacked-out passage would need its own written reason. Officials who hide, destroy, or falsify these records could be fined or imprisoned under existing federal laws. Written from the text as passed by the House."
     }
   },
   "reviewed": {
@@ -139,6 +147,11 @@
         "kept": [
           "The Original Tax Bill, As The Last Part"
         ]
+      }
+    },
+    "hr-185": {
+      "eh": {
+        "what": "The House replaced the whole text with a different bill about the Justice Department's Epstein records, and passed it under the same bill number."
       }
     }
   }

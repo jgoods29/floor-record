@@ -19,8 +19,8 @@
 <h2 class="label" id="trending-h">Trending</h2>
 {% set cards = namespace(n=0) %}
 <div class="hm-tgrid">
-{% for x in matchups %}{% if cards.n < 6 %}<a class="hm-tcard" href="{{ root }}matchups/{{ x.slug }}/"><span class="hm-tk news">In The News</span><span class="hm-tt">{{ x.label }}</span></a>{% set cards.n = cards.n + 1 %}{% endif %}{% endfor %}
 {% for n in news %}{% if cards.n < 6 %}<a class="hm-tcard" href="{{ root }}{{ n.v.pre }}votes/{{ n.v.id }}/"><span class="hm-tk news">In The News</span><span class="hm-tt">{{ n.label }}</span></a>{% set cards.n = cards.n + 1 %}{% endif %}{% endfor %}
+{% for x in matchups %}{% if cards.n < 6 %}<a class="hm-tcard" href="{{ root }}matchups/{{ x.slug }}/"><span class="hm-tk news">In The News</span><span class="hm-tt">{{ x.label }}</span></a>{% set cards.n = cards.n + 1 %}{% endif %}{% endfor %}
 {% for v in featured[:3] %}{% if cards.n < 6 %}<a class="hm-tcard" href="{{ root }}{{ v.pre }}votes/{{ v.id }}/"><span class="hm-tk">{{ v.chamber }} Vote · {{ v.info.outcome }}</span><span class="hm-tt">{{ v.f_name }}</span></a>{% set cards.n = cards.n + 1 %}{% endif %}{% endfor %}
 </div>
 {% if trending %}<div class="hm-topics"><span class="label">Topics</span>{% for t in trending[:4] %}<a class="pilllink" href="{{ root }}topics/{{ t.key }}/">{{ t.name }}</a>{% endfor %}<a class="pilllink" href="{{ root }}topics/">All Topics</a></div>{% endif %}
