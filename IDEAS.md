@@ -101,3 +101,12 @@ Restore point: the branch `before-redesign-2026-11-27` is the site exactly as it
 - On the test site: member squares on the vote page sit behind a "Show Each Member As A Square" button; the top menu is down to Start Here, Votes, Coming Up, Members, Bills, Topics (Committees, Compare, Big Picture, Why This Exists moved to a "More" row in the footer); member stat tiles show "Typical Member" in a visible pill and the bills tile no longer shows a giant 0 for bills passed.
 - The owner worries a ZIP box at the top feels like giving away data. A line under the box now says the ZIP stays on the device (true: the lookup file is fetched by first digit only). Still open: whether the ZIP box stays the first thing on the home page.
 - Signature number ideas given to the owner (nothing built): Party Line Number with rank, Your Match (answer five real votes, compare with your representative), Crossover Count, Show-Up Rate, bill growth, how close a vote was, Your Three. Advised against grades and predictions.
+
+## New Look: Third Pass, Borrowed From The Ringer (December 2, 2026)
+
+- On the test site only. Three named weekly features on the home page, each picked by a fixed rule in build.py: "The Closest Call" (smallest margin of the week), "Against The Grain" (the vote where the most members voted against their own party), "How It Grew" (a bill voted on this week whose text at least doubled).
+- A "Trending" pill row under the menu on every page. Hand-picked: in-the-news votes with a `short` name in `data/in_the_news.json`, then extra links in `data/pulse.json`. The first pill gets the green outline. The owner has not yet approved the pills that are there.
+- A topic kicker above headlines and a fact line (chamber, date, outcome) under them on vote lists and tiles. Share buttons on features, vote pages, and member pages.
+- "How Would You Vote?" now shows the real result as a score with the party split after each answer. Two draft questions were added to `data/questions.json` on the test branch (2026-333, 2026-332) so it shows this week; the owner has not approved their wording.
+- Not built: showing how other readers answered. It needs a place to store answers and a change to the "nothing is recorded" promise. Waiting on the owner.
+- Ideas from The Ringer not yet built: a dated, filterable ranking page for a signature number; "keep exploring" blocks at the bottom of pages; a hub page for a big event; a "Just Voted" feed.

@@ -5,7 +5,7 @@
 {% macro vrow(v, root, chip=false) %}
 <a class="vrow" href="{{ root }}{{ v.pre }}votes/{{ v.id }}/"{% if v.info.routine %} data-routine{% endif %} data-text="{{ (v.info.name ~ ' ' ~ v.info.fine ~ ' ' ~ v.info.title)|lower }}">
 <span class="when">{{ v.date|nicedate }}</span>
-<span class="main"><span class="tags"><span class="name">{{ v.info.name }}</span>{% if chip %}<span class="tag chamber-{{ v.chamber|lower }}">{{ v.chamber }}</span>{% endif %}{{ tags(v, ('split', 'broke')) }}</span>
+<span class="main">{% if v.topic or chip %}<span class="nl-kick">{% if chip %}{{ v.chamber }}{% if v.topic %} · {% endif %}{% endif %}{{ v.topic }}</span>{% endif %}<span class="tags"><span class="name">{{ v.info.name }}</span>{% if v.id in news_ids %}<span class="tag nl-hot">In The News</span>{% endif %}{% if chip %}<span class="tag chamber-{{ v.chamber|lower }}">{{ v.chamber }}</span>{% endif %}{{ tags(v, ('split', 'broke')) }}</span>
 {% if v.info.plain %}<span class="plain">{{ v.info.plain }}</span>{% endif %}
 <span class="fine">{{ v.info.fine }}</span></span>
 <span class="end">{% if v.kind == 'standard' %}<b>{{ v.info.outcome }}</b><span>{{ v.totals.yea }} to {{ v.totals.nay }}</span>{% else %}<b>{{ v.result or 'Recorded' }}</b>{% endif %}</span>
@@ -13,13 +13,13 @@
 {% endmacro %}
 {% macro votetile(v, root) %}
 <a class="card" href="{{ root }}{{ v.pre }}votes/{{ v.id }}/">
-<span class="tags"><span class="small strong muted">{{ v.date|nicedate }}</span>{{ tags(v, ('split', 'proc', 'broke')) }}</span>
+<span class="nl-kick">{{ v.topic or v.chamber }}</span><span class="tags">{{ tags(v, ('split', 'proc', 'broke')) }}</span>
 <span class="headline-sm">{{ v.info.name }}{% if v.kind == 'standard' %}: {{ v.info.outcome|lcfirst }}{% endif %}</span>
 {% if v.info.plain %}<span style="font-size:16px;color:var(--text-2)">{{ v.info.plain }}</span>{% endif %}
 {% if v.kind == 'standard' %}
-<span class="row nums" style="gap: 8px 14px; align-items: baseline; margin-top: 4px"><span class="big mix" style="font-size:40px;{{ v.mix.yea.style }}">{{ v.totals.yea }}</span><span class="big mix" style="font-size:40px;{{ v.mix.nay.style }}">{{ v.totals.nay }}</span></span>
+<span class="nl-pts sm"><b>{{ v.totals.yea }}</b><s>to</s><b>{{ v.totals.nay }}</b></span>
 {% endif %}
-<span class="fine">{{ v.info.fine }}</span>
+<span class="nl-fact">{{ v.chamber }} · {{ v.date|nicedate }}{% if v.kind == 'standard' %} · {{ v.info.outcome }}{% endif %}</span>
 </a>
 {% endmacro %}
 

@@ -15,10 +15,11 @@
 <div class="row between" style="align-items:baseline"><h2 class="h2">The big votes</h2><span class="small muted">Recent votes that were close or drew wide attention</span></div>
 <div class="grid">{% for v in featured %}
 <a class="card" href="{{ root }}{{ v.pre }}votes/{{ v.id }}/" style="gap:12px">
-<span class="tags"><span class="small strong muted">{{ v.date|nicedate }}</span>{{ m.tags(v, ('split', 'proc', 'broke')) }}</span>
+<span class="nl-kick">{{ v.topic or v.chamber }}</span><span class="tags">{{ m.tags(v, ('split', 'proc', 'broke')) }}</span>
 <span class="headline-sm">{{ v.f_name }}: {{ v.info.outcome|lcfirst }}</span>
 {% if v.f_plain %}<span style="font-size:16px;color:var(--text-2)">{{ v.f_plain }}</span>{% endif %}
-<span class="row nums" style="gap:8px 14px;align-items:baseline;margin-top:auto"><span class="big mix" style="font-size:40px;{{ v.mix.yea.style }}">{{ v.totals.yea }}</span><span class="big mix" style="font-size:40px;{{ v.mix.nay.style }}">{{ v.totals.nay }}</span></span>
+<span class="nl-pts sm" style="margin-top:auto"><b>{{ v.totals.yea }}</b><s>to</s><b>{{ v.totals.nay }}</b></span>
+<span class="nl-fact" style="margin-top:0">{{ v.chamber }} · {{ v.date|nicedate }}</span>
 </a>{% endfor %}</div>
 </section>
 {% set everyhead = true %}

@@ -222,3 +222,25 @@ a.numlink:hover { color: var(--purple); }
 .nums4 { grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); }
 @media (max-width: 640px) { .nums4 { grid-template-columns: 1fr; } }
 .nl-private svg { flex: none; } .nl-private { text-align: left; }
+
+/* third pass: trending row, kickers and fact lines, weekly features, share, result reveal */
+.nl-pulse { border-bottom: 1px solid var(--line); background: #fff; }
+.nl-pulse .wrap { display: flex; gap: 8px; align-items: center; padding-top: 10px; padding-bottom: 10px; overflow-x: auto; scrollbar-width: none; white-space: nowrap; }
+.nl-pulse .wrap::-webkit-scrollbar { display: none; }
+.nl-pulse .nl-k { margin-right: 6px; flex: none; }
+.nl-pulse a { flex: none; border: 1.5px solid #D5DAE6; border-radius: 999px; padding: 6px 14px; font-size: 14px; font-weight: 700; text-decoration: none; color: var(--ink); background: #fff; }
+.nl-pulse a:hover { border-color: var(--purple); color: var(--purple); }
+.nl-pulse a.hot { border-color: var(--green); box-shadow: 0 0 0 3px rgba(46,232,111,.16); }
+.nl-kick { font-size: 12px; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; color: var(--purple); }
+.nl-fact { font-size: 13px; font-weight: 700; color: var(--muted); margin-top: auto; }
+.nl-pts.sm { gap: 12px; margin-top: 4px; } .nl-pts.sm b { font-size: 54px; } .nl-pts.sm s { font-size: 18px; }
+.headline-sm { font-family: var(--display); font-weight: 800; font-size: 26px; line-height: 1.05; letter-spacing: -.03em; }
+.nl-feat { background: #fff !important; border: 1px solid var(--line); box-shadow: var(--shadow); justify-content: flex-start; min-height: 320px; }
+.nl-fname { align-self: flex-start; background: var(--ink); color: #fff; border-radius: 999px; padding: 7px 16px; font-family: var(--display); font-weight: 800; font-size: 15px; letter-spacing: -.01em; margin-bottom: auto; }
+.nl-feat h3 { margin-top: 36px; }
+.nl-share { align-self: flex-start; border: 1.5px solid #D5DAE6; background: #fff; border-radius: 999px; padding: 6px 14px; font: 700 13px var(--body); letter-spacing: .04em; color: var(--ink); cursor: pointer; text-transform: none; }
+.nl-share:hover { border-color: var(--purple); color: var(--purple); }
+.playcard { border-radius: 28px; border-color: var(--line); box-shadow: var(--shadow); }
+.playask { font-family: var(--display); font-weight: 800; letter-spacing: -.03em; line-height: 1.08; }
+.playbtn { border-radius: 18px; }
+.playresult { background: var(--tint); border-radius: 20px; padding: 20px 22px; display: flex; flex-direction: column; gap: 10px; }

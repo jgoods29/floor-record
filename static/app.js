@@ -160,6 +160,15 @@
   }
 
   // ---- "How would you vote?": cast your own vote on this week's bills, then see how Congress and your own members voted
+  // ---- share buttons: the phone's own share sheet when there is one, otherwise copy the link
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest && e.target.closest('[data-share]'); if (!b) return;
+    e.preventDefault(); e.stopPropagation();
+    var url = new URL(root + b.getAttribute('data-share'), location.href).href, title = b.getAttribute('data-share-title') || document.title;
+    var done = function () { var t = b.textContent; b.textContent = 'Link Copied'; setTimeout(function () { b.textContent = t; }, 1600); };
+    if (navigator.share) navigator.share({ title: title, url: url }).catch(function () {});
+    else if (navigator.clipboard) navigator.clipboard.writeText(url).then(done, function () {});
+  });
   var playBox = document.querySelector('[data-play]');
   if (playBox) (function () {
     var qs = []; try { qs = JSON.parse(playBox.getAttribute('data-play')) || []; } catch (e) {}
@@ -188,8 +197,10 @@
         mine[i] = { say: say, withMajority: say === won, rows: rows };
         card.innerHTML = '<span class="small strong muted">Vote ' + (i + 1) + ' of ' + qs.length + ' · ' + esc(q.name) + '</span>' +
           '<p class="playyou">' + (say === 'skip' ? 'You skipped this one.' : 'You said <strong>' + SAY[say] + '</strong>.') + '</p>' +
-          '<div class="playresult"><span><strong>The ' + esc(q.chamber) + ': ' + esc(q.outcome) + '</strong>, ' + q.yea + ' to ' + q.nay + '</span>' +
-          '<div class="playbar" role="img" aria-label="' + q.yea + ' yes, ' + q.nay + ' no"><i style="width:' + share + '%"></i></div><span class="small muted">' + q.yea + ' voted yes · ' + q.nay + ' voted no</span></div>' +
+          '<div class="playresult"><span class="nl-k">The Result · ' + esc(q.chamber) + ' · ' + esc(q.outcome) + '</span>' +
+          '<div class="nl-pts sm" role="img" aria-label="' + q.yea + ' yes, ' + q.nay + ' no"><b>' + q.yea + '</b><s>to</s><b>' + q.nay + '</b></div>' +
+          '<div class="playbar" aria-hidden="true"><i style="width:' + share + '%"></i></div>' +
+          '<span class="small muted">' + (say === 'skip' ? '' : 'You voted with the ' + (say === won ? 'winning' : 'losing') + ' side. ') + (q.split_yea ? '<strong>Yes:</strong> ' + esc(q.split_yea) + (q.split_nay ? ' · <strong>No:</strong> ' + esc(q.split_nay) : '') : q.yea + ' voted yes · ' + q.nay + ' voted no') + '</span></div>' +
           (rows.length ? '<div class="playyours">' + rows.map(function (r) { return r.html; }).join('') + '</div>' :
             '<form class="row playzip" data-play-zip style="align-items:flex-end;gap:10px"><label class="fieldset" for="play-zip">How did yours vote? Type your ZIP code<input class="field" id="play-zip" type="text" inputmode="numeric" maxlength="5" autocomplete="postal-code" placeholder="5 digits" style="width:170px"></label><button class="btn sm" type="submit">Show Me</button></form><p class="small muted" data-play-zipnote style="margin:0" hidden></p>') +
           '<div class="row" style="justify-content:space-between;gap:12px"><a class="small" href="' + root + q.pre + 'votes/' + esc(q.id) + '/">See everyone who voted</a><button type="button" class="btn" data-play-next>' + (i + 1 < qs.length ? 'Next Vote' : 'See How You Did') + '</button></div>';

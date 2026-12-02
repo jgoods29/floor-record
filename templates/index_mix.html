@@ -41,8 +41,13 @@
 <p class="small muted" style="margin-top:18px">Counted from the official record. Routine steps, like approving the daily journal, are left out.</p>
 </div></section>{% endif %}
 
+{% if brief.features %}<section class="nl-sec g" aria-labelledby="feat-h"><div class="wrap">
+<div class="nl-k">Every Week</div><h2 class="h2" id="feat-h">This Week's Features</h2>
+<div class="nl-stories">{% for f in brief.features %}<a class="nl-story nl-feat" href="{{ root }}{{ f.url }}"><div class="nl-fname">{{ f.key }}</div><h3>{{ f.head }}</h3><p>{{ f.sub }}</p><span class="nl-share" data-share="{{ f.url }}" data-share-title="{{ f.key }}: {{ f.head }}">Share</span></a>{% endfor %}</div>
+<p class="small muted" style="margin-top:18px">Picked by rule from the official record, never by opinion: the smallest margin, the most members voting against their own party, and a bill whose text grew.</p>
+</div></section>{% endif %}
 {% set cards = namespace(n=0) %}
-{% if matchups or news[1:] or featured %}<section class="nl-sec g" aria-labelledby="look-h"><div class="wrap">
+{% if matchups or news[1:] or featured %}<section class="nl-sec" aria-labelledby="look-h"><div class="wrap">
 <div class="nl-k">From The Record</div><h2 class="h2" id="look-h">Worth A Closer Look</h2>
 <div class="nl-stories">
 {% for n in news[1:] %}{% if cards.n < 3 %}<a class="nl-story" href="{{ root }}{{ n.v.pre }}votes/{{ n.v.id }}/"><div class="nl-k">The Roll Call</div><h3>{{ n.label }}</h3></a>{% set cards.n = cards.n + 1 %}{% endif %}{% endfor %}
@@ -52,23 +57,23 @@
 {% if trending %}<div class="nl-topics"><span class="nl-k">Topics</span>{% for t in trending[:4] %}<a class="pilllink" href="{{ root }}topics/{{ t.key }}/">{{ t.name }}</a>{% endfor %}<a class="pilllink" href="{{ root }}topics/">All Topics</a></div>{% endif %}
 </div></section>{% endif %}
 
-{% if brief.coming %}<section class="nl-sec" aria-labelledby="next-h"><div class="wrap">
+{% if brief.coming %}<section class="nl-sec g" aria-labelledby="next-h"><div class="wrap">
 <div class="nl-k">On The Schedule</div><h2 class="h2" id="next-h">Coming Up</h2>
 <div class="nl-stories">{% for i in brief.coming %}<a class="nl-story" style="min-height:220px" href="{{ root }}{{ i.url if not i.outside else 'upcoming/' }}"><div class="nl-k">House · {{ i.how_label }}</div><h3>{{ i.name }}</h3><p>{{ i.label }}{% if i.topic %} · {{ i.topic }}{% endif %}</p></a>{% endfor %}</div>
 <p class="small muted" style="margin-top:18px">On the House schedule. The schedule can change.</p>
 <a class="nl-more" style="margin-top:10px" href="{{ root }}upcoming/">Everything coming up &rarr;</a>
 </div></section>{% endif %}
 
-{% if play %}<section class="nl-sec g"><div class="wrap"><section class="play" data-play='{{ play|tojson }}' aria-labelledby="play-h">
+{% if play %}<section class="nl-sec p"><div class="wrap"><section class="play" data-play='{{ play|tojson }}' aria-labelledby="play-h">
 <div class="stack" style="gap:6px"><h2 class="h2" id="play-h">How Would You Vote?</h2>
 <p class="muted" style="margin:0;font-size:18px">Congress voted on these this week. Cast your own vote, then see how the people who represent you voted.</p></div>
 <div class="card playcard" data-play-card aria-live="polite"></div>
-<p class="small muted" style="margin:0">Your answers stay on this device. Nothing is recorded or sent anywhere.</p>
+<p class="small muted" style="margin:0">After each answer you see the real result. Your answers stay on this device. Nothing is recorded or sent anywhere.</p>
 </section>
 
 </div></section>{% endif %}
 
-<section class="nl-sec" aria-labelledby="trust-h"><div class="wrap">
+<section class="nl-sec" aria-labelledby="trust-h" style="border-top:1px solid var(--line)"><div class="wrap">
 <div class="nl-k">Why You Can Trust It</div><h2 class="h2" id="trust-h">Just The Record</h2>
 <div class="nl-trust">
 <div><b>01</b><h3>Straight From The Official Record</h3><p>Every vote comes from the House Clerk and the Senate. Each vote page links to the source.</p></div>

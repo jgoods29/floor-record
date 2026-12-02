@@ -2,16 +2,19 @@
   {
     "vote": "2026-333",
     "label": "Epstein Files Transparency Act II: How Each House Member Voted",
-    "until": "2026-12-16"
+    "until": "2026-12-16",
+    "short": "Epstein Files"
   },
   {
     "vote": "2026-280",
     "label": "Stock Trading Limits And Voter Photo ID Bill: How Each House Member Voted",
-    "until": "2026-12-14"
+    "until": "2026-12-14",
+    "short": "Stock Trading Limits"
   },
   {
     "vote": "s2026-253",
     "label": "Stock Trading Limits And Voter Photo ID Bill: The Senate Vote To Take It Up",
-    "until": "2026-12-14"
+    "until": "2026-12-14",
+    "short": "Stock Trading Limits"
   }
 ]

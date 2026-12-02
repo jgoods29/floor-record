@@ -4,9 +4,9 @@
 {% block source %}Every number on this page comes from the official {{ ch.name }} record of {{ ch.roll }} {{ v.roll }}, taken {{ v.date|nicedate }}{% if v.time %} at {{ v.time }} ET{% endif %}. <a href="{{ v.source }}">Check it against the Clerk's record</a>.{% endblock %}
 {% block main %}
 <div class="wrap page" style="padding-bottom: 72px">
-<div class="eyebrow"><a href="{{ root }}{{ c }}votes/" style="text-decoration:none;color:inherit">Votes</a><span aria-hidden="true">·</span><span>{{ ch.full }}</span><span aria-hidden="true">·</span><span>{{ v.date|nicedate }}</span></div>
+<div class="eyebrow"><a href="{{ root }}{{ c }}votes/" style="text-decoration:none;color:inherit">Votes</a>{% if v.topic %}<span aria-hidden="true">·</span><span>{{ v.topic }}</span>{% endif %}<span aria-hidden="true">·</span><span>{{ ch.full }}</span><span aria-hidden="true">·</span><span>{{ v.date|nicedate }}</span></div>
 <div class="nl-vcard{% if v.id in news_ids %} nl-news{% endif %}" style="margin-top:-48px">
-<div class="nl-tagrow">{% if v.id in news_ids %}<span class="pill nl-hot">In The News</span>{% endif %}<span class="pill">{{ v.result }}{% if v.info.result_note %}*{% endif %}</span>{% if v.info.two_thirds %}<span>Needed Two-Thirds</span>{% endif %}</div>
+<div class="nl-tagrow">{% if v.id in news_ids %}<span class="pill nl-hot">In The News</span>{% endif %}<span class="pill">{{ v.result }}{% if v.info.result_note %}*{% endif %}</span>{% if v.info.two_thirds %}<span>Needed Two-Thirds</span>{% endif %}<button type="button" class="nl-share" style="margin-left:auto" data-share="{{ v.pre }}votes/{{ v.id }}/" data-share-title="{{ v.info.name }}: {{ v.info.outcome }}, {{ v.totals.yea }} to {{ v.totals.nay }}">Share</button></div>
 <h1 class="h1">{{ v.info.name }}</h1>
 {% if v.held %}<p class="heldnote"><b>Being Checked</b> We have not yet read the text this vote was on. The count and the names below are from the official record.</p>{% endif %}
 {% if v.info.result_note %}<p class="small" style="color:var(--text-2);max-width:520px">* {{ v.info.result_note }}</p>{% endif %}

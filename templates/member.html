@@ -4,7 +4,7 @@
 {% macro mrow(r) %}
 <a class="vrow" href="{{ root }}{{ r.v.pre }}votes/{{ r.v.id }}/">
 <span class="when">{{ r.v.date|nicedate }}</span>
-<span class="main"><span class="name">{{ r.v.info.name }}{% if r.v.id in news_ids %} <span class="tag nl-hot">In The News</span>{% endif %}</span>
+<span class="main">{% if r.v.topic %}<span class="nl-kick">{{ r.v.topic }}</span>{% endif %}<span class="name">{{ r.v.info.name }}{% if r.v.id in news_ids %} <span class="tag nl-hot">In The News</span>{% endif %}</span>
 <span class="plain">{{ r.phrase }}</span>
 <span class="fine">{{ r.v.info.fine }}</span></span>
 <span class="end"><span class="pos">{{ m.vword(r.pos) }}</span><span>{{ r.v.totals.yea }} to {{ r.v.totals.nay }}</span><span class="nl-res">{{ r.v.info.outcome }}</span></span>
@@ -31,6 +31,7 @@
 {% if not c %}<button type="button" class="btn go" data-myrep="{{ p.bioguide }}" data-name="{{ p.name }}">This Is My Representative</button>{% endif %}
 {% if contact.phone %}<a class="btn" href="tel:+1{{ contact.phone|replace('-', '') }}">Call {{ contact.phone }}</a>{% endif %}
 {% if contact.contact_form or p.url %}<a class="btn" href="{{ contact.contact_form or p.url }}" rel="noopener">{{ 'Send A Message' if contact.contact_form else 'Write On Their Website' }}</a>{% endif %}
+<button type="button" class="btn nl-share" data-share="{{ c }}members/{{ p.bioguide }}/" data-share-title="How {{ p.name }} Votes">Share</button>
 {% if contact.office %}<span class="small muted">{{ contact.office }}</span>{% endif %}</div>
 {% elif p.url %}<a href="{{ p.url }}">Official website</a>{% endif %}
 <div class="grid nums4">
