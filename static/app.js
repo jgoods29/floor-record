@@ -39,7 +39,7 @@
     var rep = myRep(), st = myState(), scope = document.body.getAttribute('data-scope') || 'all';
     var head = document.querySelector('header .wrap'), old = document.querySelector('.yours');
     if (old) old.parentNode.removeChild(old);
-    each(document.querySelectorAll('[data-myrep]'), function (b) { var on = rep && rep.id === b.getAttribute('data-myrep'); b.textContent = on ? 'This is your representative. Undo' : 'This is my representative'; b.classList.toggle('on', !!on); });
+    each(document.querySelectorAll('[data-myrep]'), function (b) { var on = rep && rep.id === b.getAttribute('data-myrep'); b.textContent = on ? '\u2713 Your Representative. Undo' : '+ Set As My Representative'; b.classList.toggle('on', !!on); });
     if (!head || (!rep && !st)) return;
     // its own spot beside the site name, so it never crowds the tabs; House pages show your representative,
     // Senate pages your senators, and pages that cover both show both
@@ -448,7 +448,7 @@
       if (r[7] || r[5]) acts += '<a class="btn" rel="noopener" href="' + esc(r[7] || r[5]) + '">' + (r[7] ? 'Send a message' : 'Write on their website') + '</a>';
       return '<div class="reach-row' + (mine ? ' mine' : '') + '"><div class="who"><span class="dist">' + esc(r[3]) + (mine ? ' · your representative' : '') + '</span><span class="nm"><a href="' + page + '">' + esc(r[1]) + '</a><span class="party sm ' + esc(r[4]) + '">' + esc(r[4]) + '</span></span>' +
         '<a class="small" href="' + page + '">' + (key ? 'See how they voted on ' + esc(label) : 'See how they vote') + '</a>' +
-        (many ? '<button type="button" class="linkish small" data-myrep="' + esc(r[0]) + '" data-name="' + esc(r[1]) + '">This is my representative</button>' : '') +
+        (many ? '<button type="button" class="linkish small" data-myrep="' + esc(r[0]) + '" data-name="' + esc(r[1]) + '">+ Set As My Representative</button>' : '') +
         '</div><div class="reach-acts">' + acts + '</div></div>';
     };
     var show = function (rows, text, st, byZipCode) {

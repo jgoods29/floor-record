@@ -28,7 +28,7 @@
 <h1 class="h1 keepcase">{{ p.name }}</h1>
 <div class="nl-role"><b>{{ 'Delegate' if p.delegate else ch.title }}, {{ seat_long }}</b>{% if p.house_since %} · In the {{ ch.name }} since {{ p.house_since|nicedate }}{% if p.term_end %} · {{ 'Left office' if p.left else 'Current term ends' }} {{ p.term_end|nicedate }}{% endif %}{% endif %}</div></div></div>
 {% if not p.left and (p.url or contact.phone) %}<div class="nl-acts">
-{% if not c %}<button type="button" class="btn go" data-myrep="{{ p.bioguide }}" data-name="{{ p.name }}">This Is My Representative</button>{% endif %}
+{% if not c %}<button type="button" class="btn nl-setrep" data-myrep="{{ p.bioguide }}" data-name="{{ p.name }}">+ Set As My Representative</button>{% endif %}
 {% if contact.phone %}<a class="btn" href="tel:+1{{ contact.phone|replace('-', '') }}">Call {{ contact.phone }}</a>{% endif %}
 {% if contact.contact_form or p.url %}<a class="btn" href="{{ contact.contact_form or p.url }}" rel="noopener">{{ 'Send A Message' if contact.contact_form else 'Write On Their Website' }}</a>{% endif %}
 <button type="button" class="btn nl-share" data-share="{{ c }}members/{{ p.bioguide }}/" data-share-title="How {{ p.name }} Votes">Share</button>

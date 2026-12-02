@@ -357,3 +357,10 @@ a.numlink:hover { color: var(--purple); }
   .playask { font-size: 22px; } .playcard { min-height: 0; padding: 20px; }
 }
 .nl-trustsec + .actwrap { margin-top: 0; }
+
+/* "Set As My Representative": reads as something to press (purple outline, a plus sign). Once set it turns into a
+   filled tag with a check mark, which reads as a fact, with Undo in the same button. */
+.btn.nl-setrep { background: #fff; border: 2px solid var(--purple); color: var(--purple); font-weight: 700; }
+.btn.nl-setrep:hover { background: var(--purple); color: #fff; }
+.btn.nl-setrep.on { background: var(--ptint); border-color: #C9B5F5; color: var(--purple-ink, #4C1D95); }
+.btn.nl-setrep.on:hover { background: #EDE5FD; color: var(--purple-ink, #4C1D95); }
