@@ -1948,6 +1948,18 @@
   "one_sentence": "This resolution sets the terms for House floor debate on two bills, one concerning how the Fair Labor Standards Act defines employees for direct sellers and real estate agents, and one concerning the franchise business model.",
   "short": "The measure is a procedural resolution that provides for the House to consider H.R. 3495 and H.R. 5267. Based on the official title, H.R. 3495 would clarify the definition of employee under the Fair Labor Standards Act as it relates to direct sellers and real estate agents. H.R. 5267 is described in the title only as a bill to preserve the franchise business model. No official summary of the provisions is available, so the specific changes each bill would make cannot be described here."
  },
+ "hres-1678": {
+  "basis": "title",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "The measure is a House procedural resolution setting the terms for considering a Senate amendment to H.R. 2347, a bill about excluding certain damages from federal income tax.",
+  "short": "The official title describes a resolution providing for consideration of a Senate amendment to H.R. 2347. The bill, as titled, would amend the Internal Revenue Code of 1986 to exclude from gross income damages other than punitive damages received on account of sexual acts or sexual contact. The official material provided does not include a summary, so the specific details of how the Senate amendment changes the bill cannot be confirmed from this information."
+ },
+ "hres-1679": {
+  "basis": "title",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "This House resolution sets the rules for floor debate on three separate bills covering congressional stock restrictions, worker classification for direct sellers and real estate agents, and franchise business models.",
+  "short": "The measure is a procedural resolution that provides for the consideration of three bills in the House of Representatives. The three bills are H.R. 11142, which would require certain restrictions on stocks held by Members of Congress and their spouses and dependents; H.R. 3495, which would clarify the definition of employee under the Fair Labor Standards Act as it relates to direct sellers and real estate agents; and H.R. 5267, which would preserve the franchise business model. The official title does not describe the specific terms of the restrictions, definitions, or protections in these bills, and no official summary is available for this resolution."
+ },
  "hres-177": {
   "model": "claude-haiku-5-5",
   "one_sentence": "This House resolution sets procedural rules for floor debate on three joint resolutions that would disapprove of federal agency rules on appliance energy standards, rubber tire manufacturing emissions, and marine archaeological resources.",
