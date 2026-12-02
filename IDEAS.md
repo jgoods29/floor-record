@@ -110,3 +110,10 @@ Restore point: the branch `before-redesign-2026-11-27` is the site exactly as it
 - "How Would You Vote?" now shows the real result as a score with the party split after each answer. Two draft questions were added to `data/questions.json` on the test branch (2026-333, 2026-332) so it shows this week; the owner has not approved their wording.
 - Not built: showing how other readers answered. It needs a place to store answers and a change to the "nothing is recorded" promise. Waiting on the owner.
 - Ideas from The Ringer not yet built: a dated, filterable ranking page for a signature number; "keep exploring" blocks at the bottom of pages; a hub page for a big event; a "Just Voted" feed.
+
+## New Look: Tighter Home Page And Clearer Signup (December 2, 2026)
+
+- On the test site. The owner said the home page had too much scroll and the call to action was clunky.
+- Home is now about a third shorter on a computer and about half as long on a phone. What changed: less space between sections; the three numbers became a slim strip under the scoreboard; "Worth A Closer Look" was removed (its links are in the trending row) and the topic pills moved under the features; Coming Up became a three-line list; the trust tiles became one slim row; the "Speak Up" card no longer shows on the home page; on phones the feature cards and the smaller score cards swipe sideways.
+- The signup band on every page now says what it is in one breath: "The Free Email. See How Your Members Voted, Every Week. Monday: what Congress will vote on. Friday: how your representative and senators voted." Button: "Sign Up Free". Text on the left, form on the right.
+- Phone header was also tidied the same day (menu no longer slides under the House/Senate switch; "Your Rep" and "Your Senators" on one line).

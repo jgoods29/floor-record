@@ -40,15 +40,15 @@
 <div class="termbar"><div class="wrap"><span><strong>{{ term.name }}</strong> · January 3, {{ term.start }} to January 3, {{ term.end }}</span><span class="termnote">The newly elected {{ term.next }} takes over on January 3, {{ term.end }}.</span></div></div>
 <main>
 {% block main %}{% endblock %}
-{% if act is defined %}{% import "_m.html" as act_m %}<div class="wrap actwrap">{{ act_m.reach(root, reach_states, state_names, act.topic, act.key) }}</div>{% endif %}
+{% if act is defined and section != 'home' %}{% import "_m.html" as act_m %}<div class="wrap actwrap">{{ act_m.reach(root, reach_states, state_names, act.topic, act.key) }}</div>{% endif %}
 </main>
-{% if acct_on and section not in ('account', 'you') %}<section class="nl-foot" data-acct-out aria-label="Subscribe to the emails"><div class="wrap">
-<div class="nl-k">Free, Twice A Week</div><h2>{% block foot_h %}Follow Your Own Members{% endblock %}</h2>
-<p>One short email on Monday with what is coming up, and one on Friday with how your representative and senators voted.</p>
-<form class="signup" data-signup novalidate><label class="sr" for="ft-email">Email</label><input class="field" id="ft-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
-<button class="btn" type="submit">Subscribe, Free</button><input type="checkbox" name="newsletter" checked hidden>
-<p class="muted" data-signup-note aria-live="polite">No password. Unsubscribe any time.</p></form>
-</div></section>{% endif %}
+{% if acct_on and section not in ('account', 'you') %}<section class="nl-foot" data-acct-out aria-label="Sign up for the emails"><div class="wrap"><div class="nl-cta">
+<div><div class="nl-k">The Free Email</div><h2>See How Your Members Voted, Every Week</h2>
+<ul><li><b>Monday:</b> what Congress will vote on.</li><li><b>Friday:</b> how your representative and senators voted.</li></ul></div>
+<form class="signup" data-signup novalidate><label class="sr" for="ft-email">Your email address</label><input class="field" id="ft-email" name="email" type="email" autocomplete="email" placeholder="Your email address" required>
+<button class="btn" type="submit">Sign Up Free</button><input type="checkbox" name="newsletter" checked hidden>
+<p class="muted" data-signup-note aria-live="polite">Two short emails a week. No password. Unsubscribe any time.</p></form>
+</div></div></section>{% endif %}
 <footer class="wrap" style="padding-top:40px;padding-bottom: 56px">
 <nav class="nl-flinks" aria-label="More pages"><span class="label">More</span><a href="{{ root }}{{ c }}committees/">Committees</a><a href="{{ root }}{{ c }}compare/">Compare</a><a href="{{ root }}{{ c }}big-picture/">Big Picture</a><a href="{{ root }}{{ c }}why/">Why This Exists</a><a href="{{ root }}about/">How We Count</a></nav>
 <div class="foot">

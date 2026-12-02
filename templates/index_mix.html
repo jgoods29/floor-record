@@ -29,40 +29,26 @@
 <div class="nl-side">{% for v in rest %}
 <a class="nl-game sm" href="{{ root }}{{ v.pre }}votes/{{ v.id }}/"><div class="nl-tagrow"><span class="pill">{{ v.info.outcome }}</span>{{ v.chamber }} · {{ v.date|nicedate }}</div><h3>{{ v.briefname }}</h3><div class="nl-pts"><b>{{ v.totals.yea }}</b><s>to</s><b>{{ v.totals.nay }}</b></div></a>{% endfor %}
 </div></div>
+{% if brief.numbers.votes %}{% set cv = brief.numbers.closest %}<div class="nl-strip" aria-label="The week in three numbers">
+<a href="{{ root }}votes/"><b>{{ brief.numbers.votes }}</b><span>{{ "Vote" if brief.numbers.votes == 1 else "Votes" }} This Week</span></a>
+<a href="{{ root }}{{ cv.pre }}votes/{{ cv.id }}/"><b>{{ cv.margin }}</b><span>{{ "Vote" if cv.margin == 1 else "Votes" }} Decided The Closest One</span></a>
+<a href="{{ root }}votes/"><b>{{ brief.numbers.crossed }}</b><span>{{ "Member" if brief.numbers.crossed == 1 else "Members" }} Voted Against Their Own Party</span></a>
+</div>{% endif %}
 <a class="nl-more" href="{{ root }}votes/">{% if brief.numbers.votes %}All {{ brief.numbers.votes }} votes this week{% else %}All votes{% endif %} &rarr;</a>
 </div></section>{% endif %}
 
-{% if brief.numbers.votes %}<section class="nl-sec" aria-labelledby="nums-h"><div class="wrap">
-<div class="nl-k">By The Numbers · {{ brief.from|nicedate }} To {{ brief.to|nicedate }}</div><h2 class="h2" id="nums-h">The Week In Three Numbers</h2>
-<div class="nl-nums">
-<a class="nl-num" href="{{ root }}votes/"><b>{{ brief.numbers.votes }}</b><span>{{ "Vote" if brief.numbers.votes == 1 else "Votes" }} In The House And Senate</span></a>
-{% set cv = brief.numbers.closest %}<a class="nl-num" href="{{ root }}{{ cv.pre }}votes/{{ cv.id }}/"><b>{{ cv.margin }}</b><span>{{ "Vote" if cv.margin == 1 else "Votes" }} Decided The Closest One</span></a>
-<a class="nl-num" href="{{ root }}votes/"><b>{{ brief.numbers.crossed }}</b><span>{{ "Member" if brief.numbers.crossed == 1 else "Members" }} Voted Against Most Of Their Own Party</span></a>
-</div>
-<p class="small muted" style="margin-top:18px">Counted from the official record. Routine steps, like approving the daily journal, are left out.</p>
-</div></section>{% endif %}
+
 
 {% if brief.features %}<section class="nl-sec g" aria-labelledby="feat-h"><div class="wrap">
 <div class="nl-k">Every Week</div><h2 class="h2" id="feat-h">This Week's Features</h2>
 <div class="nl-stories">{% for f in brief.features %}<a class="nl-story nl-feat" href="{{ root }}{{ f.url }}"><div class="nl-fname">{{ f.key }}</div><h3>{{ f.head }}</h3><p>{{ f.sub }}</p><span class="nl-share" data-share="{{ f.url }}" data-share-title="{{ f.key }}: {{ f.head }}">Share</span></a>{% endfor %}</div>
-<p class="small muted" style="margin-top:18px">Picked by rule from the official record, never by opinion: the smallest margin, the most members voting against their own party, and a bill whose text grew.</p>
-</div></section>{% endif %}
-{% set cards = namespace(n=0) %}
-{% if matchups or news[1:] or featured %}<section class="nl-sec" aria-labelledby="look-h"><div class="wrap">
-<div class="nl-k">From The Record</div><h2 class="h2" id="look-h">Worth A Closer Look</h2>
-<div class="nl-stories">
-{% for n in news[1:] %}{% if cards.n < 3 %}<a class="nl-story" href="{{ root }}{{ n.v.pre }}votes/{{ n.v.id }}/"><div class="nl-k">The Roll Call</div><h3>{{ n.label }}</h3><p>{{ n.v.chamber }} · {{ n.v.date|nicedate }} · {{ n.v.totals.yea }} to {{ n.v.totals.nay }}</p></a>{% set cards.n = cards.n + 1 %}{% endif %}{% endfor %}
-{% for x in matchups %}{% if cards.n < 3 %}<a class="nl-story" href="{{ root }}matchups/{{ x.slug }}/"><div class="nl-k">Head To Head</div><h3>{{ x.label }}</h3><p>Compare their votes side by side</p></a>{% set cards.n = cards.n + 1 %}{% endif %}{% endfor %}
-{% for v in featured[:3] %}{% if cards.n < 3 and (not big or (v.pre ~ v.id) != (big.pre ~ big.id)) %}<a class="nl-story" href="{{ root }}{{ v.pre }}votes/{{ v.id }}/"><div class="nl-k">{{ v.chamber }} Vote · {{ v.info.outcome }}</div><h3>{{ v.f_name }}</h3><p>{{ v.chamber }} · {{ v.date|nicedate }} · {{ v.totals.yea }} to {{ v.totals.nay }}</p></a>{% set cards.n = cards.n + 1 %}{% endif %}{% endfor %}
-</div>
 {% if trending %}<div class="nl-topics"><span class="nl-k">Topics</span>{% for t in trending[:4] %}<a class="pilllink" href="{{ root }}topics/{{ t.key }}/">{{ t.name }}</a>{% endfor %}<a class="pilllink" href="{{ root }}topics/">All Topics</a></div>{% endif %}
+<p class="small muted nl-rule" style="margin-top:18px">Picked by rule from the official record, never by opinion: the smallest margin, the most members voting against their own party, and a bill whose text grew.</p>
 </div></section>{% endif %}
-
-{% if brief.coming %}<section class="nl-sec g" aria-labelledby="next-h"><div class="wrap">
-<div class="nl-k">On The Schedule</div><h2 class="h2" id="next-h">Coming Up</h2>
-<div class="nl-stories">{% for i in brief.coming %}<a class="nl-story" href="{{ root }}{{ i.url if not i.outside else 'upcoming/' }}"><div class="nl-k">House · {{ i.how_label }}</div><h3>{{ i.name }}</h3><p>{{ i.label }}{% if i.topic %} · {{ i.topic }}{% endif %}</p></a>{% endfor %}</div>
-<p class="small muted" style="margin-top:18px">On the House schedule. The schedule can change.</p>
-<a class="nl-more" style="margin-top:10px" href="{{ root }}upcoming/">Everything coming up &rarr;</a>
+{% if brief.coming %}<section class="nl-sec" aria-labelledby="next-h"><div class="wrap">
+<div class="nl-k">On The House Schedule</div><h2 class="h2" id="next-h">Coming Up</h2>
+<div class="nl-list">{% for i in brief.coming %}<a href="{{ root }}{{ i.url if not i.outside else 'upcoming/' }}"><span class="nl-kick">{{ i.how_label }}</span><b>{{ i.name }}</b><span class="muted">{{ i.label }}{% if i.topic %} · {{ i.topic }}{% endif %}</span></a>{% endfor %}</div>
+<a class="nl-more" href="{{ root }}upcoming/">Everything coming up &rarr;</a> <span class="small muted" style="margin-left:10px">The schedule can change.</span>
 </div></section>{% endif %}
 
 {% if play %}<section class="nl-sec p"><div class="wrap"><section class="play" data-play='{{ play|tojson }}' aria-labelledby="play-h">
@@ -74,13 +60,13 @@
 
 </div></section>{% endif %}
 
-<section class="nl-sec" aria-labelledby="trust-h" style="border-top:1px solid var(--line)"><div class="wrap">
-<div class="nl-k">Why You Can Trust It</div><h2 class="h2" id="trust-h">Just The Record</h2>
-<div class="nl-trust">
-<div><b>01</b><h3>Straight From The Official Record</h3><p>Every vote comes from the House Clerk and the Senate. Each vote page links to the source.</p></div>
-<div><b>02</b><h3>Both Parties, Same Rules</h3><p>Every member and every vote is shown the same way. No grades and no opinions.</p></div>
-<div><b>03</b><h3>Plain English</h3><p>What the vote was, what a Yea meant, and what a Nay meant.</p></div>
-<div><b>04</b><h3>Free, No Account</h3><p>Look up anyone without signing up for anything. <a href="{{ root }}about/#promise">Our promise</a></p></div>
+<section class="nl-sec nl-trustsec" aria-labelledby="trust-h"><div class="wrap">
+<h2 class="sr" id="trust-h">Why you can trust it</h2>
+<div class="nl-trust2">
+<div><b>Straight From The Official Record</b><span>Every vote links to its source.</span></div>
+<div><b>Both Parties, Same Rules</b><span>No grades and no opinions.</span></div>
+<div><b>Plain English</b><span>What a Yea meant and what a Nay meant.</span></div>
+<div><b>Free, No Account</b><span><a href="{{ root }}about/#promise">Our promise</a></span></div>
 </div>
 </div></section>
 </div>
