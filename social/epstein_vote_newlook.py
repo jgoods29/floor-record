@@ -12,7 +12,7 @@ CSS = f'''<style>
 .sq{{display:flex;gap:6px}}.sq i{{width:18px;height:18px;border-radius:5px;display:block}}
 .tag{{font-size:21px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:{MUTED};line-height:1}}
 .k{{font-size:24px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:{PURPLE};line-height:1.2}}
-.h{{font-family:'Inter Tight';font-weight:800;font-size:104px;line-height:.96;letter-spacing:-.045em;margin:0}}
+.h{{font-family:'Inter Tight';font-weight:800;font-size:96px;line-height:.96;letter-spacing:-.045em;margin:0}}
 .sub{{font-size:36px;line-height:1.3;color:{MUTED};font-weight:500}}
 .body{{flex:1;min-height:0;display:flex;flex-direction:column;gap:22px}}
 .tile{{flex:1;min-height:0;border-radius:36px;background:{PT};padding:0 44px;display:flex;align-items:center;gap:32px}}
@@ -69,10 +69,10 @@ HOOK = ('Epstein 1: The House Voted 419 To 4', TAG,
     f'<h1 class="h" style="font-size:96px">The House Voted On The Blacked-Out Epstein Files</h1>'
     f'<div style="display:flex;align-items:flex-end;gap:30px"><div><div class="big" style="font-size:300px">419</div><div class="tag" style="margin-top:26px">Yea</div></div><div class="big" style="font-size:64px;color:#A3ABC0;letter-spacing:0;padding-bottom:76px">to</div><div><div class="big" style="font-size:300px">4</div><div class="tag" style="margin-top:26px">Nay</div></div></div>'
     f'</div><div class="foot"><div class="k" style="font-size:22px">Swipe For What It Does And Who Voted No &rarr;</div><div class="dots" aria-hidden="true">' + ''.join(f'<i style="width:{34 if k == 1 else 12}px;background:{PURPLE if k == 1 else "#DCD3F3"}"></i>' for k in range(1, N + 1)) + '</div></div>')
-SUE = ('Epstein 2: Who Could Sue', TAG, head('What The Bill Would Do', f'Who Could {P}Sue</span>', 'They could take the U.S. Attorney General to court over Epstein records held back.')
-    + tiles((YES, 'State Attorneys General', 'And local district attorneys.'), (YES, 'Epstein&rsquo;s Victims', 'In a federal court in their own state.'), (YES, 'Members Of Congress', 'After asking for the records first.')) + foot(2))
-VICTIMS = ('Epstein 3: What Victims Would Get', TAG, head('For The Victims', f'What Victims Would {P}Get</span>')
-    + tiles((YES, 'Their Own Full Records', 'Nothing about them blacked out.'), (YES, 'FBI Interview Reports Too', 'The bill names them specifically.'), (YES, 'Other Victims Stay Protected', 'Their names and details can still be blacked out.')) + foot(3))
+SUE = ('Epstein 2: Three Groups Could Sue', TAG, head('What The Bill Would Do', f'3 Groups Could {P}Sue</span> If Epstein Records Are Held Back', 'They would sue the U.S. Attorney General, who runs the Justice Department.')
+    + tiles((num(1), 'State And Local Prosecutors', 'State attorneys general and district attorneys.'), (num(2), 'Epstein&rsquo;s Victims', 'In a federal court in the state where they live.'), (num(3), 'Members Of Congress', 'If they ask for records and do not get them.')) + foot(2))
+VICTIMS = ('Epstein 3: Victims Could Get Their Own Records', TAG, head('For Epstein&rsquo;s Victims', f'A Victim Could Get The {P}Full Records</span> About Them', 'They ask, and the Attorney General has to hand them over.')
+    + tiles((YES, 'Nothing About Them Blacked Out', 'Records about the victim and their family.'), (YES, 'FBI Interview Reports Included', 'The bill names those reports specifically.'), (NO, 'Not Other Victims&rsquo; Private Details', 'Those can still be blacked out.')) + foot(3))
 DOJ = ('Epstein 4: What The Justice Department Could Not Do', TAG, head('New Limits', f'What The Justice Department {P}Could Not Do</span>')
     + tiles((NO, 'Use Legal Privileges', 'Such as attorney-client privilege, to hold records back.'), (NO, 'Black Out Text Without A Reason', 'Each one would need its own written reason.'), (NO, 'Refuse State Investigators', 'Even classified records, under court-approved security.'), cls='g') + foot(4))
 def who(ini, name, seat): return (f'<div class="av">{ini}</div>', name, seat)
