@@ -102,7 +102,7 @@ recount them from the record on the day it goes out.
 - Rows inside a panel are all the same height. One idea per slide, about 40 words at most, a bold label over one short line.
 - Icons carry meaning: an X for what is banned, a check for what is allowed, numbers only for steps.
 - The last slide is always "The Website" and "The Email" as two panels, then "Both are at floortherecord.com". Subscribers are the goal.
-- Export for Instagram at double size (2160 by 2700) as PNG. No sharpening and no JPEG.
+- Export for Instagram at double size (2160 by 2700) as PNG. No sharpening and no JPEG. Tested against exact-size files on December 2, 2026: double size looked best to the owner. Zooming far into any Instagram post still looks soft, because Instagram stores posts 1080 pixels wide.
 
 ## Before A New Feature Covers Every Bill (December 1, 2026)
 - Build it, then survey the result across all bills before showing the owner: count the headlines it produces, list every bill it makes a strong claim about (for example "Renamed"), and read a sample against the texts. The bill timeline's first build made three kinds of false claim that only the survey caught.
@@ -125,3 +125,4 @@ In the new look, every story, feature, and coming-up card is built the same way:
 ## Order Of A Vote Page
 
 In the new look a vote page runs: the score card, How Each Party Voted, What This Vote Meant, who broke with their party, who did not vote, the full roll call, then the bill. (Owner, December 2, 2026.)
+- Signup buttons say "Subscribe For Free" everywhere (owner, December 2, 2026). Never "Subscribe, Free" or "Sign Up Free".

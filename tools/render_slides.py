@@ -18,8 +18,8 @@ if not (fonts / "node_modules" / "@fontsource" / "inter-tight").exists():
     fonts.mkdir(parents=True, exist_ok=True)
     subprocess.run(["npm", "install", "--silent", "--prefix", str(fonts), "@fontsource/inter", "@fontsource/inter-tight"], check=True)
 nm = fonts / "node_modules" / "@fontsource"
-faces = "".join(f'@font-face{{font-family:"Inter";font-weight:{w};src:url(file://{nm}/inter/files/inter-latin-{w}-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F}}' for w in (400, 500, 600, 700))
-faces += "".join(f'@font-face{{font-family:"Inter Tight";font-weight:{w};src:url(file://{nm}/inter-tight/files/inter-tight-latin-{w}-normal.woff2) format("woff2")}}' for w in (600, 700))
+faces = "".join(f'@font-face{{font-family:"Inter";font-weight:{w};src:url(file://{nm}/inter/files/inter-latin-{w}-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F}}' for w in (400, 500, 600, 700, 800))
+faces += "".join(f'@font-face{{font-family:"Inter Tight";font-weight:{w};src:url(file://{nm}/inter-tight/files/inter-tight-latin-{w}-normal.woff2) format("woff2")}}' for w in (600, 700, 800, 900))
 
 sys.path.insert(0, str(script.parent))
 spec = importlib.util.spec_from_file_location("post", script); mod = importlib.util.module_from_spec(spec); spec.loader.exec_module(mod)
