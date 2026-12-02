@@ -356,7 +356,11 @@ def upcoming_weeks(raw, votes, bills, measures, topic_keys, today, congress_base
             slug, title = it.get("slug", ""), re.sub(r",?\s*as amended\s*$", "", it.get("title", ""), flags=re.I)
             if re.match(r"(providing|waiving|relating)\b", title, re.I):
                 continue  # the rule that sets up debate on other bills, not a bill of its own
-            if slug and last_vote.get(slug, "") >= w["week"]:
+            # "Senate Amendment to H.R. 2347" comes with no bill id of its own, so read the bill out of the label:
+            # once the House has voted on it that week, it is no longer coming up.
+            lm = re.search(r"\b(H\.R\.|S\.)\s*(\d+)", it.get("label", "")) if not slug else None
+            voted_as = slug or (f"{'hr' if lm.group(1) == 'H.R.' else 's'}-{lm.group(2)}" if lm else "")
+            if voted_as and last_vote.get(voted_as, "") >= w["week"]:
                 done += 1
                 continue
             rec = bills.get(slug) or {}
