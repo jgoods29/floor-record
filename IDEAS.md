@@ -137,3 +137,5 @@ Restore point: the branch `before-redesign-2026-11-27` is the site exactly as it
 - Live but still the owner's to confirm or change: the five trending pills (`data/in_the_news.json` short names and `data/pulse.json`) and the three feature names.
 - The ZIP line now reads "Your ZIP code stays on your device. We only save it if you subscribe."
 - From here, new looks still go to the test site first (`test` branch), then to `main` on the owner's go.
+
+- Later on December 2 the owner approved the two "How Would You Vote?" questions (2026-333, 2026-332), so that section is back on the home page. The ZIP line now reads "Anonymous lookup. No account needed, and your ZIP code stays on your device." (the owner asked for wording about it being anonymous).
