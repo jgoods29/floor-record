@@ -139,3 +139,14 @@ Restore point: the branch `before-redesign-2026-11-27` is the site exactly as it
 - From here, new looks still go to the test site first (`test` branch), then to `main` on the owner's go.
 
 - Later on December 2 the owner approved the two "How Would You Vote?" questions (2026-333, 2026-332), so that section is back on the home page. The ZIP line now reads "Anonymous lookup. No account needed, and your ZIP code stays on your device." (the owner asked for wording about it being anonymous).
+
+## Visuals Added 2026-12-02 (live)
+
+Owner: the site was "missing flavor," lots of words and few pictures. No photos of people, so the pictures are the data.
+
+- Every vote drawn as the floor: a half-circle, one dot per member, Yea from the left, Nay from the right, open rings for not voting. Colour is party, never the vote.
+- Margin bar under the numbers, split by party, with a tick at the number needed. The tick shows only for House votes and Senate votes marked 1/2 or 2/3. Senate 3/5 votes have no tick until the counting rule is checked.
+- State shape on each member's tile. Whole state only; district outlines need a Census file. Territories keep initials.
+- Instagram pill in the footer (@floortherecord_). Link preview picture and browser icon also added today.
+
+Not yet built from the same list: bill path track, member season charts, map of a vote by state, topic icons, photos of places, count-up motion, a designed logo.
