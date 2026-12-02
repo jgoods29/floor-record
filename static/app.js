@@ -758,6 +758,7 @@
       form.addEventListener('submit', function (e) {
         e.preventDefault();
         var email = form.elements.email.value.trim(), zip = store('fr-zip'), news = form.elements.newsletter.checked;
+        if (document.body.hasAttribute('data-test-site')) { note.textContent = 'Signup is turned off on the test site. Nothing was sent.'; return; }
         if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) { note.textContent = 'Please type your email address.'; form.elements.email.focus(); return; }
         try { localStorage.setItem('fr-pending', JSON.stringify({ zip: zip, newsletter: news })); } catch (err) {}
         var btn = form.querySelector('button[type=submit]'); btn.disabled = true; note.textContent = 'Sending...';

@@ -3,60 +3,43 @@
 {% block desc %}{{ v.date|nicedate }}: {{ v.info.name }}, {{ v.info.outcome|lcfirst }}, {{ v.totals.yea }} to {{ v.totals.nay }}.{% endblock %}
 {% block source %}Every number on this page comes from the official {{ ch.name }} record of {{ ch.roll }} {{ v.roll }}, taken {{ v.date|nicedate }}{% if v.time %} at {{ v.time }} ET{% endif %}. <a href="{{ v.source }}">Check it against the Clerk's record</a>.{% endblock %}
 {% block main %}
-<div class="wrap page" style="padding-bottom: 56px">
-<div class="stack">
+<div class="wrap page" style="padding-bottom: 72px">
 <div class="eyebrow"><a href="{{ root }}{{ c }}votes/" style="text-decoration:none;color:inherit">Votes</a><span aria-hidden="true">·</span><span>{{ ch.full }}</span><span aria-hidden="true">·</span><span>{{ v.date|nicedate }}</span></div>
-<h1 class="h1">{{ v.info.name }}{% if v.kind == 'standard' %}: {{ v.info.outcome|lcfirst }}{% endif %}</h1>
+<div class="nl-vcard{% if v.id in news_ids %} nl-news{% endif %}" style="margin-top:-48px">
+<div class="nl-tagrow">{% if v.id in news_ids %}<span class="pill nl-hot">In The News</span>{% endif %}<span class="pill">{{ v.result }}{% if v.info.result_note %}*{% endif %}</span>{% if v.info.two_thirds %}<span>Needed Two-Thirds</span>{% endif %}</div>
+<h1 class="h1">{{ v.info.name }}</h1>
 {% if v.held %}<p class="heldnote"><b>Being Checked</b> We have not yet read the text this vote was on. The count and the names below are from the official record.</p>{% endif %}
-{% if v.info.plain %}<p class="lede">{{ v.info.plain }}</p>{% endif %}
-{% set tg %}{{ m.tags(v) }}{% if v.info.source == 'ai' %}<span class="tag proc">Headline written by AI</span>{% endif %}{% endset %}{% if tg|trim %}<div class="tags">{{ tg }}</div>{% endif %}
-<p class="fine" style="font-size:14px">{% if bill %}<a href="{{ root }}{{ c }}bills/{{ v.slug }}/">{{ bill.label }}</a> · {% endif %}{{ v.question }} · {{ ch.roll }} {{ v.roll }}{% if v.info.title and v.info.title != v.info.name %} · Official title: {{ v.info.title }}{% endif %}{% if sponsor %} · Sponsored by <a href="{{ root }}{{ c }}members/{{ sponsor.bioguide }}/">Rep. {{ sponsor.name }}</a>{% endif %}</p>
-</div>
-
-<div class="card flush">
-<div class="card-head">
-<div class="stack" style="gap:8px">
-<div class="row" style="gap:12px"><span class="label">Official result</span><span class="pill">{{ v.result }}{% if v.info.result_note %}*{% endif %}</span>{% if v.info.two_thirds %}<span class="tag soft">Needed two-thirds</span>{% endif %}</div>
 {% if v.info.result_note %}<p class="small" style="color:var(--text-2);max-width:520px">* {{ v.info.result_note }}</p>{% endif %}
-</div>
-<a class="small strong" href="{{ v.source }}">Official record: {{ ch.clerk }}, {{ ch.roll }} {{ v.roll }}{% if v.time %}, {{ v.time }} ET{% endif %}</a>
-</div>
-<div class="card-body">
+<div class="nl-score" style="display:flex;flex-direction:column;gap:22px">
+
 {% if v.kind == 'standard' %}
 <div class="score split3">
-<div><a class="big xl numlink mix" style="{{ v.mix.yea.style }}" href="#voted-yea" data-open="voted-yea" aria-label="{{ v.totals.yea }} voted Yea. See who.">{{ v.totals.yea }}</a><div class="name">Yea</div><div class="muted" style="font-size:16px">{{ v.info.yea|capfirst }}</div>
+<div><a class="big xl numlink" href="#voted-yea" data-open="voted-yea" aria-label="{{ v.totals.yea }} voted Yea. See who.">{{ v.totals.yea }}</a><div class="name">Yea</div><div class="muted" style="font-size:16px">{{ v.info.yea|capfirst }}</div>
 <div class="who-line">{{ v.mix.yea.text }}</div>
 <div class="seats" aria-hidden="true">{% for party, who in seats.yea %}<span class="seat {{ party }}" title="{{ who }}"></span>{% endfor %}</div></div>
-<div><a class="big xl numlink mix" style="{{ v.mix.nay.style }}" href="#voted-nay" data-open="voted-nay" aria-label="{{ v.totals.nay }} voted Nay. See who.">{{ v.totals.nay }}</a><div class="name">Nay</div><div class="muted" style="font-size:16px">{{ v.info.nay|capfirst }}</div>
+<div><a class="big xl numlink" href="#voted-nay" data-open="voted-nay" aria-label="{{ v.totals.nay }} voted Nay. See who.">{{ v.totals.nay }}</a><div class="name">Nay</div><div class="muted" style="font-size:16px">{{ v.info.nay|capfirst }}</div>
 <div class="who-line">{{ v.mix.nay.text }}</div>
 <div class="seats" aria-hidden="true">{% for party, who in seats.nay %}<span class="seat {{ party }}" title="{{ who }}"></span>{% endfor %}</div></div>
-<div>{% if v.totals.nv %}<a class="big md numlink mix" style="{{ v.mix.nv.style }}" href="#voted-nv" data-open="voted-nv" aria-label="{{ v.totals.nv }} did not vote. See who.">{{ v.totals.nv }}</a>{% else %}<div class="big md dim">0</div>{% endif %}<div class="name">Did not vote</div><div class="muted{% if not v.totals.present %} spacer{% endif %}" style="font-size:16px">{% if v.totals.present %}{{ v.totals.present }} voted present{% else %}&nbsp;{% endif %}</div>
+<div>{% if v.totals.nv %}<a class="big md numlink" href="#voted-nv" data-open="voted-nv" aria-label="{{ v.totals.nv }} did not vote. See who.">{{ v.totals.nv }}</a>{% else %}<div class="big md dim">0</div>{% endif %}<div class="name">Did not vote</div><div class="muted{% if not v.totals.present %} spacer{% endif %}" style="font-size:16px">{% if v.totals.present %}{{ v.totals.present }} voted present{% else %}&nbsp;{% endif %}</div>
 <div class="who-line">{{ v.mix.nv.text }}</div>
 <div class="seats" aria-hidden="true">{% for party, who in seats.nv %}<span class="seat out {{ party }}" title="{{ who }}"></span>{% endfor %}</div></div>
 </div>
-<div class="legend"><span>Select a number to see who voted that way. Each square is one member.</span><span><i class="seat R"></i>Republican</span><span><i class="seat D"></i>Democrat</span>{% if v.by_party.get('I') %}<span><i class="seat I"></i>Independent</span>{% endif %}{% if v.mix.yea.mixed or v.mix.nay.mixed or v.mix.nv.mixed %}<span><i class="seat mixkey"></i>A purple number is a close mix of parties</span>{% endif %}<span>A red or blue number means most of those votes came from that party.</span></div>
+<div class="legend"><span>Select a number to see who voted that way. Each square is one member.</span><span><i class="seat R"></i>Republican</span><span><i class="seat D"></i>Democrat</span>{% if v.by_party.get('I') %}<span><i class="seat I"></i>Independent</span>{% endif %}</div>
 {% else %}
 <p class="lede">This was a special roll call (such as a quorum call or the election of the Speaker). It is listed for the record but is not counted in any member's statistics.</p>
 {% endif %}
 {% if not v.tally_matches %}<p class="note">The individual votes we counted do not add up to the Clerk's official totals for this roll call. The totals shown are the official ones.</p>{% endif %}
 </div>
+{% if v.info.plain %}<p class="lede">{{ v.info.plain }}</p>{% endif %}
+{% set tg %}{{ m.tags(v) }}{% if v.info.source == 'ai' %}<span class="tag proc">Headline written by AI</span>{% endif %}{% endset %}{% if tg|trim %}<div class="tags">{{ tg }}</div>{% endif %}
+<p class="nl-fine">{% if bill %}<a href="{{ root }}{{ c }}bills/{{ v.slug }}/">{{ bill.label }}</a> · {% endif %}{{ v.question }} · <a href="{{ v.source }}">Official record: {{ ch.clerk }}, {{ ch.roll }} {{ v.roll }}{% if v.time %}, {{ v.time }} ET{% endif %}</a>{% if v.info.title and v.info.title != v.info.name %} · Official title: {{ v.info.title }}{% endif %}{% if sponsor %} · Sponsored by <a href="{{ root }}{{ c }}members/{{ sponsor.bioguide }}/">Rep. {{ sponsor.name }}</a>{% endif %}</p>
 </div>
 </div>
 
 {% if v.kind == 'standard' %}
-<section class="band"><div class="wrap stack" style="gap:32px">
-<div class="stack" style="gap:16px"><h2 class="label" style="color: var(--accent)">What this vote meant</h2>
-<p class="h2" style="font-weight:600; max-width: 880px; text-wrap: pretty">{{ v.info.what }}</p></div>
-<div class="grid two">
-<div class="card"><span class="h3">A Yea vote</span><p style="font-size:18px;color:var(--text-2)">was a vote to {{ v.info.yea }}.</p></div>
-<div class="card"><span class="h3">A Nay vote</span><p style="font-size:18px;color:var(--text-2)">was a vote to {{ v.info.nay }}.</p></div>
-</div>
-{% if note %}<div class="card"><span class="label">About this bill</span><p style="font-size:18px;margin-top:8px">{{ note }}</p></div>{% elif ai %}<div class="card"><span class="label">What the measure does · AI-written summary</span><p style="font-size:18px;margin-top:8px">{{ ai.one_sentence }}</p><p class="small muted" style="margin-top:8px">Drafted by AI from the official title and summary. <a href="{{ root }}{{ c }}bills/{{ v.slug }}/">Read more and check the source</a>.</p>{% if unchecked %}<p class="small muted" style="margin-top:8px">This bill's text changed a lot between versions, and this summary has not been checked against the latest text yet. <a href="{{ root }}{{ c }}bills/{{ v.slug }}/">See what each version contains</a>.</p>{% endif %}</div>{% endif %}
-</div></section>
-
-<div class="wrap page">
+<div class="wrap page" style="padding-top:0;padding-bottom:72px">
 <section class="stack">
-<h2 class="h2">How each party voted</h2>
+<div><div class="nl-k">The Breakdown</div><h2 class="h2" style="margin-top:12px">How Each Party Voted</h2></div>
 <div class="grid">{% for pc in parties %}
 <div class="card stack" style="gap:20px">
 <span class="row strong" style="gap:12px;font-size:18px">{{ m.badge(pc.code) }}{{ pc.name }}</span>
@@ -65,35 +48,41 @@
 <span class="small muted">{% if pc.nv %}<a href="#voted-nv" data-open="voted-nv" data-only="{{ pc.code }}" data-only-name="{{ pc.name }}">{{ pc.nv }} did not vote</a>{% else %}Everyone voted{% endif %}{% if pc.present %} · {{ pc.present }} present{% endif %}</span>
 </div>{% endfor %}</div>
 </section>
-{% set join_h = "Get Votes Like This In Your Inbox" %}{% set join_p = "One short email on Monday with what is coming up, and one on Friday with how your own representative and senators voted." %}{% include "_join.html" %}
 
 <section class="stack">
-<div class="stack" style="gap:12px"><h2 class="h2">{% if not breakers %}No one broke with their party{% elif breakers|length == 1 %}One member broke with their party{% else %}{{ breakers|length }} members broke with their party{% endif %}</h2>
+<div class="stack" style="gap:12px"><div class="nl-k">Against The Grain</div><h2 class="h2">{% if not breakers %}No One Broke With Their Party{% elif breakers|length == 1 %}One Member Broke With Their Party{% else %}{{ breakers|length }} Members Broke With Their Party{% endif %}</h2>
 <p class="muted" style="font-size:18px;max-width:640px">Members who voted differently from most of their own party.</p></div>
-{% if breakers|length and breakers|length <= 6 %}
-{% for b in breakers %}
-<a class="card tint" href="{{ root }}{{ c }}members/{{ b.p.bioguide }}/" style="flex-direction:row;flex-wrap:wrap;gap:20px 32px;align-items:center">
-<span class="avatar" style="width:72px;height:72px;font-size:28px;background:#fff;border:1px solid var(--line)" aria-hidden="true">{{ b.p.initials }}</span>
-<span style="display:flex;flex-direction:column;gap:4px;flex:1 1 300px"><span class="h2">{{ b.p.name }}</span><span style="font-size:16px;color:var(--text-2)">{{ b.p.party_name }} · {{ b.p.seat }}{% if sponsor and sponsor.bioguide == b.p.bioguide %} · Sponsor of the measure{% endif %}</span></span>
-<span style="display:flex;flex-direction:column;gap:2px"><span class="h2">{{ m.vword(b.vote) }}</span><span class="small crossed">{{ b.note }}</span></span>
-<span class="btn go">See the record</span>
-</a>{% endfor %}
+{% if breakers|length and breakers|length <= 8 %}
+<div class="nl-four">{% for b in breakers %}
+<a class="nl-who" href="{{ root }}{{ c }}members/{{ b.p.bioguide }}/"><span class="nl-av {{ b.p.party }}" aria-hidden="true">{{ b.p.initials }}</span><h3>{{ b.p.name }}</h3><p>{{ b.p.party_name }} · {{ b.p.seat }}{% if sponsor and sponsor.bioguide == b.p.bioguide %} · Sponsor of the measure{% endif %}</p><span class="nl-chip">{{ m.vword(b.vote) }}</span><p class="small">{{ b.note }}</p></a>{% endfor %}</div>
 {% elif breakers %}
 <div class="grid two">{% for group in breaker_groups %}<div class="card stack" style="gap:12px"><span class="row strong" style="gap:12px">{{ m.badge(group.code) }}{{ group.people|length }} {{ group.name }}s voted {{ m.vword(group.vote) }}</span>
 <div class="chips">{% for p in group.people %}<a class="chip" href="{{ root }}{{ c }}members/{{ p.bioguide }}/">{{ p.name }} <span class="small muted">{{ p.seat }}</span></a>{% endfor %}</div></div>{% endfor %}</div>
 {% endif %}
 </section>
 
+</div>
+<section class="band"><div class="wrap stack" style="gap:32px">
+<div class="stack" style="gap:16px"><div class="nl-k">In Plain English</div><h2 class="h2">What This Vote Meant</h2>
+<p class="lede" style="max-width:880px">{{ v.info.what }}</p></div>
+<div class="grid two">
+<div class="card"><span class="nl-k">A Yea Vote</span><p class="nl-mean">Was a vote to {{ v.info.yea }}.</p></div>
+<div class="card"><span class="nl-k">A Nay Vote</span><p class="nl-mean">Was a vote to {{ v.info.nay }}.</p></div>
+</div>
+{% if note %}<div class="card"><span class="label">About this bill</span><p style="font-size:18px;margin-top:8px">{{ note }}</p></div>{% elif ai %}<div class="card"><span class="label">What the measure does · AI-written summary</span><p style="font-size:18px;margin-top:8px">{{ ai.one_sentence }}</p><p class="small muted" style="margin-top:8px">Drafted by AI from the official title and summary. <a href="{{ root }}{{ c }}bills/{{ v.slug }}/">Read more and check the source</a>.</p>{% if unchecked %}<p class="small muted" style="margin-top:8px">This bill's text changed a lot between versions, and this summary has not been checked against the latest text yet. <a href="{{ root }}{{ c }}bills/{{ v.slug }}/">See what each version contains</a>.</p>{% endif %}</div>{% endif %}
+</div></section>
+
+<div class="wrap page">
 {% if absent_groups %}
 <section class="stack">
-<h2 class="h2">{{ v.totals.nv }} {{ 'member' if v.totals.nv == 1 else 'members' }} did not vote</h2>
+<h2 class="h2">{{ v.totals.nv }} {{ 'Member' if v.totals.nv == 1 else 'Members' }} Did Not Vote</h2>
 {% for group in absent_groups %}<div class="stack" style="gap:16px"><h3 class="row strong" style="gap:12px;font-size:17px">{{ m.badge(group.code) }}{{ group.people|length }} {{ group.name }}{{ '' if group.people|length == 1 else 's' }}</h3>
 <div class="chips">{% for p in group.people %}<a class="chip" href="{{ root }}{{ c }}members/{{ p.bioguide }}/">{{ p.name }} <span class="small muted">{{ p.seat }}</span></a>{% endfor %}</div></div>{% endfor %}
 </section>
 {% endif %}
 
 <section class="stack" id="roll-call">
-<h2 class="h2">Full roll call</h2>
+<h2 class="h2">Full Roll Call</h2>
 <div class="card">
 <p class="rollnote hide" id="roll-note"><span></span> <button type="button" class="linkish" id="roll-all">Show everyone</button></p>
 {% for group in roll_groups %}<details id="voted-{{ group.key }}"{% if loop.first and group.people|length < 40 %} open{% endif %}><summary>{{ group.title }} (<span data-count>{{ group.people|length }}</span>)</summary>

@@ -529,11 +529,12 @@ def main():
     acct = dict(cfg.get("accounts") or {})
     acct["supabase_url"] = (os.environ.get("FLOORRECORD_ACCOUNTS_URL") or acct.get("supabase_url") or "").rstrip("/")
     acct["supabase_key"] = os.environ.get("FLOORRECORD_ACCOUNTS_KEY") or acct.get("supabase_key") or ""
-    # The test site (a second address for trying new looks) never collects email addresses and is marked on every page.
+    # The test site (a second address for trying new looks) is marked on every page, and its signup boxes are switched off in app.js.
     test_site = bool(os.environ.get("FLOORRECORD_TEST"))
-    if test_site:
-        acct["supabase_url"] = acct["supabase_key"] = ""
+    today_iso = date.today().isoformat()
+    news_ids = {n.get("vote") for n in read_json(DATA / "in_the_news.json", []) if (n.get("until") or "9999") >= today_iso}
     shared = {
+        "news_ids": news_ids,
         "test_site": test_site,
         "asset_v": stamp,
         "site": cfg, "span": span, "acct": acct, "acct_on": bool(acct.get("supabase_url") and acct.get("supabase_key")),

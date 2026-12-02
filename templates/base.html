@@ -8,8 +8,9 @@
 <meta name="description" content="{% block desc %}{{ site.tagline }}{% endblock %}">
 <link rel="preload" href="{{ root }}static/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{{ root }}static/style.css?v={{ asset_v }}">
+<link rel="stylesheet" href="{{ root }}static/look.css?v={{ asset_v }}">
 </head>
-<body{% if acct_on %} data-sb-url="{{ acct.supabase_url }}" data-sb-key="{{ acct.supabase_key }}"{% if acct.mode == "preview" %} data-acct-preview{% endif %}{% endif %} data-root="{{ root }}" data-c="{{ c }}" data-scope="{{ 'all' if section in ('home', 'about', 'account', 'you', 'matchup') else ('senate' if c else 'house') }}">
+<body{% if test_site %} data-test-site{% endif %}{% if acct_on %} data-sb-url="{{ acct.supabase_url }}" data-sb-key="{{ acct.supabase_key }}"{% if acct.mode == "preview" %} data-acct-preview{% endif %}{% endif %} data-root="{{ root }}" data-c="{{ c }}" data-scope="{{ 'all' if section in ('home', 'about', 'account', 'you', 'matchup') else ('senate' if c else 'house') }}">
 {% if test_site %}<div style="background:#2EE86F;color:#0A0F24;text-align:center;font:700 13px Inter,sans-serif;letter-spacing:.08em;padding:7px 12px">TEST SITE · Not the real Floor The Record. The real site is floortherecord.com</div>{% endif %}
 <header class="top">
 <div class="stripe" aria-hidden="true"><span class="r"></span><span class="p"></span><span class="b"></span></div>
@@ -44,7 +45,14 @@
 {% block main %}{% endblock %}
 {% if act is defined %}{% import "_m.html" as act_m %}<div class="wrap actwrap">{{ act_m.reach(root, reach_states, state_names, act.topic, act.key) }}</div>{% endif %}
 </main>
-<footer class="wrap" style="padding-bottom: 56px">
+{% if acct_on and section not in ('account', 'you') %}<section class="nl-foot" data-acct-out aria-label="Subscribe to the emails"><div class="wrap">
+<div class="nl-k">Free, Twice A Week</div><h2>{% block foot_h %}Follow Your Own Members{% endblock %}</h2>
+<p>One short email on Monday with what is coming up, and one on Friday with how your representative and senators voted.</p>
+<form class="signup" data-signup novalidate><label class="sr" for="ft-email">Email</label><input class="field" id="ft-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+<button class="btn" type="submit">Subscribe, Free</button><input type="checkbox" name="newsletter" checked hidden>
+<p class="muted" data-signup-note aria-live="polite">No password. Unsubscribe any time.</p></form>
+</div></section>{% endif %}
+<footer class="wrap" style="padding-top:40px;padding-bottom: 56px">
 <div class="foot">
 <span class="label">Where this comes from</span>
 <p>{% block source %}Every vote on this site comes from the official record kept by the Clerk of the U.S. House of Representatives{% if has_senate %} and the Secretary of the U.S. Senate{% endif %}.{% endblock %} <a href="{{ root }}about/">How we count</a>. Last updated {{ updated }}.</p>

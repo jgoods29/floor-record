@@ -1,71 +1,80 @@
 {% extends "base.html" %}{% import "_m.html" as m with context %}
 {% block main %}
-<div class="wrap home homemix">
+<div class="home nl-home">
 
-<section class="center">
-<h1 class="h1 hm-h1">See how your representative <span class="hl">actually</span> votes</h1>
-<p class="lede point hm-sub">They work for you. Here's what they've been doing.</p>
-<p class="lede hm-sub2">Every vote in Congress, explained in plain English and taken straight from the official record.</p>
+<section class="nl-hero" data-brief-three><div class="wrap">
+<div class="nl-k">Every Vote In Congress, In Plain English</div>
+<h1 class="nl-h1">How Did Your Representative Vote This Week?</h1>
+<p class="nl-lede" data-brief-lede>Three people vote for you in Congress. Type your ZIP code to see what they did.</p>
+<form class="nl-zip" data-brief-zip><label class="sr" for="brief-zip">Your ZIP code</label><input class="field" id="brief-zip" type="text" inputmode="numeric" maxlength="5" autocomplete="postal-code" placeholder="Your ZIP code"><button class="btn" type="submit">Show Me</button></form>
+<div data-brief-out></div>
 <div class="search big" data-search>
-<label class="sr" for="home-search">Search for your ZIP code, a member, a state, a bill or a topic</label>
-<input id="home-search" type="search" placeholder="Search: name, bill, topic, ZIP code, state" autocomplete="off">
+<label class="sr" for="home-search">Search for a member, a state, a bill or a topic</label>
+<input id="home-search" type="search" placeholder="Or search: name, bill, topic, state" autocomplete="off">
 <div class="results" role="listbox" aria-label="Search results"></div>
 </div>
-<p class="tries"><span class="muted">Try</span>{% for word in examples %}<button type="button" class="linkish" data-example="{{ word }}">{{ word }}</button>{% endfor %}</p>
-<a class="pilllink newhere" href="{{ root }}{{ c }}start/"><b>New to all this?</b> Start Here: Congress in Two Minutes<span aria-hidden="true">→</span></a>
-</section>
+</div></section>
 
-{% if featured or trending or matchups or news %}<section class="hm-trend" aria-labelledby="trending-h">
-<h2 class="label" id="trending-h">Trending</h2>
+{% set big = news[0].v if news else (brief.picks[0] if brief.picks else none) %}
+{% set rest = [] %}{% for v in brief.picks %}{% if big and (v.pre ~ v.id) != (big.pre ~ big.id) and rest|length < 2 %}{% set _ = rest.append(v) %}{% endif %}{% endfor %}
+{% if big %}<section class="nl-sec g" aria-labelledby="board-h"><div class="wrap">
+<div class="nl-k">The Scoreboard · This Week</div><h2 class="h2" id="board-h">Final Scores From The Floor</h2>
+<div class="nl-board">
+<a class="nl-game{% if news %} nl-news{% endif %}" href="{{ root }}{{ big.pre }}votes/{{ big.id }}/"><div class="nl-tagrow">{% if news %}<span class="pill nl-hot">In The News</span>{% endif %}<span class="pill">{{ big.info.outcome }}</span>{{ big.chamber }} · {{ big.date|nicedate }}</div>
+<h3>{{ big.info.name }}</h3>
+<div class="nl-pts"><b>{{ big.totals.yea }}</b><s>to</s><b>{{ big.totals.nay }}</b></div>
+<div class="nl-split"><b>Yea:</b> {{ big.mix.yea.text }}{% if big.totals.nay %} · <b>Nay:</b> {{ big.mix.nay.text }}{% endif %}</div></a>
+<div class="nl-side">{% for v in rest %}
+<a class="nl-game sm" href="{{ root }}{{ v.pre }}votes/{{ v.id }}/"><div class="nl-tagrow"><span class="pill">{{ v.info.outcome }}</span>{{ v.chamber }} · {{ v.date|nicedate }}</div><h3>{{ v.briefname }}</h3><div class="nl-pts"><b>{{ v.totals.yea }}</b><s>to</s><b>{{ v.totals.nay }}</b></div></a>{% endfor %}
+</div></div>
+<a class="nl-more" href="{{ root }}votes/">{% if brief.numbers.votes %}All {{ brief.numbers.votes }} votes this week{% else %}All votes{% endif %} &rarr;</a>
+</div></section>{% endif %}
+
+{% if brief.numbers.votes %}<section class="nl-sec" aria-labelledby="nums-h"><div class="wrap">
+<div class="nl-k">By The Numbers · {{ brief.from|nicedate }} To {{ brief.to|nicedate }}</div><h2 class="h2" id="nums-h">The Week In Three Numbers</h2>
+<div class="nl-nums">
+<a class="nl-num" href="{{ root }}votes/"><b>{{ brief.numbers.votes }}</b><span>{{ "Vote" if brief.numbers.votes == 1 else "Votes" }} In The House And Senate</span></a>
+{% set cv = brief.numbers.closest %}<a class="nl-num" href="{{ root }}{{ cv.pre }}votes/{{ cv.id }}/"><b>{{ cv.margin }}</b><span>{{ "Vote" if cv.margin == 1 else "Votes" }} Decided The Closest One</span></a>
+<a class="nl-num" href="{{ root }}votes/"><b>{{ brief.numbers.crossed }}</b><span>{{ "Member" if brief.numbers.crossed == 1 else "Members" }} Voted Against Most Of Their Own Party</span></a>
+</div>
+<p class="small muted" style="margin-top:18px">Counted from the official record. Routine steps, like approving the daily journal, are left out.</p>
+</div></section>{% endif %}
+
 {% set cards = namespace(n=0) %}
-<div class="hm-tgrid">
-{% for n in news %}{% if cards.n < 6 %}<a class="hm-tcard" href="{{ root }}{{ n.v.pre }}votes/{{ n.v.id }}/"><span class="hm-tk news">In The News</span><span class="hm-tt">{{ n.label }}</span></a>{% set cards.n = cards.n + 1 %}{% endif %}{% endfor %}
-{% for x in matchups %}{% if cards.n < 6 %}<a class="hm-tcard" href="{{ root }}matchups/{{ x.slug }}/"><span class="hm-tk news">In The News</span><span class="hm-tt">{{ x.label }}</span></a>{% set cards.n = cards.n + 1 %}{% endif %}{% endfor %}
-{% for v in featured[:3] %}{% if cards.n < 6 %}<a class="hm-tcard" href="{{ root }}{{ v.pre }}votes/{{ v.id }}/"><span class="hm-tk">{{ v.chamber }} Vote · {{ v.info.outcome }}</span><span class="hm-tt">{{ v.f_name }}</span></a>{% set cards.n = cards.n + 1 %}{% endif %}{% endfor %}
+{% if matchups or news[1:] or featured %}<section class="nl-sec g" aria-labelledby="look-h"><div class="wrap">
+<div class="nl-k">From The Record</div><h2 class="h2" id="look-h">Worth A Closer Look</h2>
+<div class="nl-stories">
+{% for n in news[1:] %}{% if cards.n < 3 %}<a class="nl-story" href="{{ root }}{{ n.v.pre }}votes/{{ n.v.id }}/"><div class="nl-k">The Roll Call</div><h3>{{ n.label }}</h3></a>{% set cards.n = cards.n + 1 %}{% endif %}{% endfor %}
+{% for x in matchups %}{% if cards.n < 3 %}<a class="nl-story" href="{{ root }}matchups/{{ x.slug }}/"><div class="nl-k">Head To Head</div><h3>{{ x.label }}</h3></a>{% set cards.n = cards.n + 1 %}{% endif %}{% endfor %}
+{% for v in featured[:3] %}{% if cards.n < 3 and (not big or (v.pre ~ v.id) != (big.pre ~ big.id)) %}<a class="nl-story" href="{{ root }}{{ v.pre }}votes/{{ v.id }}/"><div class="nl-k">{{ v.chamber }} Vote · {{ v.info.outcome }}</div><h3>{{ v.f_name }}</h3><p>{{ v.totals.yea }} to {{ v.totals.nay }}</p></a>{% set cards.n = cards.n + 1 %}{% endif %}{% endfor %}
 </div>
-{% if trending %}<div class="hm-topics"><span class="label">Topics</span>{% for t in trending[:4] %}<a class="pilllink" href="{{ root }}topics/{{ t.key }}/">{{ t.name }}</a>{% endfor %}<a class="pilllink" href="{{ root }}topics/">All Topics</a></div>{% endif %}
-</section>{% endif %}
+{% if trending %}<div class="nl-topics"><span class="nl-k">Topics</span>{% for t in trending[:4] %}<a class="pilllink" href="{{ root }}topics/{{ t.key }}/">{{ t.name }}</a>{% endfor %}<a class="pilllink" href="{{ root }}topics/">All Topics</a></div>{% endif %}
+</div></section>{% endif %}
 
-<section class="card hm-yours" aria-labelledby="yours-h" data-brief-three>
-<div class="hm-yours-top">
-<div class="stack" style="gap:8px"><span class="hm-k">This Week In Congress</span><h2 class="h1 thirty" id="yours-h">How Did Yours Vote?</h2><p class="muted" style="margin:0;font-size:18px" data-brief-lede>Three people vote for you in Congress. Type your ZIP code to see what they did this week.</p></div>
-<form class="hm-yours-form" data-brief-zip><label class="sr" for="brief-zip">Your ZIP code</label><input class="field" id="brief-zip" type="text" inputmode="numeric" maxlength="5" autocomplete="postal-code" placeholder="Your ZIP code"><button class="btn" type="submit">Show Me</button></form>
-</div>
-<div data-brief-out></div>
-{% if brief.picks %}{% set v = brief.picks[0] %}<a class="hm-onevote" href="{{ root }}{{ v.pre }}votes/{{ v.id }}/"><span class="hm-k">One Vote From This Week · {{ v.chamber }}</span><span class="hm-onevote-n">{{ v.briefname }}</span><span class="hm-onevote-r"><b>{{ v.info.outcome }}</b> {{ v.totals.yea }} to {{ v.totals.nay }}</span></a>{% endif %}
-{% if acct_on %}<p class="hm-yours-mail" data-acct-out><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.500"/><path d="M3.500 7l8.500 6 8.500-6"/></svg><span>Want this every week without looking it up? <a href="{{ root }}account/">Get it by email, free, twice a week</a></span></p>{% endif %}
-</section>
+{% if brief.coming %}<section class="nl-sec" aria-labelledby="next-h"><div class="wrap">
+<div class="nl-k">On The Schedule</div><h2 class="h2" id="next-h">Coming Up</h2>
+<div class="nl-stories">{% for i in brief.coming %}<a class="nl-story" style="min-height:220px" href="{{ root }}{{ i.url if not i.outside else 'upcoming/' }}"><div class="nl-k">House · {{ i.how_label }}</div><h3>{{ i.name }}</h3><p>{{ i.label }}{% if i.topic %} · {{ i.topic }}{% endif %}</p></a>{% endfor %}</div>
+<p class="small muted" style="margin-top:18px">On the House schedule. The schedule can change.</p>
+<a class="nl-more" style="margin-top:10px" href="{{ root }}upcoming/">Everything coming up &rarr;</a>
+</div></section>{% endif %}
 
-{% if brief.numbers.votes %}<section class="stack" aria-labelledby="nums-h" style="gap:16px">
-<div class="row between" style="align-items:baseline;gap:8px 20px"><h2 class="h2" id="nums-h">The Week In Three Numbers</h2><span class="small strong muted">{{ brief.from|nicedate }} to {{ brief.to|nicedate }}</span></div>
-<div class="hm-nums">
-<a class="hm-num" href="{{ root }}votes/"><b>{{ brief.numbers.votes }}</b><span>{{ "Vote" if brief.numbers.votes == 1 else "Votes" }} In The House And Senate</span></a>
-{% set cv = brief.numbers.closest %}<a class="hm-num" href="{{ root }}{{ cv.pre }}votes/{{ cv.id }}/"><b>{{ cv.margin }}</b><span>{{ "Vote" if cv.margin == 1 else "Votes" }} Decided The Closest One</span></a>
-<a class="hm-num" href="{{ root }}votes/"><b>{{ brief.numbers.crossed }}</b><span>{{ "Member" if brief.numbers.crossed == 1 else "Members" }} Voted Against Most Of Their Own Party</span></a>
-</div>
-<p class="small muted" style="margin:0">Counted from the official record. Routine steps, like approving the daily journal, are left out.</p>
-</section>{% endif %}
-
-{% if brief.coming %}<section class="stack" aria-labelledby="next-h" style="gap:16px">
-<div class="row between" style="align-items:baseline;gap:8px 20px"><h2 class="h2" id="next-h">Coming Up</h2><a class="small strong" href="{{ root }}upcoming/">Everything Coming Up</a></div>
-<div class="hm-next">{% for i in brief.coming %}<a class="hm-tcard" href="{{ root }}{{ i.url if not i.outside else 'upcoming/' }}"><span class="hm-tk">House · {{ i.how_label }}</span><span class="hm-tt">{{ i.name }}</span><span class="small muted">{{ i.label }}{% if i.topic %} · {{ i.topic }}{% endif %}</span></a>{% endfor %}</div>
-<p class="small muted" style="margin:0">On the House schedule. The schedule can change.{% if acct_on %} <a href="{{ root }}account/">Get an email when your members vote</a>{% endif %}</p>
-</section>{% endif %}
-
-<a class="card youcard" href="{{ root }}you/"><span class="avatar" aria-hidden="true"><svg viewBox="0 0 20 20" width="26" height="26"><circle cx="10" cy="7" r="3.4" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M3.5 17c.8-3.3 3.4-5 6.500-5s5.700 1.700 6.500 5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span>
-<span class="stack" style="gap:2px"><span class="h3">Your Page</span><span class="muted">Your representative, your two senators and the topics you care about, all in one place.</span></span><span class="go">{{ "Open" }} Your Page</span></a>
-
-{% if play %}<section class="play" data-play='{{ play|tojson }}' aria-labelledby="play-h" style="max-width:none;padding-top:0">
+{% if play %}<section class="nl-sec g"><div class="wrap"><section class="play" data-play='{{ play|tojson }}' aria-labelledby="play-h">
 <div class="stack" style="gap:6px"><h2 class="h2" id="play-h">How Would You Vote?</h2>
 <p class="muted" style="margin:0;font-size:18px">Congress voted on these this week. Cast your own vote, then see how the people who represent you voted.</p></div>
 <div class="card playcard" data-play-card aria-live="polite"></div>
 <p class="small muted" style="margin:0">Your answers stay on this device. Nothing is recorded or sent anywhere.</p>
-</section>{% endif %}
-
-<section class="center promise" aria-label="Our promise">
-<span class="mark" aria-hidden="true"><span class="r"></span><span class="p"></span><span class="b"></span></span>
-<p class="big-line">Free and for the people</p>
-<p class="muted" style="font-size:18px;max-width:560px">No ads on the site. No selling your data. Just knowledge.<br><a href="{{ root }}about/#promise" style="white-space:nowrap">What that means</a></p>
 </section>
+
+</div></section>{% endif %}
+
+<section class="nl-sec" aria-labelledby="trust-h"><div class="wrap">
+<div class="nl-k">Why You Can Trust It</div><h2 class="h2" id="trust-h">Just The Record</h2>
+<div class="nl-trust">
+<div><b>01</b><h3>Straight From The Official Record</h3><p>Every vote comes from the House Clerk and the Senate. Each vote page links to the source.</p></div>
+<div><b>02</b><h3>Both Parties, Same Rules</h3><p>Every member and every vote is shown the same way. No grades and no opinions.</p></div>
+<div><b>03</b><h3>Plain English</h3><p>What the vote was, what a Yea meant, and what a Nay meant.</p></div>
+<div><b>04</b><h3>Free, No Account</h3><p>Look up anyone without signing up for anything. <a href="{{ root }}about/#promise">Our promise</a></p></div>
+</div>
+</div></section>
 </div>
 {% endblock %}
