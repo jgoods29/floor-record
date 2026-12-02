@@ -71,3 +71,4 @@ Restore point: the branch `before-redesign-2026-11-27` is the site exactly as it
 - Built after the Epstein vote was mislabeled. See "Votes On Hold" in STYLE.md. On the day it went live, 17 older votes were on hold, including the AGOA vote (House roll call 14 of 2026) that had been mislabeled as a spending bill.
 - Backlog to work through, reading the passed text for each and bringing the owner the corrections: hr-9436, hr-6500 (three votes), hr-5334, hr-8800, hr-4541, hr-7726, hr-4638, s-2503, hr-4626, hr-980, hr-7147, hr-1834, hr-4371, hr-3383, hr-3898, hr-3838.
 - H.R. 1681 was cleared as a false alarm: the publisher's "introduced" file for it holds H.R. 1680's text.
+- A scheduled task, "Floor The Record: Votes On Hold Check", runs every morning at 7:13 Central. It reads `/held.json`, and for any vote put on hold in the last seven days it reads the text and reports a proposed title and summary to the owner. It only reports; it never changes or publishes anything.
