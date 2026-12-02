@@ -95,3 +95,9 @@ Restore point: the branch `before-redesign-2026-11-27` is the site exactly as it
 - Left off the new home page for now: the "Your Page" card, the "Try" example searches, and the "New to all this?" link. Start Here is still in the menu.
 - To go live: the owner says go, then merge `test` into `main`.
 - Fixed on the live site the same night: the topic bars on the Big Picture page had lost their fill.
+
+## New Look: Second Pass And Open Ideas (December 2, 2026)
+
+- On the test site: member squares on the vote page sit behind a "Show Each Member As A Square" button; the top menu is down to Start Here, Votes, Coming Up, Members, Bills, Topics (Committees, Compare, Big Picture, Why This Exists moved to a "More" row in the footer); member stat tiles show "Typical Member" in a visible pill and the bills tile no longer shows a giant 0 for bills passed.
+- The owner worries a ZIP box at the top feels like giving away data. A line under the box now says the ZIP stays on the device (true: the lookup file is fetched by first digit only). Still open: whether the ZIP box stays the first thing on the home page.
+- Signature number ideas given to the owner (nothing built): Party Line Number with rank, Your Match (answer five real votes, compare with your representative), Crossover Count, Show-Up Rate, bill growth, how close a vote was, Your Three. Advised against grades and predictions.

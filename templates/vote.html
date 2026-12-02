@@ -11,6 +11,7 @@
 {% if v.held %}<p class="heldnote"><b>Being Checked</b> We have not yet read the text this vote was on. The count and the names below are from the official record.</p>{% endif %}
 {% if v.info.result_note %}<p class="small" style="color:var(--text-2);max-width:520px">* {{ v.info.result_note }}</p>{% endif %}
 <div class="nl-score" style="display:flex;flex-direction:column;gap:22px">
+{% if v.kind == 'standard' %}<input type="checkbox" id="nl-sq" class="sr nl-sqbox"><div class="nl-sqrow"><label for="nl-sq" class="btn"><span class="a">Show Each Member As A Square</span><span class="b">Hide The Squares</span></label><span class="small muted">Select a number to see who voted that way.</span></div>{% endif %}
 
 {% if v.kind == 'standard' %}
 <div class="score split3">
@@ -24,7 +25,7 @@
 <div class="who-line">{{ v.mix.nv.text }}</div>
 <div class="seats" aria-hidden="true">{% for party, who in seats.nv %}<span class="seat out {{ party }}" title="{{ who }}"></span>{% endfor %}</div></div>
 </div>
-<div class="legend"><span>Select a number to see who voted that way. Each square is one member.</span><span><i class="seat R"></i>Republican</span><span><i class="seat D"></i>Democrat</span>{% if v.by_party.get('I') %}<span><i class="seat I"></i>Independent</span>{% endif %}</div>
+<div class="legend"><span>Each square is one member.</span><span><i class="seat R"></i>Republican</span><span><i class="seat D"></i>Democrat</span>{% if v.by_party.get('I') %}<span><i class="seat I"></i>Independent</span>{% endif %}</div>
 {% else %}
 <p class="lede">This was a special roll call (such as a quorum call or the election of the Speaker). It is listed for the record but is not counted in any member's statistics.</p>
 {% endif %}

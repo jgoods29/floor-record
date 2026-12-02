@@ -26,12 +26,8 @@
 {% if c %}<a href="{{ root }}senate/confirmations/"{% if section == 'confirmations' %} aria-current="page"{% endif %}>Confirmations</a>
 {% endif %}<a href="{{ root }}{{ c }}upcoming/"{% if section == 'upcoming' %} aria-current="page"{% endif %}>Coming Up</a>
 <a href="{{ root }}{{ c }}members/"{% if section == 'members' %} aria-current="page"{% endif %}>{{ "Senators" if c else "Members" }}</a>
-<a href="{{ root }}{{ c }}committees/"{% if section == 'committees' %} aria-current="page"{% endif %}>Committees</a>
 <a href="{{ root }}{{ c }}bills/"{% if section == 'bills' %} aria-current="page"{% endif %}>Bills</a>
 <a href="{{ root }}{{ c }}topics/"{% if section == 'topics' %} aria-current="page"{% endif %}>Topics</a>
-<a href="{{ root }}{{ c }}compare/"{% if section == 'compare' %} aria-current="page"{% endif %}>Compare</a>
-<a href="{{ root }}{{ c }}big-picture/"{% if section == 'big' %} aria-current="page"{% endif %}>Big Picture</a>
-<a href="{{ root }}{{ c }}why/"{% if section == 'why' %} aria-current="page"{% endif %}>Why This Exists</a>
 </nav>
 {% if section != 'home' %}<div class="search" data-search>
 <label for="site-search">Search</label>
@@ -53,6 +49,7 @@
 <p class="muted" data-signup-note aria-live="polite">No password. Unsubscribe any time.</p></form>
 </div></section>{% endif %}
 <footer class="wrap" style="padding-top:40px;padding-bottom: 56px">
+<nav class="nl-flinks" aria-label="More pages"><span class="label">More</span><a href="{{ root }}{{ c }}committees/">Committees</a><a href="{{ root }}{{ c }}compare/">Compare</a><a href="{{ root }}{{ c }}big-picture/">Big Picture</a><a href="{{ root }}{{ c }}why/">Why This Exists</a><a href="{{ root }}about/">How We Count</a></nav>
 <div class="foot">
 <span class="label">Where this comes from</span>
 <p>{% block source %}Every vote on this site comes from the official record kept by the Clerk of the U.S. House of Representatives{% if has_senate %} and the Secretary of the U.S. Senate{% endif %}.{% endblock %} <a href="{{ root }}about/">How we count</a>. Last updated {{ updated }}.</p>
