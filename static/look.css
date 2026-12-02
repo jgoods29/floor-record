@@ -269,3 +269,13 @@ a.numlink:hover { color: var(--purple); }
 .nl-oneline { max-width: none; white-space: nowrap; }
 @media (max-width: 820px) { .nl-oneline { white-space: normal; } }
 @media (max-width: 820px) { .nl-two span + span { margin-top: 8px; } .eyebrow { font-size: 11px; letter-spacing: .08em; gap: 2px 7px; flex-wrap: wrap; } }
+
+/* home: the search is a second way in, set apart from the ZIP box by its own label and a navy button on the right */
+.nl-or { margin: 34px 0 0; font-size: 13px; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
+.nl-hero .search.big.nl-search { margin: 14px auto 0; max-width: 484px; position: relative; }
+.nl-searchrow { display: flex; gap: 12px; }
+.nl-searchrow input { flex: 1; min-width: 0; border-radius: 18px !important; border: 1.5px solid #D5DAE6; padding: 16px 22px !important; font-size: 17px !important; font-weight: 400; background: var(--tint); box-shadow: none; }
+.nl-searchrow .btn { border-radius: 18px; background: var(--ink); border-color: var(--ink); color: #fff; padding: 16px 26px; font-size: 17px; }
+.nl-searchrow .btn:hover { background: #222B45; }
+.nl-search .results { text-align: left; }
+@media (max-width: 820px) { .nl-searchrow { flex-direction: column; } }

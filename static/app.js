@@ -160,6 +160,12 @@
   }
 
   // ---- "How would you vote?": cast your own vote on this week's bills, then see how Congress and your own members voted
+  // ---- the Search button beside the home search box: go to the first match, or put the cursor in the box
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest && e.target.closest('[data-search-go]'); if (!b) return;
+    var box = b.closest('[data-search]'), first = box.querySelector('.results a'), input = box.querySelector('input');
+    if (first && input.value.trim()) first.click(); else input.focus();
+  });
   // ---- share buttons: the phone's own share sheet when there is one, otherwise copy the link
   document.addEventListener('click', function (e) {
     var b = e.target.closest && e.target.closest('[data-share]'); if (!b) return;
