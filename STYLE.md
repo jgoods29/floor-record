@@ -186,3 +186,13 @@ Added 2026-12-03 after a miss. The House vote page for the Epstein files bill sa
 - When a "now goes to" line is used, it must be checked again whenever the bill moves. Every build lists lines that no longer match the official record in `watch.json`, under "out_of_date_wording". The morning and evening checks read it.
 - A bill can move with no recorded vote: unanimous consent, a voice vote, a signature, a veto. `watch.json` lists those under "moved_without_a_recorded_vote".
 - When a bill we posted about on Instagram moves, say so to the owner. A slide cannot be edited after posting; the fix is a comment, a caption line, or a new slide.
+
+## How The Owner Edits Slides (Follow This)
+
+Recorded 2026-12-03 from the owner's own edits to the Epstein update post on the design canvas. Do these from the start on every post.
+
+- **Bigger text up top.** The small label above a headline is 30px, not 27. The caption on a dark hook is 30px, not 23.
+- **Headlines use two lines on purpose.** Break the headline by hand so each line is a complete thought, and put the color on the whole second line: "Two Days" / "Two Chambers", "The President Has" / "3 Options", "We Will Post What" / "He Does". Never let a headline wrap wherever it happens to, with one orphaned word on line two.
+- **Drop punctuation the line break replaces.** "Two Days, Two Chambers" became "Two Days" over "Two Chambers", with no comma.
+- **Names stay on one line.** "The President" must not break into two lines inside a row. Make the label column wide enough for the longest label, and use the same column width in every row so the text beside it lines up.
+- Put finished posts on a design canvas so the owner can edit them directly, and read the canvas back before exporting, because the owner's edits are the final word.

@@ -27,7 +27,7 @@ def foot(i, src):
 def page(title, label, body):
     if label == 'DARK':
         return old.dark_page(title, body, tag='The Senate · December 2, 2026')
-    return new.page(title, label, body)
+    return new.page(title, label, body.replace('<div class="k">', '<div class="k" style="font-size:30px">', 1))
 
 
 def crisp(h): return h
@@ -43,7 +43,7 @@ def update_bar():
 
 HOOK = ('Epstein Update 1: The Senate Passed It. Now It Goes To The President', 'DARK', '\n'.join([
     '<div style="flex: 1; display: flex; flex-direction: column; justify-content: center; gap: 22px">'
-    f'<div style="{old.CAP}; color: {old.LILAC}; margin-bottom: 14px">The Epstein Files Bill</div>'
+    f'<div style="{old.CAP}; font-size: 30px; color: {old.LILAC}; margin-bottom: 14px">The Epstein Files Bill</div>'
     + old.line(update_bar(), old.bar())
     + old.line(old.word('The Senate Passed'), old.bar())
     + old.line(old.bar(w=190), old.word('The Epstein'), old.bar())
@@ -57,18 +57,18 @@ HOOK = ('Epstein Update 1: The Senate Passed It. Now It Goes To The President', 
 
 
 def step(when, who, big, sub):
-    return (f'<div class="tile w" style="gap:36px"><div style="flex:none;width:250px"><div class="k">{when}</div><h3 style="margin-top:8px">{who}</h3></div>'
+    return (f'<div class="tile w" style="gap:36px"><div style="flex:none;width:310px"><div class="k">{when}</div><h3 style="margin-top:8px">{who}</h3></div>'
             f'<div><div class="big" style="font-size:84px;line-height:.9;letter-spacing:-.03em">{big}</div><p style="margin-top:14px">{sub}</p></div></div>')
 
 
-PATH = ('Epstein Update 2: How It Got Here', TAG, head('How It Got Here', f'Two Days, {P}Two Chambers</span>')
+PATH = ('Epstein Update 2: How It Got Here', TAG, head('How It Got Here', f'Two Days<br>{P}Two Chambers</span>')
     + '<div class="body">'
     + step('December 1', 'The House', '419 To 4', 'A recorded vote. Every member is on the record.')
     + step('December 2', 'The Senate', 'No Objection', 'Passed by unanimous consent, with no changes. No senator&rsquo;s vote was recorded.')
-    + f'<div class="tile" style="gap:36px"><div style="flex:none;width:250px"><div class="k">Now</div><h3 style="margin-top:8px">The President</h3></div><div><p style="margin:0;font-size:36px">Both chambers passed the same text, so it goes to him next.</p></div></div>'
+    + f'<div class="tile" style="gap:36px"><div style="flex:none;width:310px"><div class="k">Now</div><h3 style="margin-top:8px">The President</h3></div><div><p style="margin:0">Both chambers passed the same text, so it goes to him next.</p></div></div>'
     + '</div>' + foot(2, 'Sources: House roll call 333. Official record of H.R. 185.'))
 
-OPTIONS = ('Epstein Update 3: The President Has Three Options', TAG, head('What Happens Now', f'The President Has {P}3 Options</span>')
+OPTIONS = ('Epstein Update 3: The President Has Three Options', TAG, head('What Happens Now', f'The President Has<br>{P}3 Options</span>')
     + '<style>.body .tile:nth-child(1){flex:.7}.body .tile:nth-child(3){flex:1.35}</style>'
     + tiles((num(1), 'Sign It', 'It becomes law.'),
             (num(2), 'Veto It', 'It goes back to Congress. Two-thirds of the House and the Senate can pass it anyway.'),
@@ -76,7 +76,7 @@ OPTIONS = ('Epstein Update 3: The President Has Three Options', TAG, head('What 
     + f'<div style="flex:none;border-radius:36px;background:{PT};padding:26px 44px;font-size:31px;line-height:1.35;font-weight:600">The 10 days start when the bill is delivered to him.</div>'
     + foot(3, 'Source: U.S. Constitution, Article I, Section 7'))
 
-FOLLOW = ('Epstein Update 4: Follow The Record', TAG, head('Check The Record', f'We Will Post What {P}He Does</span>')
+FOLLOW = ('Epstein Update 4: Follow The Record', TAG, head('Check The Record', f'We Will Post What<br>{P}He Does</span>')
     + '<div class="body">'
     + f'<div class="tile w" style="flex-direction:column;align-items:flex-start;justify-content:center;gap:10px"><div class="k">The Website</div><h3>See How Your Representative Voted</h3><p style="margin:0">All 419 yeas and 4 nays, by name. Look yours up by ZIP code.</p></div>'
     + f'<div class="tile w" style="flex-direction:column;align-items:flex-start;justify-content:center;gap:10px"><div class="k">The Email</div><h3>Your Members, In Your Inbox</h3><p style="margin:0">How they voted, twice a week. Free.</p></div>'
