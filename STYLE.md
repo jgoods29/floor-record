@@ -196,3 +196,7 @@ Recorded 2026-12-03 from the owner's own edits to the Epstein update post on the
 - **Drop punctuation the line break replaces.** "Two Days, Two Chambers" became "Two Days" over "Two Chambers", with no comma.
 - **Names stay on one line.** "The President" must not break into two lines inside a row. Make the label column wide enough for the longest label, and use the same column width in every row so the text beside it lines up.
 - Put finished posts on a design canvas so the owner can edit them directly, and read the canvas back before exporting, because the owner's edits are the final word.
+
+## Key Terms
+
+Added 2026-12-03. The Start Here page has a "Key Terms" section (`data/words.json`, linked from the footer of every page). When a post or page uses a term a newcomer may not know (override, unanimous consent, pocket veto), the term must be defined there first. On a slide, mark the term with a purple asterisk and point to Start Here on the last slide. Never promise an explanation the site does not have yet.

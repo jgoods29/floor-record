@@ -401,3 +401,4 @@ a.numlink:hover { color: var(--purple); }
 /* hovering a number: the party's colour when one party cast all of it, purple only when it is a mix */
 .nl-score a.numlink.hv-R:hover, a.numlink.pc-R:hover { color: var(--rep); } .nl-score a.numlink.hv-D:hover, a.numlink.pc-D:hover { color: var(--dem); } .nl-score a.numlink.hv-I:hover, a.numlink.pc-I:hover { color: var(--ind); }
 a.numlink.pc-R:hover, a.numlink.pc-D:hover, a.numlink.pc-I:hover, .nl-score a.numlink[class*="hv-"]:hover { text-decoration: underline; text-decoration-thickness: 4px; text-underline-offset: 8px; }
+@media (min-width: 1100px) { .nl-flinks { gap: 8px 16px; flex-wrap: nowrap; white-space: nowrap; } .nl-ig { padding: 7px 12px; gap: 6px; } }

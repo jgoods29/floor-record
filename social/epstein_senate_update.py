@@ -71,7 +71,7 @@ PATH = ('Epstein Update 2: How It Got Here', TAG, head('How It Got Here', f'Two 
 OPTIONS = ('Epstein Update 3: The President Has Three Options', TAG, head('What Happens Now', f'The President Has<br>{P}3 Options</span>')
     + '<style>.body .tile:nth-child(1){flex:.7}.body .tile:nth-child(3){flex:1.35}</style>'
     + tiles((num(1), 'Sign It', 'It becomes law.'),
-            (num(2), 'Veto It', 'It goes back to Congress. Two-thirds of the House and the Senate can pass it anyway.'),
+            (num(2), 'Veto It', f'It goes back to Congress. Two-thirds of the House and the Senate can pass it anyway.<span style="color:{PURPLE};font-weight:800">*</span>'),
             (num(3), 'Do Nothing', 'After 10 days, not counting Sundays, it becomes law without his signature. If Congress has adjourned by then, it does not.'))
     + f'<div style="flex:none;border-radius:36px;background:{PT};padding:26px 44px;font-size:31px;line-height:1.35;font-weight:600">The 10 days start when the bill is delivered to him.</div>'
     + foot(3, 'Source: U.S. Constitution, Article I, Section 7'))
@@ -80,7 +80,8 @@ FOLLOW = ('Epstein Update 4: Follow The Record', TAG, head('Check The Record', f
     + '<div class="body">'
     + f'<div class="tile w" style="flex-direction:column;align-items:flex-start;justify-content:center;gap:10px"><div class="k">The Website</div><h3>See How Your Representative Voted</h3><p style="margin:0">All 419 yeas and 4 nays, by name. Look yours up by ZIP code.</p></div>'
     + f'<div class="tile w" style="flex-direction:column;align-items:flex-start;justify-content:center;gap:10px"><div class="k">The Email</div><h3>Your Members, In Your Inbox</h3><p style="margin:0">How they voted, twice a week. Free.</p></div>'
-    + f'<div style="flex:none;border-radius:36px;background:{PURPLE};color:#fff;padding:34px 44px;display:flex;align-items:center;justify-content:space-between;gap:24px"><div style="font-size:32px;font-weight:700">Both are at</div><div style="font-family:\'Inter Tight\';font-weight:800;font-size:54px;letter-spacing:-.02em">floortherecord.com</div></div>'
+    + f'<div style="flex:none;border-radius:36px;background:{PT};padding:20px 44px;display:flex;align-items:center;gap:26px"><div style="font-family:\'Inter Tight\';font-weight:900;font-size:76px;line-height:.6;color:{PURPLE};flex:none;padding-top:28px">*</div><div><div style="font-family:\'Inter Tight\';font-weight:800;font-size:36px;line-height:1.06;letter-spacing:-.018em">New To How Congress Works?</div><div style="font-size:28px;line-height:1.3;color:{SOFT};font-weight:600;margin-top:6px">Start Here explains terms like a two-thirds override.</div></div></div>'
+    + f'<div style="flex:none;border-radius:36px;background:{PURPLE};color:#fff;padding:24px 44px;display:flex;align-items:center;justify-content:space-between;gap:24px"><div style="font-size:32px;font-weight:700">All at</div><div style="font-family:\'Inter Tight\';font-weight:800;font-size:54px;letter-spacing:-.02em">floortherecord.com</div></div>'
     + '</div>' + foot(4, 'Straight from the official record. No spin.'))
 
 SLIDES = {'UpdateHook': HOOK, 'UpdatePath': PATH, 'UpdateOptions': OPTIONS, 'UpdateFollow': FOLLOW}
