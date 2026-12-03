@@ -6785,6 +6785,12 @@
   "plain": "The Senate voted 52 to 45 to set aside a resolution that would have overturned an Environmental Protection Agency rule on pollution standards for California's commercial harbor craft. Setting it aside ends the resolution without a direct vote on it.",
   "v": 1
  },
+ "s2026-290": {
+  "model": "claude-haiku-5-5",
+  "name": "Senate agrees to take up California pollution rule repeal",
+  "plain": "The Senate voted 51 to 46 to begin considering a resolution that would overturn an Environmental Protection Agency decision on pollution standards for certain engines and commercial harbor craft in California.",
+  "v": 1
+ },
  "s2026-35": {
   "model": "claude-haiku-5-5",
   "name": "Senate vote on IRS corporate minimum tax rule for partnerships",
