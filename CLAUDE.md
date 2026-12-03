@@ -89,3 +89,7 @@ able to do everything below without the owner explaining it again.
 - It builds from the `test` branch of this project with `FLOORRECORD_TEST=1`: a green "Test Site" banner on every page, hidden from search engines, signup turned off. It never collects votes and never sends email.
 - To show the owner a new look: put the change on the `test` branch and push. The test site rebuilds within the hour, or right away from the "Run workflow" button in the preview project.
 - When the owner says go, bring the same change to `main`. Keep `test` up to date with `main` before starting a new change.
+
+## The Daily Accuracy Check
+
+Set up 2026-12-03 at the owner's request ("we want to stay on top of everything"). A scheduled chat runs at 6:49 am Central every day, before the votes-on-hold check (7:13) and the story pitches (7:17). It compares recent vote counts with the Clerk's and the Senate's own roll call pages, reads the newest summaries against the bill text, confirms the update runs succeeded and the live site matches, and looks for stale items. It reports only. It does not change or publish anything until the owner approves a fix in that chat.
