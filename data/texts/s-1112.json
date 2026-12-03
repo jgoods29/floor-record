@@ -1,0 +1,37 @@
+{
+ "checked": "2026-12-03",
+ "compare": {
+  "earlier": "is",
+  "from_earlier": 0.902,
+  "kept": 0.825,
+  "later": "es",
+  "verdict": "similar"
+ },
+ "review": false,
+ "versions": [
+  {
+   "chars": 2642,
+   "code": "is",
+   "full_text": true,
+   "parts": [],
+   "sections": 3,
+   "short_titles": [
+    "Big Bend National Park Boundary Adjustment Act"
+   ],
+   "stage": "As introduced in the Senate",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119s1112is/html/BILLS-119s1112is.htm"
+  },
+  {
+   "chars": 2649,
+   "code": "es",
+   "full_text": true,
+   "parts": [],
+   "sections": 3,
+   "short_titles": [
+    "Big Bend National Park Boundary Adjustment Act"
+   ],
+   "stage": "As passed by the Senate",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119s1112es/html/BILLS-119s1112es.htm"
+  }
+ ]
+}

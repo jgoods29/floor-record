@@ -1,0 +1,37 @@
+{
+ "checked": "2026-12-03",
+ "compare": {
+  "earlier": "is",
+  "from_earlier": 0.987,
+  "kept": 0.973,
+  "later": "es",
+  "verdict": "similar"
+ },
+ "review": false,
+ "versions": [
+  {
+   "chars": 22464,
+   "code": "is",
+   "full_text": true,
+   "parts": [],
+   "sections": 2,
+   "short_titles": [
+    "Disaster Assistance Simplification Act"
+   ],
+   "stage": "As introduced in the Senate",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119s861is/html/BILLS-119s861is.htm"
+  },
+  {
+   "chars": 22450,
+   "code": "es",
+   "full_text": true,
+   "parts": [],
+   "sections": 2,
+   "short_titles": [
+    "Disaster Assistance Simplification Act"
+   ],
+   "stage": "As passed by the Senate",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119s861es/html/BILLS-119s861es.htm"
+  }
+ ]
+}

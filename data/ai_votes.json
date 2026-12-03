@@ -6773,6 +6773,18 @@
   "plain": "The Senate voted 51 to 48 to begin considering a measure that would overturn an Environmental Protection Agency rule on pollution standards for ships at berth in California. The vote was to start work on the measure, not a final vote on it.",
   "v": 1
  },
+ "s2026-288": {
+  "model": "claude-haiku-5-5",
+  "name": "Overturning EPA approval of California ship emissions rules",
+  "plain": "The Senate voted 51 to 46 to pass a resolution that cancels the EPA's approval of California's expanded pollution limits for ships at berth. If enacted, the approval would no longer apply.",
+  "v": 1
+ },
+ "s2026-289": {
+  "model": "claude-haiku-5-5",
+  "name": "Senate sets aside resolution on California harbor craft pollution rule",
+  "plain": "The Senate voted 52 to 45 to set aside a resolution that would have overturned an Environmental Protection Agency rule on pollution standards for California's commercial harbor craft. Setting it aside ends the resolution without a direct vote on it.",
+  "v": 1
+ },
  "s2026-35": {
   "model": "claude-haiku-5-5",
   "name": "Senate vote on IRS corporate minimum tax rule for partnerships",

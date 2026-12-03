@@ -730,6 +730,12 @@
   "one_sentence": "The bill would rename the Gulf of Mexico as the Gulf of America and require federal agencies to update their documents and maps to use the new name.",
   "short": "The Gulf of America Act of 2025 would officially rename the Gulf of Mexico the Gulf of America. It directs federal agencies to update their documents and maps so they use the new name."
  },
+ "hr-2785": {
+  "basis": "summary",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "This bill would require the Bureau of Land Management and the Forest Service to set up a cooperation agreement with New Mexico land grant-merced entities covering historical and traditional uses of federal lands.",
+  "short": "The bill directs the Bureau of Land Management and the Forest Service to enter a memorandum of understanding with the New Mexico Land Grant Council describing existing processes land grant-mercedes can use to obtain authorization for historical, traditional, or other uses of federal lands. The agreement must provide for enhanced cooperation between the agencies and qualified land grants, allow subsidiary agreements for specific projects, and describe procedures such as notice and comment on land management planning decisions. The agencies must consult with Indian tribes when entering the agreement, and must include in land use plans an evaluation of how other uses affect historical or traditional uses by land grant-mercedes."
+ },
  "hr-28": {
   "model": "claude-haiku-5-5",
   "one_sentence": "This bill would bar federally funded schools and colleges from letting people whose sex at birth was male take part in athletic programs designated for women or girls.",
@@ -1357,6 +1363,12 @@
   "one_sentence": "The 21st Century ROAD to Housing Act would establish and modify federal housing programs covering counseling, construction, mortgages, manufactured and modular homes, appraisers, and rental assistance.",
   "short": "The act directs HUD to review housing counseling organizations and to support permitting for point-access block buildings, and it exempts certain rural infill housing projects from environmental review. It creates or expands several programs, including a pilot for smaller mortgages, grants for local housing plans, and a permanent Rental Assistance Demonstration program with a higher conversion limit. It also removes the permanent chassis requirement for manufactured homes, expands appraiser eligibility, and modifies the HOME program's income limits; the official summary is cut off before covering all sections."
  },
+ "hr-6869": {
+  "basis": "title",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "The bill would amend the Aamodt Litigation Settlement Act to change a provision that extends certain deadlines for completing the Regional Water System, and it addresses other purposes.",
+  "short": "The bill would modify one provision of the Aamodt Litigation Settlement Act concerning the extension of certain dates for completing the Regional Water System. The official title also says the bill covers other purposes. No official summary is available, so the specific changes to the deadlines and any other provisions cannot be described from the available material."
+ },
  "hr-692": {
   "model": "claude-haiku-5-5",
   "one_sentence": "The bill would direct the U.S. representative at the International Monetary Fund to press for greater transparency from China on its exchange rate policies.",
@@ -1391,6 +1403,12 @@
   "model": "claude-haiku-5-5",
   "one_sentence": "The bill would generally bar members of Congress and their spouses and dependent children from buying stocks, and require public notice before selling them.",
   "short": "Members of Congress and their spouses and dependent children could not purchase covered investments, such as securities issued by publicly traded companies, though some holdings such as widely held funds and certain trust investments are exempt. Before selling a covered investment, a member would have to file public notice with the House Clerk or Senate Secretary between 7 and 14 days in advance, and the notice would be published online. Violations would carry a fee equal to the greater of $2,000 or 10% of the transaction value plus any net gain, and could require selling the investment, with the fee barred from being paid with campaign funds or official allowances."
+ },
+ "hr-7031": {
+  "basis": "summary",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "The bill would require the National Park Service to assess and plan for installing Next Generation 911 emergency call systems at park emergency communications centers.",
+  "short": "The bill directs the National Park Service to assess the status and estimated costs of Next Generation 911 systems, which are digital, internet-based systems for receiving 911 calls, at existing emergency communications centers in national park units. Based on that assessment, the Park Service must develop a plan to install these systems at those centers."
  },
  "hr-7084": {
   "model": "claude-haiku-5-5",
@@ -1432,6 +1450,12 @@
   "model": "claude-haiku-5-5",
   "one_sentence": "The bill would expand sanctions eligibility for certain Chinese companies and officials linked to opioid trafficking, extend a sanctions reporting requirement, and add steps before certain emergency economic regulations.",
   "short": "The bill broadens the legal definition of \"foreign opioid trafficker\" to include certain Chinese entities involved in synthetic opioids or related ingredients that fail to prevent trafficking, and certain senior Chinese government officials who aid trafficking, including through intentional inaction. It extends through 2029 the requirement that the President report annually to Congress on identified foreign opioid traffickers and any sanctions imposed, a requirement that expired in December 2024. It also requires the President, before issuing certain economic regulations under emergency powers tied to international drug trafficking, to evaluate and publish the costs and benefits of those regulations."
+ },
+ "hr-7495": {
+  "basis": "title",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "Would authorize the establishment of memorials honoring Wisconsin infantry officers and enlisted men who fought at the Battle of Antietam and the Second Battle of Bull Run.",
+  "short": "The bill's title states that it would authorize memorials to Wisconsin infantry officers and enlisted men who fought in the Battle of Antietam and the Second Battle of Bull Run. It also includes other purposes, but no official summary is available to describe them. The available material does not specify details such as location, funding, or who would build the memorials."
  },
  "hr-7567": {
   "model": "claude-haiku-5-5",
@@ -1482,6 +1506,12 @@
   "model": "claude-haiku-5-5",
   "one_sentence": "The bill would require the Department of Energy and the Small Business Administration to agree to work together on research and development, including small businesses where appropriate.",
   "short": "The bill directs the Department of Energy and the Small Business Administration to enter into an agreement to collaborate on research and development activities. These activities must include small businesses as appropriate. The two agencies would also be required to report on any collaborative research achievements and on potential opportunities to expand their technical capabilities."
+ },
+ "hr-7882": {
+  "basis": "title",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "The bill would provide for the leasing of certain mineral deposits located within the City of Carlsbad, New Mexico.",
+  "short": "The official title states that the measure provides for the leasing of certain deposits of minerals within the City of Carlsbad, New Mexico. No official summary is available, so the specific provisions, terms, and conditions of the leasing cannot be described from the material provided."
  },
  "hr-7892": {
   "model": "claude-haiku-5-5",
@@ -2225,6 +2255,12 @@
   "one_sentence": "The provided material describes a bill about foreign intelligence surveillance and central bank digital currency, but it does not match the stated title, so the measure's actual purpose cannot be confirmed from it.",
   "short": "The official title refers to restoring the religious heritage of fallen servicemembers, but the attached summary covers a different subject. The summary says the bill reauthorizes Title VII of the Foreign Intelligence Surveillance Act until April 30, 2029, and changes rules for certain searches of U.S. persons' communications under Section 702. It also prohibits Federal Reserve banks from offering financial products to individuals or issuing a central bank digital currency."
  },
+ "s-1377": {
+  "basis": "summary",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "The bill would require the Interior Department to keep a genetically diverse herd of at least 150 horses in the South Unit of Theodore Roosevelt National Park in North Dakota.",
+  "short": "The bill directs the Department of the Interior to maintain a genetically diverse herd of no fewer than 150 horses in the South Unit of Theodore Roosevelt National Park. Interior must create a management plan to protect the horses while ensuring the park's natural resources are not adversely affected. Horses may be removed only to maintain genetic diversity, in an emergency, or to protect public health and safety. Interior must also monitor the herd each year and publish findings on its population, structure, and health."
+ },
  "s-1383": {
   "model": "claude-haiku-5-5",
   "one_sentence": "The SAVE America Act would require documentary proof of U.S. citizenship to register to vote in federal elections and photo identification to vote in federal elections.",
@@ -2457,6 +2493,12 @@
   "model": "claude-haiku-5-5",
   "one_sentence": "The bill would set deadlines and notice requirements for the Bureau of Indian Affairs when it processes mortgages and related land documents on tribal trust land.",
   "short": "The bill requires the Bureau of Indian Affairs to notify lenders when it receives mortgage or right-of-way documents for tribal trust land, complete a preliminary review within 10 days, and approve or disapprove them within 20 or 30 days depending on the type. It also sets response times for certified title status reports and requires notice of processing delays. The bill gives federal agencies and tribes read-only access to the Bureau's Trust Asset and Accounting Management System, directs the Government Accountability Office to report on digitizing documents, and creates a Realty Ombudsman position within the Bureau's Division of Real Estate Services."
+ },
+ "s-861": {
+  "basis": "summary",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "The bill would require FEMA to create a unified system that lets disaster survivors apply for multiple federal disaster assistance programs through one consolidated application.",
+  "short": "The bill directs the Federal Emergency Management Agency (FEMA) to develop a single intake system for disaster assistance applicants, allowing one consolidated application covering any applicable federal disaster aid program. The system would let applicants check application status, update their information during recovery, and receive information about other available resources, while also aiming to help detect and prevent waste, fraud, abuse, or discrimination. FEMA would have to update the application's questions within 30 days of a request from an assistance agency, and the bill requires reports and briefings from FEMA and a Government Accountability Office report on implementation."
  },
  "s-9": {
   "basis": "summary",

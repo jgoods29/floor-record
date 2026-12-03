@@ -1,0 +1,37 @@
+{
+ "checked": "2026-12-03",
+ "compare": {
+  "earlier": "is",
+  "from_earlier": 0.971,
+  "kept": 0.945,
+  "later": "es",
+  "verdict": "similar"
+ },
+ "review": false,
+ "versions": [
+  {
+   "chars": 8754,
+   "code": "is",
+   "full_text": true,
+   "parts": [],
+   "sections": 5,
+   "short_titles": [
+    "Historic Greenwood District--Black Wall Street National Monument Establishment Act"
+   ],
+   "stage": "As introduced in the Senate",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119s1051is/html/BILLS-119s1051is.htm"
+  },
+  {
+   "chars": 8750,
+   "code": "es",
+   "full_text": true,
+   "parts": [],
+   "sections": 5,
+   "short_titles": [
+    "Historic Greenwood District--Black Wall Street National Monument Establishment Act"
+   ],
+   "stage": "As passed by the Senate",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119s1051es/html/BILLS-119s1051es.htm"
+  }
+ ]
+}
