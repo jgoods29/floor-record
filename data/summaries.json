@@ -2033,10 +2033,10 @@
   "short": "The measure is a procedural resolution that provides for the House to consider H.R. 3495 and H.R. 5267. Based on the official title, H.R. 3495 would clarify the definition of employee under the Fair Labor Standards Act as it relates to direct sellers and real estate agents. H.R. 5267 is described in the title only as a bill to preserve the franchise business model. No official summary of the provisions is available, so the specific changes each bill would make cannot be described here."
  },
  "hres-1678": {
-  "basis": "title",
+  "basis": "summary",
   "model": "claude-haiku-5-5",
-  "one_sentence": "The measure is a House procedural resolution setting the terms for considering a Senate amendment to H.R. 2347, a bill about excluding certain damages from federal income tax.",
-  "short": "The official title describes a resolution providing for consideration of a Senate amendment to H.R. 2347. The bill, as titled, would amend the Internal Revenue Code of 1986 to exclude from gross income damages other than punitive damages received on account of sexual acts or sexual contact. The official material provided does not include a summary, so the specific details of how the Senate amendment changes the bill cannot be confirmed from this information."
+  "one_sentence": "This House resolution sets the rules for considering a Senate amendment to H.R. 2347, a bill that would exclude certain damages from federal gross income.",
+  "short": "The resolution provides for consideration of a Senate amendment to H.R. 2347, a bill to amend the Internal Revenue Code of 1986. The bill concerns excluding from gross income damages, other than punitive damages, received on account of any sexual acts or sexual contact. The official summary describes only the procedure for considering the Senate amendment and does not provide further detail on the amendment's specific provisions."
  },
  "hres-1679": {
   "basis": "summary",
