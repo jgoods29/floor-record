@@ -1,0 +1,37 @@
+{
+ "checked": "2026-12-03",
+ "compare": {
+  "earlier": "is",
+  "from_earlier": 0.679,
+  "kept": 0.715,
+  "later": "es",
+  "verdict": "similar"
+ },
+ "review": false,
+ "versions": [
+  {
+   "chars": 11773,
+   "code": "is",
+   "full_text": true,
+   "parts": [],
+   "sections": 7,
+   "short_titles": [
+    "Mental Health in Aviation Act of 2025"
+   ],
+   "stage": "As introduced in the Senate",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119s3257is/html/BILLS-119s3257is.htm"
+  },
+  {
+   "chars": 12827,
+   "code": "es",
+   "full_text": true,
+   "parts": [],
+   "sections": 7,
+   "short_titles": [
+    "John A. Hauser Mental Health in Aviation Act"
+   ],
+   "stage": "As passed by the Senate",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119s3257es/html/BILLS-119s3257es.htm"
+  }
+ ]
+}

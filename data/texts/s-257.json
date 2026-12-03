@@ -1,0 +1,37 @@
+{
+ "checked": "2026-12-03",
+ "compare": {
+  "earlier": "is",
+  "from_earlier": 0.978,
+  "kept": 0.981,
+  "later": "es",
+  "verdict": "similar"
+ },
+ "review": false,
+ "versions": [
+  {
+   "chars": 45262,
+   "code": "is",
+   "full_text": true,
+   "parts": [],
+   "sections": 7,
+   "short_titles": [
+    "Promoting Resilient Supply Chains Act of 2025"
+   ],
+   "stage": "As introduced in the Senate",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119s257is/html/BILLS-119s257is.htm"
+  },
+  {
+   "chars": 45633,
+   "code": "es",
+   "full_text": true,
+   "parts": [],
+   "sections": 7,
+   "short_titles": [
+    "Promoting Resilient Supply Chains Act of 2025"
+   ],
+   "stage": "As passed by the Senate",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119s257es/html/BILLS-119s257es.htm"
+  }
+ ]
+}

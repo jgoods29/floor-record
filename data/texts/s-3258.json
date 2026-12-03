@@ -1,0 +1,37 @@
+{
+ "checked": "2026-12-03",
+ "compare": {
+  "earlier": "is",
+  "from_earlier": 0.396,
+  "kept": 0.551,
+  "later": "es",
+  "verdict": "similar"
+ },
+ "review": false,
+ "versions": [
+  {
+   "chars": 5520,
+   "code": "is",
+   "full_text": true,
+   "parts": [],
+   "sections": 2,
+   "short_titles": [
+    "Aviation Medication Transparency Act of 2025"
+   ],
+   "stage": "As introduced in the Senate",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119s3258is/html/BILLS-119s3258is.htm"
+  },
+  {
+   "chars": 7846,
+   "code": "es",
+   "full_text": true,
+   "parts": [],
+   "sections": 2,
+   "short_titles": [
+    "Aviation Medication Transparency Act of 2026"
+   ],
+   "stage": "As passed by the Senate",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119s3258es/html/BILLS-119s3258es.htm"
+  }
+ ]
+}

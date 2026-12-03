@@ -291,6 +291,12 @@
   "one_sentence": "The bill would bar federal education funding for elementary and secondary schools that receive support from the Chinese government, with limited waivers available.",
   "short": "The bill prohibits federal education funding for any elementary or secondary school that has a partnership with a Chinese government-funded cultural or language institute, such as a Confucius Institute. It also covers schools that operate a Chinese government-supported learning center, known as a Confucius Classroom, or that receive support from individuals or entities acting for the Chinese government, including teaching materials, personnel, funds, or other resources. The Department of Education may waive the prohibition for a school with an existing contract if the school shows the contract benefits it and promotes U.S. security, stability, and economy. The bill also requires the department to notify schools of these requirements and provide guidance on compliance."
  },
+ "hr-11142": {
+  "basis": "summary",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "The bill would bar members of Congress and their spouses and dependent children from buying most company stocks and require public notice before members or covered family members sell them.",
+  "short": "Members of Congress and their spouses and dependent children would be prohibited from purchasing covered investments, which generally means securities issued by publicly traded companies. Before a member or a covered family member sells such an investment, the member would have to file a public notice of the intended sale 7 to 14 days in advance, and the House Clerk or Senate Secretary would publish it online. Violations would carry a fee of at least $2,000 or 10% of the transaction value, plus any net gain, and purchases would also require selling the investment, with the fee barred from being paid using campaign funds or official allowances. Certain investments, such as widely held funds, some trust holdings, and specified transactions like dividend reinvestment, are exempt."
+ },
  "hr-1118": {
   "model": "claude-haiku-5-5",
   "one_sentence": "The bill would let General Services Administration multiple award schedule contracts and orders be evaluated on best value instead of lowest overall cost, when the GSA finds that serves the government's interests.",
@@ -519,6 +525,12 @@
   "one_sentence": "The bill would make certain public benefits fraud offenses grounds for barring non-U.S. nationals from entering the United States or for deporting them, and would make them ineligible for immigration relief.",
   "short": "The bill covers non-U.S. nationals who have been convicted of, or admit to, certain offenses. Covered offenses include fraud involving SNAP benefits, fraud involving Social Security benefits, fraud involving federally funded programs, and producing fraudulent identification documents. Under the bill, such individuals could be barred from admission or deported, and they would be ineligible for immigration enforcement relief, including relief for those at risk of torture."
  },
+ "hr-1964": {
+  "basis": "summary",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "This bill would name the Department of Veterans Affairs community-based outpatient clinic in Las Cruces, New Mexico, the Las Cruces Bataan Memorial Clinic.",
+  "short": "The bill designates the Department of Veterans Affairs community-based outpatient clinic in Las Cruces, New Mexico, as the Las Cruces Bataan Memorial Clinic. The official summary describes only this renaming and does not list any other provisions."
+ },
  "hr-1968": {
   "model": "claude-haiku-5-5",
   "one_sentence": "This act provides continuing funding for federal agencies through the end of fiscal year 2025 and extends a range of expiring health, human services, and other programs.",
@@ -651,6 +663,12 @@
   "model": "claude-haiku-5-5",
   "one_sentence": "This bill reauthorizes and revises federal programs addressing substance use disorders, overdoses, and mental health, extending many of them through fiscal year 2030.",
   "short": "The bill extends and updates federal programs run mainly by the Centers for Disease Control and Prevention and the Substance Abuse and Mental Health Services Administration. These cover prevention, such as drug overdose monitoring, naloxone and other overdose-reversal drugs for first responders, and fetal alcohol spectrum disorder activities. It also covers treatment and recovery, including residential care for pregnant and postpartum women, workforce training and loan repayment, and support for people in recovery, and it adds cybersecurity protections for the 9-8-8 Suicide & Crisis Lifeline."
+ },
+ "hr-2488": {
+  "basis": "summary",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "This bill would name the U.S. Postal Service facility at 3817 Marysville Boulevard in Sacramento, California, the \"Grantland Johnson Post Office.\"",
+  "short": "The bill designates the U.S. Postal Service facility located at 3817 Marysville Boulevard in Sacramento, California, as the \"Grantland Johnson Post Office.\" It changes only the official name of the facility. The material provided does not describe any other provisions."
  },
  "hr-249": {
   "model": "claude-haiku-5-5",
@@ -995,6 +1013,12 @@
   "one_sentence": "The bill would give statutory authority to an Invasive Species Strike Team program in the National Wildlife Refuge System and require the Fish and Wildlife Service to report to Congress on its progress.",
   "short": "The bill would formally establish in law the Invasive Species Strike Team program run by the National Wildlife Refuge System within the U.S. Fish and Wildlife Service. The program operates teams in each FWS region that work with public and private partners to address invasive species and related conservation issues in and around National Wildlife Refuges. The bill also requires the Fish and Wildlife Service to report to Congress on the program's work and on progress toward addressing invasive species that pose major concerns to the environment, human health, or the economy."
  },
+ "hr-4283": {
+  "basis": "summary",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "This bill would name the U.S. Postal Service facility at 1157 West Mission Avenue in Escondido, California, the \"Captain E. Royce Williams Post Office Building.\"",
+  "short": "The bill designates a United States Postal Service facility located at 1157 West Mission Avenue in Escondido, California. Under the bill, the building would be officially called the \"Captain E. Royce Williams Post Office Building.\" The official summary provides no further details about the measure."
+ },
  "hr-4294": {
   "model": "claude-haiku-5-5",
   "one_sentence": "The MAWS Act of 2026 would create a NOAA pilot program to buy invasive blue catfish caught in the Chesapeake Bay Watershed for use in pet food, animal feed, or aquaculture feed.",
@@ -1266,6 +1290,12 @@
   "one_sentence": "The bill would expand several veterans and survivor benefit programs, including a new monthly allowance for certain disabled veterans, higher survivor compensation, and broader eligibility for VA home loans.",
   "short": "The bill creates a supplemental monthly allowance of $833.33 for veterans already receiving an aid and attendance allowance due to service-connected disabilities or traumatic brain injury. It increases Dependency and Indemnity Compensation, a monthly payment to eligible survivors, by an additional 1% at the next cost-of-living adjustment and an additional 0.5% at the following one. It also widens eligibility for VA home loans to some reserve and National Guard members by counting annual training duty as qualifying active duty, and extends certain loan fee rates and pension limits through September 30, 2036, while raising fees on some refinancing loans and loan assumptions."
  },
+ "hr-6099": {
+  "basis": "summary",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "This bill would name the U.S. Postal Service facility at 2200 South Salina Street in Syracuse, New York, the \"Wallie Howard Jr. Post Office Building.\"",
+  "short": "The bill designates a U.S. Postal Service facility located at 2200 South Salina Street in Syracuse, New York, as the \"Wallie Howard Jr. Post Office Building.\" The provision changes only the official name of the building. The available material does not describe any other provisions or effects."
+ },
  "hr-6260": {
   "model": "claude-haiku-5-5",
   "one_sentence": "The bill would treat posting monetary bail, criminal bail bonds, and federal immigration bail bonds as part of the business of insurance under federal law.",
@@ -1496,6 +1526,12 @@
   "one_sentence": "The bill would require the Fish and Wildlife Service, working with regional flyway councils, to create and update regional management plans for double-crested cormorant populations.",
   "short": "The bill directs the U.S. Fish and Wildlife Service to coordinate with the four Regional Flyway Councils to develop regional frameworks for managing double-crested cormorants, a native North American waterbird. Each framework must aim to keep breeding populations at a level that supports conservation, set rules on capturing or hunting the birds, and consider documented effects such as impacts on fisheries. The agency would survey populations every five years, update the frameworks on the same schedule, and report to Congress on the feasibility of issuing hunting licenses for cormorant management. These requirements end on January 1, 2034."
  },
+ "hr-8225": {
+  "basis": "summary",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "This bill would name the U.S. Postal Service facility at 111 South Tremont Street in Tremonton, Utah, the \"Sorensen-Estrada Post Office.\"",
+  "short": "The bill designates a U.S. Postal Service facility located at 111 South Tremont Street in Tremonton, Utah, as the \"Sorensen-Estrada Post Office.\" It is a naming measure only and does not describe any other changes to the facility or its operations. The official summary provided contains no further detail."
+ },
  "hr-825": {
   "model": "claude-haiku-5-5",
   "one_sentence": "The bill would bar people convicted of certain COVID-19 loan or grant fraud from receiving most Small Business Administration financial assistance, including through businesses they own or run.",
@@ -1516,10 +1552,34 @@
   "one_sentence": "The bill would expand the Small Business Administration's Office of Advocacy to study small businesses' role in the international economy and to represent their interests before foreign governments and international bodies.",
   "short": "The measure adds to the primary functions and duties of the Office of Advocacy within the Small Business Administration. It would direct the office to examine the role small businesses play in the international economy. It would also have the office represent small businesses' views and interests before foreign governments and international entities, including on regulatory and trade initiatives that may affect them."
  },
+ "hr-8326": {
+  "basis": "summary",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "This bill would name the U.S. Postal Service facility at 16 Rev Dr Martin Luther King Jr Drive in Willingboro, New Jersey, the \"James A. Cotten Post Office.\"",
+  "short": "The bill designates the U.S. Postal Service facility located at 16 Rev Dr Martin Luther King Jr Drive in Willingboro, New Jersey, as the \"James A. Cotten Post Office.\" The official summary contains no further provisions. The material does not describe any other changes to the facility or its operations."
+ },
+ "hr-8359": {
+  "basis": "title",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "This bill would change the address of the postal facility named in honor of Specialist Jeffrey L. White, Jr.",
+  "short": "The bill would change the street address of a U.S. Postal Service facility that is already designated in honor of Specialist Jeffrey L. White, Jr. The official title describes only the address change. No official summary is available, so the bill's full text would be needed to confirm details such as the new address or any other provisions."
+ },
  "hr-8365": {
   "model": "claude-haiku-5-5",
   "one_sentence": "The Monitor Accountability Act would require federal courts to set conditions on appointing independent monitors who oversee state and local governments under certain legal settlements.",
   "short": "The bill directs the Administrative Office of the U.S. Courts to establish conditions for appointing monitors, who are independent officials overseeing corrective reforms in civil settlements or consent decrees, such as those addressing unconstitutional policing. Under the bill, appointments would require notice and a chance for public comment, a person could serve as only one monitor at a time, and monitors would face a five-year term limit. The bill also requires a public accounting of monitor fees and services, caps fees, and explicitly allows pro bono services."
+ },
+ "hr-8409": {
+  "basis": "summary",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "The bill would give people and groups applying for federal disaster aid 90 days, instead of 60, to appeal decisions about their assistance.",
+  "short": "The Post-Disaster Protection Act extends from 60 days to 90 days the period in which an applicant for federal disaster assistance can appeal a decision, such as one about eligibility or funding amounts. The 90-day period would begin on the day the applicant receives notice of the decision. The appeal process generally covers public entities, individuals, households, and certain eligible nonprofits that apply for assistance, including from the Federal Emergency Management Agency (FEMA), after a major disaster or emergency declaration."
+ },
+ "hr-8419": {
+  "basis": "summary",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "This bill would name the U.S. Postal Service facility at 3255 Northwest 94th Avenue in Coral Springs, Florida, the \"Nancy Metayer Post Office Building.\"",
+  "short": "The bill would designate a U.S. Postal Service facility located at 3255 Northwest 94th Avenue in Coral Springs, Florida, as the \"Nancy Metayer Post Office Building.\" The provision concerns only the official name of the building. The available official material does not describe any other changes to the facility or its operations."
  },
  "hr-8428": {
   "model": "claude-haiku-5-5",
@@ -1578,6 +1638,12 @@
   "one_sentence": "This bill would provide fiscal year 2027 funding for the Department of Agriculture, the Food and Drug Administration, and several related agencies.",
   "short": "The bill gives appropriations to Department of Agriculture programs, including research, statistics, animal and plant health, food safety, farm production and conservation, crop insurance, and rural development. It also funds nutrition programs such as school meals, WIC, and SNAP, along with international food aid programs. Additional funding goes to the Food and Drug Administration, the Commodity Futures Trading Commission, and the Farm Credit Administration. The bill also sets spending requirements and restrictions and includes provisions on animal food regulation, liability for pet-related donations, and construction of the Arkansas Valley Conduit."
  },
+ "hr-8730": {
+  "basis": "summary",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "The bill would bar importing, making, selling, or introducing into U.S. commerce connected vehicles and related parts associated with China, Russia, Iran, or North Korea.",
+  "short": "The bill prohibits the importation, manufacture, sale, resale, or introduction into interstate commerce of connected vehicles and related software and hardware associated with China, Russia, Iran, or North Korea. A connected vehicle is one with onboard networked hardware that can communicate with other networks or devices, including vehicles built with that capability even if it is disabled. Current Commerce Department rules cover only China and Russia, and the bill expands them to four countries and specifies certain artificial intelligence components. The bill requires the Bureau of Industry and Security to publish a list of authorized items by January 1, 2027, and to assess civil penalties for violations."
+ },
  "hr-875": {
   "model": "claude-haiku-5-5",
   "one_sentence": "The bill would make driving while intoxicated or impaired a ground for barring non-U.S. nationals from entering the United States or for deporting them.",
@@ -1613,10 +1679,28 @@
   "one_sentence": "The bill would direct the Transportation Security Administration to run a pilot program with alternative security screening for airline passengers traveling with children aged 12 and under.",
   "short": "The bill directs the Transportation Security Administration (TSA) to establish a pilot program testing alternative security screening for passengers traveling with children who are 12 years old or younger. Under the bill, TSA would set up alternative screening lanes and approaches intended to make travel easier for these passengers. The pilot would run at a minimum of five airports, with priority given to airports that have a high volume of passengers traveling with children."
  },
+ "hr-8945": {
+  "basis": "summary",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "This bill would name the U.S. Postal Service facility at 86-014 Farrington Highway in Wai'anae, Hawai'i, the \"U.S. Representative Colleen Hanabusa Post Office Building.\"",
+  "short": "The bill designates a U.S. Postal Service facility located at 86-014 Farrington Highway in Wai'anae, Hawai'i, with a formal name. Under the bill, the building would be called the \"U.S. Representative Colleen Hanabusa Post Office Building.\" The provision concerns only the official name of the facility."
+ },
+ "hr-8999": {
+  "basis": "summary",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "This bill would name the U.S. Postal Service facility at 324 Washington Avenue, Suite 1 in Grand Haven, Michigan, the \"Ell Thomas Simantz Post Office Building.\"",
+  "short": "The bill designates a U.S. Postal Service facility in Grand Haven, Michigan, located at 324 Washington Avenue, Suite 1, with the name \"Ell Thomas Simantz Post Office Building.\" It is a naming measure only and does not describe any other changes to the facility or its operations."
+ },
  "hr-901": {
   "model": "claude-haiku-5-5",
   "one_sentence": "Requires the Department of Homeland Security to create a department-wide policy protecting sensitive research and development information from unauthorized access, and directs a federal watchdog to review DHS compliance with rules on disclosing research conflicts.",
   "short": "The bill directs the Science and Technology Directorate at the Department of Homeland Security to develop a department-wide policy for safeguarding research and development from unauthorized access or disclosure of sensitive information in related acquisitions. It also requires the Government Accountability Office to report on how well DHS complies with a 2021 presidential memorandum and related guidance requiring certain disclosures about government-funded research, such as conflicts of interest involving foreign governments."
+ },
+ "hr-9026": {
+  "basis": "summary",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "This bill would name the U.S. Postal Service facility at 80 Atlantic Avenue in Oceanside, New York, the \"Detective Luis G. Alvarez Post Office.\"",
+  "short": "The bill designates the Postal Service facility located at 80 Atlantic Avenue in Oceanside, New York, with a specific name. Under the bill, the facility would be called the \"Detective Luis G. Alvarez Post Office.\" The material provided does not describe any other provisions or effects."
  },
  "hr-9084": {
   "basis": "summary",
@@ -2198,6 +2282,18 @@
   "one_sentence": "The ARTIST Act would stop states from banning the sale, trade, or possession of marine mammal ivory, bone, or baleen legally made by Alaska Natives into handicrafts and clothing.",
   "short": "The bill, also called Alaska's Right to Ivory Sales and Tradition Act, would prohibit states from banning certain marine mammal products made by Alaska Natives. Covered items include marine mammal ivory, bone, and baleen that are legally produced as authentic Alaska Native handicrafts and clothing. Under the bill, states could not block the interstate commerce, importation, sale, transfer, trade, barter, or possession of these items."
  },
+ "s-257": {
+  "basis": "summary",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "The bill directs a Commerce Department office to monitor, assess, and respond to disruptions and weaknesses in supply chains for critical industries.",
+  "short": "The bill requires the Industry and Analysis office of the Department of Commerce's International Trade Administration to monitor and respond to disruptions in critical industries and their supply chains. The office would set up a Supply Chain Resilience Working Group, map and model critical supply chains, and identify gaps, vulnerabilities, and the possible effects of disruptions on market stability. It would also work with other government bodies and international partners to reduce these gaps, and, with the working group and certain nongovernmental entities, make recommendations and carry out a strategy to strengthen manufacturing capacity and supply chains, including for emerging technologies. The bill also includes various reporting requirements."
+ },
+ "s-2682": {
+  "basis": "summary",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "The bill would name the Department of Veterans Affairs medical center in West Haven, Connecticut, after Captain Paul W. \"Bud\" Bucha.",
+  "short": "The bill renames the Department of Veterans Affairs medical center in West Haven, Connecticut, as the Captain Paul W. \"Bud\" Bucha Department of Veterans Affairs Medical Center. It also allows the facility to be referred to as the Captain Paul W. \"Bud\" Bucha VA Medical Center. The summary provided does not describe any other changes to the facility's operations or funding."
+ },
  "s-2806": {
   "basis": "summary",
   "model": "claude-haiku-5-5",
@@ -2215,6 +2311,12 @@
   "one_sentence": "This bill would fund most federal agencies at fiscal year 2025 levels through October 31, 2025, or until full-year appropriations are enacted, to avoid a government shutdown.",
   "short": "The bill provides temporary, or continuing, funding for federal agencies for fiscal year 2026, mostly at fiscal year 2025 levels, through the earlier of October 31, 2025, or enactment of the applicable full appropriations act. It also includes additional funding for the Corporation for Public Broadcasting and security for federal officials. Other provisions permanently extend the expanded premium tax credit for health insurance purchased through exchanges, repeal certain health care provisions from the One Big Beautiful Bill Act, and extend several expiring programs on health care, veterans, homeland security, and agriculture."
  },
+ "s-289": {
+  "basis": "summary",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "The bill would ban consumer products containing sodium nitrite at a concentration of 10% or greater, with exceptions for certain drugs, medical devices, cosmetics, and food.",
+  "short": "The Youth Poisoning Protection Act would classify consumer products with a sodium nitrite concentration of 10% or greater as banned hazardous products. The restriction does not apply to specified drugs, medical devices, cosmetics, or food products. The official summary does not describe enforcement details or the reasons for the measure."
+ },
  "s-3012": {
   "basis": "summary",
   "model": "claude-haiku-5-5",
@@ -2230,6 +2332,12 @@
   "model": "claude-haiku-5-5",
   "one_sentence": "The Local Access to Courts Act would add College Station, Texas, and El Centro, California, to the places where federal court must be held in their respective districts.",
   "short": "The bill adds College Station to the list of locations where federal court must be held in the Galveston Division of the Southern District of Texas. It also adds El Centro to the list of locations where federal court must be held in the Southern District of California."
+ },
+ "s-3258": {
+  "basis": "summary",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "The bill would require the FAA to publish and annually update a public list of medications that may be safely prescribed to pilots and air traffic controllers for medical certification.",
+  "short": "The bill directs the Federal Aviation Administration (FAA) to compile and publish a list of medications that may be safely prescribed to pilots and air traffic controllers for the purpose of issuing a medical certification. The FAA would update the list each year, make it publicly available on its website, and distribute it to people seeking a license and medical certification. According to the official summary, the FAA currently has no list of approved medications, although it does maintain lists of medications for Aviation Medical Examiners that are labeled Do Not Issue or Do Not Fly."
  },
  "s-3296": {
   "basis": "summary",
@@ -2275,6 +2383,12 @@
   "model": "claude-haiku-5-5",
   "one_sentence": "The bill would direct the Department of Justice to develop or identify leadership training curricula for command-level police personnel and certify programs that teach them.",
   "short": "The bill directs the Department of Justice to create or identify training curricula for command-level law enforcement personnel, covering topics such as leadership, critical incident response, risk management, officer wellness, data-driven policing, and building community trust. In developing these curricula, the Department must consult with state and local law enforcement agencies, police organizations, universities, and other entities. The Department must also set up a process for certifying training programs that include these curricula, and the Government Accountability Office must review and report on that process."
+ },
+ "s-4460": {
+  "basis": "summary",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "Extends for five years a Medicare demonstration program that tests cost-based payment for small rural hospitals too large to qualify as critical access hospitals.",
+  "short": "The bill extends the Rural Community Hospital Demonstration Program for an additional five years. The program tests whether small rural hospitals that are too large to qualify as critical access hospitals can be paid under Medicare based on their costs. Hospitals that joined the program between December 30, 2024, and January 1, 2027, may keep participating during the extension period."
  },
  "s-4465": {
   "model": "claude-haiku-5-5",

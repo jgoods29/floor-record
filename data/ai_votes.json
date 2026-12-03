@@ -6761,6 +6761,12 @@
   "plain": "The Senate voted 52 to 47 to set aside a resolution that would have disapproved an Environmental Protection Agency rule on pollution controls for ships at berth in California, which ends that resolution without a direct vote on it.",
   "v": 1
  },
+ "s2026-287": {
+  "model": "claude-haiku-5-5",
+  "name": "Senate vote to take up California ocean-vessel pollution rule",
+  "plain": "The Senate voted 51 to 48 to begin considering a measure that would overturn an Environmental Protection Agency rule on pollution standards for ships at berth in California. The vote was to start work on the measure, not a final vote on it.",
+  "v": 1
+ },
  "s2026-35": {
   "model": "claude-haiku-5-5",
   "name": "Senate vote on IRS corporate minimum tax rule for partnerships",
