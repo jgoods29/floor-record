@@ -49,7 +49,7 @@
 </div>
 </header>
 {% if pulse %}<div class="nl-pulse"><div class="wrap"><span class="nl-k">Trending</span>{% for x in pulse %}<a href="{{ root }}{{ x.href }}"{% if x.hot %} class="hot"{% endif %}>{{ x.label }}</a>{% endfor %}</div></div>{% endif %}
-<div class="termbar"><div class="wrap"><span><strong>{{ term.name }}</strong> · January 3, {{ term.start }} to January 3, {{ term.end }}</span><span class="termnote">The newly elected {{ term.next }} takes over on January 3, {{ term.end }}.</span></div></div>
+<div class="termbar"><div class="wrap"><span><strong>{{ term.name }}</strong> · Jan 3, {{ term.start }} to Jan 3, {{ term.end }}</span><span class="termnote">The new {{ term.next }} takes over on Jan 3, {{ term.end }}.</span></div></div>
 <main>
 {% block main %}{% endblock %}
 {% if act is defined and section != 'home' %}{% import "_m.html" as act_m %}<div class="wrap actwrap">{{ act_m.reach(root, reach_states, state_names, act.topic, act.key) }}</div>{% endif %}
