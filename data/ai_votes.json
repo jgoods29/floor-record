@@ -3725,6 +3725,12 @@
   "plain": "The House passed the bill 410 to 0. It would require the Treasury to mint and issue commemorative coins for the 2028 Summer Olympic and Paralympic Games in Los Angeles and the 2034 Winter Games in Salt Lake City, and to pay the surcharges from coin sales to the designated Olympic organizations.",
   "v": 2
  },
+ "2026-339": {
+  "model": "claude-haiku-5-5",
+  "name": "Direct Seller and Real Estate Agent Harmonization Act",
+  "plain": "The House passed the bill 237 to 180. It would exclude real estate agents and direct sellers of consumer products from being treated as employees under federal wage law, which affects their eligibility for minimum wage and overtime pay.",
+  "v": 2
+ },
  "2026-34": {
   "model": "claude-haiku-5-5",
   "name": "Rule Package on Pregnancy Centers, Campus Pregnancy Info, and Minnesota Land",
