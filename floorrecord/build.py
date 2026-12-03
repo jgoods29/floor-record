@@ -1049,6 +1049,10 @@ def main():
                    facets={"topic": count("topic"), "status": count("status"), "party": count("party"), "origin": count("origin")})
     render("about/index.html", "about.html", 1, section="about")
     write_json(SITE / "review.json", to_review(DATA, editorial), compact=False)   # bills a person should look at; the morning check reads this
+    from . import watch   # what may have gone out of date with no new roll call; the twice-daily checks read this
+    seen = [{"id": v["id"], "date": v["date"], "slug": v.get("slug"), "chamber": "house", "question": v.get("question", ""), "result": v.get("result", "")} for v in votes]
+    seen += [{"id": v["id"], "date": v["date"], "slug": v.get("slug"), "chamber": "senate", "question": v.get("question", ""), "result": v.get("result", "")} for v in svotes]
+    write_json(SITE / "watch.json", watch.find(seen, bills, editorial), compact=False)
     render("404.html", "404.html", 0, section="")
 
     def chamber_pages(pre, votes, people, members, result, ch):

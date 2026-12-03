@@ -177,3 +177,12 @@ Any claim made in his voice still has to be true. "No tracking" was caught the s
 ## Hover Colour On Vote Numbers
 
 Set 2026-12-02. When the pointer is over a Yea, Nay or Did Not Vote number, it turns the party's colour if one party cast all of it (red, blue or grey). If more than one party is in the number, the hover colour is purple, the neutral. The per-party numbers further down a vote page keep their own party colour on hover. At rest, the big scores stay navy.
+
+## Lines About What Happens Next
+
+Added 2026-12-03 after a miss. The House vote page for the Epstein files bill said "It now goes to the Senate" for a day after the Senate had passed it by unanimous consent. No roll call was taken, so nothing on the site noticed. A second line of the same kind (energy permitting, "The bill now goes to the House") was found stale the same day.
+
+- A hand-written line that says where a bill goes next is a claim about today, and it goes out of date. Prefer dated facts ("The Senate passed it on December 2") over "now goes to".
+- When a "now goes to" line is used, it must be checked again whenever the bill moves. Every build lists lines that no longer match the official record in `watch.json`, under "out_of_date_wording". The morning and evening checks read it.
+- A bill can move with no recorded vote: unanimous consent, a voice vote, a signature, a veto. `watch.json` lists those under "moved_without_a_recorded_vote".
+- When a bill we posted about on Instagram moves, say so to the owner. A slide cannot be edited after posting; the fix is a comment, a caption line, or a new slide.
