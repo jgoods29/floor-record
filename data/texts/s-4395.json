@@ -1,0 +1,37 @@
+{
+ "checked": "2026-12-04",
+ "compare": {
+  "earlier": "is",
+  "from_earlier": 0.852,
+  "kept": 0.612,
+  "later": "es",
+  "verdict": "similar"
+ },
+ "review": false,
+ "versions": [
+  {
+   "chars": 2540,
+   "code": "is",
+   "full_text": true,
+   "parts": [],
+   "sections": 2,
+   "short_titles": [
+    "Terrorism Risk Insurance Program Reauthorization Act of 2026"
+   ],
+   "stage": "As introduced in the Senate",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119s4395is/html/BILLS-119s4395is.htm"
+  },
+  {
+   "chars": 2251,
+   "code": "es",
+   "full_text": true,
+   "parts": [],
+   "sections": 2,
+   "short_titles": [
+    "Terrorism Risk Insurance Program Reauthorization Act of 2026"
+   ],
+   "stage": "As passed by the Senate",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119s4395es/html/BILLS-119s4395es.htm"
+  }
+ ]
+}

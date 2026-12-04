@@ -1,0 +1,37 @@
+{
+ "checked": "2026-12-04",
+ "compare": {
+  "earlier": "is",
+  "from_earlier": 0.962,
+  "kept": 0.931,
+  "later": "es",
+  "verdict": "similar"
+ },
+ "review": false,
+ "versions": [
+  {
+   "chars": 6782,
+   "code": "is",
+   "full_text": true,
+   "parts": [],
+   "sections": 3,
+   "short_titles": [
+    "Protecting Americans from Russian Litigation Act of 2025"
+   ],
+   "stage": "As introduced in the Senate",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119s2934is/html/BILLS-119s2934is.htm"
+  },
+  {
+   "chars": 6829,
+   "code": "es",
+   "full_text": true,
+   "parts": [],
+   "sections": 3,
+   "short_titles": [
+    "Protecting Americans from Russian Litigation Act of 2025"
+   ],
+   "stage": "As passed by the Senate",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119s2934es/html/BILLS-119s2934es.htm"
+  }
+ ]
+}

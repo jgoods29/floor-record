@@ -2371,6 +2371,12 @@
   "one_sentence": "The bill would ban consumer products containing sodium nitrite at a concentration of 10% or greater, with exceptions for certain drugs, medical devices, cosmetics, and food.",
   "short": "The Youth Poisoning Protection Act would classify consumer products with a sodium nitrite concentration of 10% or greater as banned hazardous products. The restriction does not apply to specified drugs, medical devices, cosmetics, or food products. The official summary does not describe enforcement details or the reasons for the measure."
  },
+ "s-2934": {
+  "basis": "summary",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "The bill would generally bar private parties from suing in U.S. courts to enforce certain foreign court judgments or arbitration awards tied to U.S. sanctions or export controls.",
+  "short": "The bill generally prohibits private parties from filing civil claims in federal or state court to enforce certain judgments or arbitration awards issued by foreign courts. The ban applies when the foreign ruling arose from a contract dispute in which complying with U.S. sanctions impeded performance, or when the foreign court based its jurisdiction on U.S. sanctions or export controls, or on a foreign law passed in response to them. The federal government is exempt and may still bring these claims. The prohibition also applies to claims pending on or after the date of enactment."
+ },
  "s-3012": {
   "basis": "summary",
   "model": "claude-haiku-5-5",
@@ -2427,6 +2433,12 @@
   "one_sentence": "The bill would require colleges that receive federal student aid to inform students about rights and resources for pregnant students who choose to carry a pregnancy to term.",
   "short": "Colleges and universities that take part in federal student aid programs would have to give prospective and enrolled students information on rights and resources for pregnant students who choose to carry a baby to term. The required information would include a list of campus and community resources for carrying the pregnancy and caring for the baby after birth. It would also cover available accommodations for pregnant students who are parenting, and how to file a discrimination complaint related to the decision to carry a baby to term."
  },
+ "s-388": {
+  "basis": "summary",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "The bill changes FEMA disaster-mitigation rules for building codes, bars certain loan funds from building code work, and creates a pilot program to fund home resilience retrofits.",
+  "short": "The bill allows FEMA predisaster mitigation assistance for building codes to cover the two most recently published editions of relevant codes, rather than only the latest edition. It removes the authority to use FEMA Safeguarding Tomorrow Revolving Loan Fund loans for building code and standards activities. It also creates a pilot program, ending at the end of fiscal year 2030, under which government entities receive FEMA grants to fund residential resilience retrofits for individuals who show financial need."
+ },
  "s-3971": {
   "model": "claude-haiku-5-5",
   "one_sentence": "The bill would extend and modify federal programs that give competitive research and development awards to small businesses, adding security risk reviews and other changes.",
@@ -2437,6 +2449,12 @@
   "model": "claude-haiku-5-5",
   "one_sentence": "The bill would direct the Department of Justice to develop or identify leadership training curricula for command-level police personnel and certify programs that teach them.",
   "short": "The bill directs the Department of Justice to create or identify training curricula for command-level law enforcement personnel, covering topics such as leadership, critical incident response, risk management, officer wellness, data-driven policing, and building community trust. In developing these curricula, the Department must consult with state and local law enforcement agencies, police organizations, universities, and other entities. The Department must also set up a process for certifying training programs that include these curricula, and the Government Accountability Office must review and report on that process."
+ },
+ "s-4395": {
+  "basis": "summary",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "This bill would extend the Terrorism Risk Insurance Program through 2034, continuing federal help that covers part of private insurers' losses from terrorism-related property and casualty claims.",
+  "short": "The bill reauthorizes the Terrorism Risk Insurance Program through 2034. The program covers a portion of the losses that private insurers incur on property and casualty insurance coverage for terrorism risk. The official summary provides no further detail on the program's specific terms or changes."
  },
  "s-4460": {
   "basis": "summary",
@@ -2495,6 +2513,12 @@
   "model": "claude-haiku-5-5",
   "one_sentence": "The bill would authorize depositing specified interest payments into a water rights development fund for the Shoshone-Paiute Tribes of the Duck Valley Reservation.",
   "short": "The bill is a technical correction to the 2025 act concerning the Shoshone-Paiute Tribes of the Duck Valley Reservation water rights settlement. It authorizes the deposit of specified interest payments into the Shoshone-Paiute Tribes Water Rights Development Fund. The fund was established in 2009 under the settlement agreement for the tribes' water rights."
+ },
+ "s-5848": {
+  "basis": "title",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "The bill would make technical changes to the Bipartisan American Affordability and Jobs Act of 2026 and to the amendments that Act made, along with other purposes not described in the available text.",
+  "short": "The official title says the bill makes technical changes to the Bipartisan American Affordability and Jobs Act of 2026 and to the amendments made by that Act, and that it serves other purposes. No official summary is available, so the specific provisions cannot be described from the material provided."
  },
  "s-6": {
   "basis": "summary",

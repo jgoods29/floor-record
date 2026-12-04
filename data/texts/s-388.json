@@ -1,0 +1,37 @@
+{
+ "checked": "2026-12-04",
+ "compare": {
+  "earlier": "is",
+  "from_earlier": 0.664,
+  "kept": 0.17,
+  "later": "es",
+  "verdict": "similar"
+ },
+ "review": false,
+ "versions": [
+  {
+   "chars": 8707,
+   "code": "is",
+   "full_text": true,
+   "parts": [],
+   "sections": 5,
+   "short_titles": [
+    "Promoting Resilient Buildings Act"
+   ],
+   "stage": "As introduced in the Senate",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119s388is/html/BILLS-119s388is.htm"
+  },
+  {
+   "chars": 2414,
+   "code": "es",
+   "full_text": true,
+   "parts": [],
+   "sections": 2,
+   "short_titles": [
+    "Promoting Resilient Buildings Act"
+   ],
+   "stage": "As passed by the Senate",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119s388es/html/BILLS-119s388es.htm"
+  }
+ ]
+}
