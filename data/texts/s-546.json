@@ -1,0 +1,37 @@
+{
+ "checked": "2026-12-04",
+ "compare": {
+  "earlier": "is",
+  "from_earlier": 0.846,
+  "kept": 0.757,
+  "later": "es",
+  "verdict": "similar"
+ },
+ "review": false,
+ "versions": [
+  {
+   "chars": 1986,
+   "code": "is",
+   "full_text": true,
+   "parts": [],
+   "sections": 2,
+   "short_titles": [
+    "Technical Correction to the Shoshone-Paiute Tribes of the Duck Valley Reservation Water Rights Settlement Act of 2025"
+   ],
+   "stage": "As introduced in the Senate",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119s546is/html/BILLS-119s546is.htm"
+  },
+  {
+   "chars": 2042,
+   "code": "es",
+   "full_text": true,
+   "parts": [],
+   "sections": 2,
+   "short_titles": [
+    "Technical Correction to the Shoshone-Paiute Tribes of the Duck Valley Reservation Water Rights Settlement Act of 2025"
+   ],
+   "stage": "As passed by the Senate",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119s546es/html/BILLS-119s546es.htm"
+  }
+ ]
+}

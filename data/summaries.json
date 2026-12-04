@@ -2292,6 +2292,12 @@
   "one_sentence": "The Secure America Act would provide about $70 billion through fiscal year 2029 to DHS, CBP, and ICE for immigration enforcement, border security, and related activities.",
   "short": "The act provides funding to the Department of Homeland Security, U.S. Customs and Border Protection, and U.S. Immigration and Customs Enforcement through fiscal year 2029. Funds would cover hiring and training Border Patrol and ICE personnel, including child exploitation investigators, and purchasing border screening and surveillance technology. It also funds immigration enforcement activities, including agreements that let state and local agencies perform certain immigration functions. The act is a reconciliation bill, which Congress considers under expedited procedures that limit filibusters and amendments in the Senate."
  },
+ "s-2245": {
+  "basis": "summary",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "The bill would extend the NOAA Digital Coast program through fiscal year 2030 and change how its coastal data and tools are acquired, shared, and used.",
+  "short": "The bill reauthorizes the Digital Coast program, which NOAA runs as a digital platform offering data, tools, training, and other information for coastal management, through fiscal year 2030. It requires NOAA to make the data and integrated products developed under the program fully and freely available on the program website and through other sources. The bill also directs NOAA to support existing efforts to acquire and integrate data on underground infrastructure and subsurface utilities. Finally, it limits program trainings to technical instruction on using the program's data and tools."
+ },
  "s-2296": {
   "basis": "summary",
   "model": "claude-haiku-5-5",
@@ -2471,6 +2477,12 @@
   "model": "claude-haiku-5-5",
   "one_sentence": "The bill would require voters in federal elections to show valid physical photo identification before receiving a ballot, with specified exceptions.",
   "short": "The bill would bar state and local election officials from giving a federal-election ballot to anyone who does not present valid physical photo identification. Voters without it could cast a provisional ballot, which counts only if they show the required identification, or sign an affidavit citing a religious objection to being photographed, within three days. Non-in-person voting methods would generally require a copy of photo identification or, under certain conditions, the last four digits of a Social Security number with an affidavit. Overseas military voters and certain disabled or elderly voters are exempt, and states must, to the extent practicable, provide public access to devices for making free copies of identification."
+ },
+ "s-546": {
+  "basis": "summary",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "The bill would authorize depositing specified interest payments into a water rights development fund for the Shoshone-Paiute Tribes of the Duck Valley Reservation.",
+  "short": "The bill is a technical correction to the 2025 act concerning the Shoshone-Paiute Tribes of the Duck Valley Reservation water rights settlement. It authorizes the deposit of specified interest payments into the Shoshone-Paiute Tribes Water Rights Development Fund. The fund was established in 2009 under the settlement agreement for the tribes' water rights."
  },
  "s-6": {
   "basis": "summary",

@@ -6791,6 +6791,24 @@
   "plain": "The Senate voted 51 to 46 to begin considering a resolution that would overturn an Environmental Protection Agency decision on pollution standards for certain engines and commercial harbor craft in California.",
   "v": 1
  },
+ "s2026-291": {
+  "model": "claude-haiku-5-5",
+  "name": "Overturning EPA approval of California harbor boat pollution rules",
+  "plain": "The Senate voted 50 to 39 to pass a resolution that cancels the federal EPA's partial approval of California's rules on emissions from commercial harbor boats. If enacted, the EPA's approval for those rules would be nullified.",
+  "v": 1
+ },
+ "s2026-292": {
+  "model": "claude-haiku-5-5",
+  "name": "Senate vote on ending the Endangered Species Act 'harm' rule change",
+  "plain": "The Senate voted 36 to 51 against starting work on a resolution to overturn a government rule that removed the definition of 'harm' under the Endangered Species Act. The resolution would have blocked that rule change.",
+  "v": 1
+ },
+ "s2026-293": {
+  "model": "claude-haiku-5-5",
+  "name": "Senate vote to move ahead on a batch of nominations",
+  "plain": "The Senate voted 51 to 36 to end debate on a resolution that would let it consider several nominations together as a group. Under this step, senators can now move ahead to act on the nominations in that combined way.",
+  "v": 1
+ },
  "s2026-35": {
   "model": "claude-haiku-5-5",
   "name": "Senate vote on IRS corporate minimum tax rule for partnerships",
