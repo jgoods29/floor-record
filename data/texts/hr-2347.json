@@ -1,10 +1,10 @@
 {
- "checked": "2026-12-02",
+ "checked": "2026-12-04",
  "compare": {
   "earlier": "eh",
   "from_earlier": 0.009,
-  "kept": 0.89,
-  "later": "eas",
+  "kept": 0.923,
+  "later": "enr",
   "verdict": "expanded"
  },
  "review": true,
@@ -156,6 +156,129 @@
    "stage": "As changed and passed by the Senate",
    "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347eas/html/BILLS-119hr2347eas.htm",
    "whole": true
+  },
+  {
+   "chars": 576956,
+   "code": "enr",
+   "full_text": true,
+   "parts": [
+    [
+     "Division A",
+     "COMMITTEE ON ENVIRONMENT AND PUBLIC WORKS",
+     "A"
+    ],
+    [
+     "Title I",
+     "NATIONAL ENVIRONMENTAL POLICY ACT OF 1969",
+     "A"
+    ],
+    [
+     "Subtitle A",
+     "Declaration of Environmental Policy",
+     "A"
+    ],
+    [
+     "Subtitle B",
+     "Council on Environmental Quality",
+     "A"
+    ],
+    [
+     "Subtitle C",
+     "Federal Permitting Improvement",
+     "A"
+    ],
+    [
+     "Title II",
+     "CLEAN WATER ACT",
+     "A"
+    ],
+    [
+     "Title III",
+     "ENDANGERED SPECIES ACT OF 1973",
+     "A"
+    ],
+    [
+     "Title IV",
+     "PROJECT CERTAINTY",
+     "A"
+    ],
+    [
+     "Title V",
+     "NUCLEAR ENERGY LICENSING",
+     "A"
+    ],
+    [
+     "Title VI",
+     "OTHER ENVIRONMENTAL MATTERS",
+     "A"
+    ],
+    [
+     "Division B",
+     "COMMITTEE ON ENERGY AND NATURAL RESOURCES",
+     "B"
+    ],
+    [
+     "Title I",
+     "ELECTRIC TRANSMISSION",
+     "B"
+    ],
+    [
+     "Title II",
+     "ENERGY PERMITTING",
+     "B"
+    ],
+    [
+     "Subtitle A",
+     "Accelerating Claims",
+     "B"
+    ],
+    [
+     "Subtitle B",
+     "Federal Onshore Energy Leasing and Permitting",
+     "B"
+    ],
+    [
+     "Subtitle C",
+     "Geothermal Leasing and Permitting",
+     "B"
+    ],
+    [
+     "Subtitle D",
+     "Hydropower",
+     "B"
+    ],
+    [
+     "Subtitle E",
+     "Hiring and Retention",
+     "B"
+    ],
+    [
+     "Subtitle F",
+     "Offshore Energy",
+     "B"
+    ],
+    [
+     "Subtitle G",
+     "Department of Energy Nuclear Transparency Act",
+     "B"
+    ],
+    [
+     "Title III",
+     "HISTORIC PRESERVATION",
+     "B"
+    ],
+    [
+     "Division C",
+     "SURVIVOR JUSTICE TAX PREVENTION ACT",
+     "C"
+    ]
+   ],
+   "sections": 84,
+   "short_titles": [
+    "Bipartisan American Affordability and Jobs Act of 2026"
+   ],
+   "stage": "As sent to the President",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/html/BILLS-119hr2347enr.htm"
   }
  ]
 }
