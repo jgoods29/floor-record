@@ -1363,6 +1363,12 @@
   "one_sentence": "The 21st Century ROAD to Housing Act would establish and modify federal housing programs covering counseling, construction, mortgages, manufactured and modular homes, appraisers, and rental assistance.",
   "short": "The act directs HUD to review housing counseling organizations and to support permitting for point-access block buildings, and it exempts certain rural infill housing projects from environmental review. It creates or expands several programs, including a pilot for smaller mortgages, grants for local housing plans, and a permanent Rental Assistance Demonstration program with a higher conversion limit. It also removes the permanent chassis requirement for manufactured homes, expands appraiser eligibility, and modifies the HOME program's income limits; the official summary is cut off before covering all sections."
  },
+ "hr-6685": {
+  "basis": "title",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "Would amend the Internal Revenue Code to create an exception, for participants in multiemployer retirement plans, to the rules requiring automatic enrollment.",
+  "short": "The bill's title says it would amend the Internal Revenue Code of 1986 to establish an exception for multiemployer plan participants from the requirements for automatic enrollment. A multiemployer plan is a retirement plan maintained under a collective bargaining agreement with more than one employer. The official summary is not yet available, so the specific mechanics of the exception cannot be described from the material provided."
+ },
  "hr-6869": {
   "basis": "title",
   "model": "claude-haiku-5-5",
@@ -2303,6 +2309,12 @@
   "model": "claude-haiku-5-5",
   "one_sentence": "The bill sets defense policy and authorizes spending limits for Department of Defense programs, military construction, and certain Department of Energy national security programs for fiscal year 2026.",
   "short": "The bill sets policies for fiscal year 2026 for Department of Defense programs and activities, military construction, and national security programs of the Department of Energy, and it authorizes the Defense Nuclear Facilities Safety Board. It authorizes appropriations but does not itself provide budget authority, which comes from separate appropriations legislation. Among other provisions, it authorizes procurement of items such as aircraft, ships, and missiles, sets active duty and reserve personnel levels, and requires a strategy on the national security implications of emerging biotechnologies. It also extends the Pacific Deterrence Initiative through fiscal year 2026 and repeals various statutory provisions related to diversity, equity, and inclusion within the Department of Defense, including the position of Chief Diversity Officer."
+ },
+ "s-2339": {
+  "basis": "summary",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "Extends through fiscal year 2031 CDC programs that educate young women and health professionals about breast health and breast cancer, fund related research, and support services for young women with breast cancer.",
+  "short": "The bill reauthorizes, through fiscal year 2031, programs administered by the Centers for Disease Control and Prevention concerning breast health in young women. The programs include public awareness campaigns aimed at young women and health care professionals. They also cover research on preventing breast cancer in younger women. Finally, they provide grants for resources and services for young women diagnosed with breast cancer or precancerous conditions."
  },
  "s-2393": {
   "model": "claude-haiku-5-5",

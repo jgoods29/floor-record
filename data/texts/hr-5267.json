@@ -1,6 +1,12 @@
 {
  "checked": "2026-12-04",
- "compare": null,
+ "compare": {
+  "earlier": "ih",
+  "from_earlier": 0.938,
+  "kept": 0.921,
+  "later": "eh",
+  "verdict": "similar"
+ },
  "review": false,
  "versions": [
   {
@@ -14,6 +20,18 @@
    ],
    "stage": "As introduced in the House",
    "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr5267ih/html/BILLS-119hr5267ih.htm"
+  },
+  {
+   "chars": 12916,
+   "code": "eh",
+   "full_text": true,
+   "parts": [],
+   "sections": 4,
+   "short_titles": [
+    "American Franchise Act"
+   ],
+   "stage": "As passed by the House",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr5267eh/html/BILLS-119hr5267eh.htm"
   }
  ]
 }

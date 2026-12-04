@@ -1,6 +1,12 @@
 {
  "checked": "2026-12-04",
- "compare": null,
+ "compare": {
+  "earlier": "ih",
+  "from_earlier": 0.745,
+  "kept": 0.665,
+  "later": "eh",
+  "verdict": "similar"
+ },
  "review": false,
  "versions": [
   {
@@ -14,6 +20,18 @@
    ],
    "stage": "As introduced in the House",
    "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr3495ih/html/BILLS-119hr3495ih.htm"
+  },
+  {
+   "chars": 1721,
+   "code": "eh",
+   "full_text": true,
+   "parts": [],
+   "sections": 2,
+   "short_titles": [
+    "Direct Seller and Real Estate Agent Harmonization Act"
+   ],
+   "stage": "As passed by the House",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr3495eh/html/BILLS-119hr3495eh.htm"
   }
  ]
 }

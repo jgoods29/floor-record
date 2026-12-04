@@ -1,6 +1,12 @@
 {
  "checked": "2026-12-04",
- "compare": null,
+ "compare": {
+  "earlier": "ih",
+  "from_earlier": 0.978,
+  "kept": 0.96,
+  "later": "eh",
+  "verdict": "similar"
+ },
  "review": false,
  "versions": [
   {
@@ -14,6 +20,18 @@
    ],
    "stage": "As introduced in the House",
    "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr4382ih/html/BILLS-119hr4382ih.htm"
+  },
+  {
+   "chars": 20261,
+   "code": "eh",
+   "full_text": true,
+   "parts": [],
+   "sections": 5,
+   "short_titles": [
+    "America's Olympic and Paralympic Games Commemorative Coins Act"
+   ],
+   "stage": "As passed by the House",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr4382eh/html/BILLS-119hr4382eh.htm"
   }
  ]
 }
