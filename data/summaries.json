@@ -302,6 +302,12 @@
   "one_sentence": "The bill would let General Services Administration multiple award schedule contracts and orders be evaluated on best value instead of lowest overall cost, when the GSA finds that serves the government's interests.",
   "short": "The bill concerns the General Services Administration's multiple award schedule program, which gives federal agencies a simplified way to buy commercial supplies and services. Under the bill, contracts and orders could be judged on best value, meaning non-cost factors can be considered alongside price, rather than only on lowest overall cost. The GSA would make this choice when it determines that it is in the best interests of the federal government."
  },
+ "hr-11236": {
+  "basis": "title",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "The bill would amend federal law to prohibit certain government officials, along with their spouses and dependents, from trading stocks.",
+  "short": "The measure would amend chapter 131 of title 5 of the U.S. Code. Its stated purpose is to prohibit certain government officials and their spouses and dependents from trading stocks. The official summary is not available, so the bill's specific covered officials and enforcement details cannot be described from the material provided."
+ },
  "hr-1156": {
   "model": "claude-haiku-5-5",
   "one_sentence": "The bill would extend from five to ten years the deadline for federal criminal and civil fraud actions involving several COVID-19-era unemployment insurance programs.",
