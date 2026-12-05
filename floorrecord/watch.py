@@ -14,7 +14,7 @@ from datetime import date, timedelta
 # official record has reached is out of date.
 STAGE = {"house": 1, "senate": 1, "other chamber": 1, "president": 2, "law": 3}
 NEXT = re.compile(r"[^.]*\b(now goes|goes next|now heads|heads next|heads to|is headed to|next stop|still needs|awaits|is waiting on|has not yet|"
-                  r"must still|would next|will next|goes to the (?:house|senate|president))\b[^.]*\.", re.I)
+                  r"must still|would next|will next|goes to the (?:house|senate|president)|sends (?:it|the bill|the measure) to)\b[^.]*\.", re.I)
 
 
 def reached(action):
@@ -57,7 +57,8 @@ def find(votes, bills, editorial, today=None, days=45):
 
     for slug, vs in sorted(by_bill.items()):
         rec = bills.get(slug) or {}
-        action, when = rec.get("latest_action", ""), rec.get("latest_action_date", "")
+        when = rec.get("latest_action_date", "")
+        action = " | ".join([rec.get("latest_action", "")] + [h[1] for h in rec.get("history") or []])
         newest = max(v["date"] for v in vs)
         stage, words = reached(action)
         concurred = [v for v in vs if re.search(r"concur in the senate amendment|concur in the house amendment", v.get("question", ""), re.I)
@@ -89,8 +90,8 @@ def find(votes, bills, editorial, today=None, days=45):
 
         # 2. Bills that moved after their last recorded vote: something happened with no roll call.
         if newest >= since and when > newest:
-            routine = bool(re.match(r"received in the (senate|house)|message on|motion to reconsider|referred to", action.strip(), re.I))
-            moved.append({"bill": slug, "last_recorded_vote": newest, "latest_action_date": when, "latest_action": action,
+            routine = bool(re.match(r"received in the (senate|house)|motion to reconsider|referred to", rec.get("latest_action", "").strip(), re.I))
+            moved.append({"bill": slug, "last_recorded_vote": newest, "latest_action_date": when, "latest_action": rec.get("latest_action", ""),
                           "routine": routine, "votes_on_site": sorted(v["id"] for v in vs)})
 
         # 3. Bills voted on lately whose status has not been refreshed, so the two lists above may be blind.

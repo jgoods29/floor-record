@@ -43,3 +43,19 @@ class WatchTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TrackerKeepsItsPlaceTest(unittest.TestCase):
+    """The official 'latest action' moves on to clerical lines. The tracker must not slide backward."""
+    def test_senate_passage_survives_a_later_clerical_line(self):
+        from floorrecord.build import bill_track
+        house = [{"date": "2026-12-01", "roll": 333, "question": "On Motion to Suspend the Rules and Pass, as Amended", "result": "Passed"}]
+        rec = {"latest_action": "Message on Senate action sent to the House.", "latest_action_date": "2026-12-03",
+               "history": [["2026-12-02", "Passed Senate without amendment by Unanimous Consent."]]}
+        self.assertEqual(bill_track("hr", rec, house)["text"], "Passed both chambers. Waiting on the President.")
+
+    def test_without_history_the_clerical_line_still_means_the_senate_acted(self):
+        from floorrecord.build import bill_track
+        house = [{"date": "2026-12-01", "roll": 333, "question": "On Motion to Suspend the Rules and Pass, as Amended", "result": "Passed"}]
+        rec = {"latest_action": "Message on Senate action sent to the House.", "latest_action_date": "2026-12-03"}
+        self.assertNotIn("Senate's turn", bill_track("hr", rec, house)["text"])

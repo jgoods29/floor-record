@@ -472,6 +472,14 @@ def ingest_bills(votes, congress, log=print, limit=400, also=()):
             "official_summary": bills.get(slug, {}).get("official_summary", ""),
             "fetched": date.today().isoformat(),
         }
+        # Keep every official action seen for this bill. The record's "latest action" is replaced each time
+        # it moves, and a later clerical line would otherwise erase the fact that a chamber passed it.
+        was = bills.get(slug, {})
+        history = [list(h) for h in was.get("history") or []]
+        if was.get("latest_action") and was["latest_action"] != rec["latest_action"] and [was.get("latest_action_date", ""), was["latest_action"]] not in history:
+            history.append([was.get("latest_action_date", ""), was["latest_action"]])
+        if history:
+            rec["history"] = history[-15:]
         try:
             summaries = _api(f"/bill/{congress}/{kind}/{number}/summaries", key).get("summaries") or []
             if summaries:

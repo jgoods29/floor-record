@@ -112,6 +112,19 @@ def custom_topics_for(rec, title, custom):
     return found
 
 
+def since_vote(v, measures, bills):
+    """One plain line on where a bill stands now, when it has moved since this vote. Empty if it has not."""
+    slug = v.get("slug")
+    rec = bills.get(slug or "") or {}
+    if not slug or slug not in measures or (rec.get("latest_action_date") or "") <= v["date"]:
+        return ""
+    text = measures[slug]["track"]["text"].strip()
+    lead = text.split(".")[0]
+    if lead in ("Became law", "Passed both chambers", "Passed both the House and the Senate") or "vetoed" in lead.lower():
+        return text
+    return ""
+
+
 def bill_status(action):
     """A plain status from the official 'latest action' text. Returns (status, has_moved)."""
     a = (action or "").lower()
@@ -142,7 +155,9 @@ PASS_Q = re.compile(r"on passage|suspend the rules and (pass|agree)|agreeing to 
 def bill_track(kind, rec, mvotes=(), scheduled=False, svotes=(), changed=False):
     """Where a measure stands, as steps for the chevron tracker. Worked out from the latest official
     action and from the House votes on file, so it is a guide: the official record has the last word."""
-    a = (rec.get("latest_action") or "").lower()
+    # The newest official line alone is not enough: after "Passed Senate" the record moves on to clerical
+    # lines such as "Message on Senate action sent to the House", and the tracker used to slide backward.
+    a = " | ".join([rec.get("latest_action") or ""] + [h[1] for h in rec.get("history") or []]).lower()
     house_first = kind.startswith("h")
     first, second = ("House", "Senate") if house_first else ("Senate", "House")
     if kind in ("hres", "sres"):
@@ -162,7 +177,8 @@ def bill_track(kind, rec, mvotes=(), scheduled=False, svotes=(), changed=False):
         if v["info"]["kind"] == "passage":
             senate = "passed" if v["info"]["outcome"] == "Passed" else "failed"
             break
-    senate_passed = senate == "passed" or "passed senate" in a or "passed/agreed to in senate" in a
+    senate_passed = (senate == "passed" or "passed senate" in a or "passed/agreed to in senate" in a
+                     or (house_first and "message on senate action sent to the house" in a))
     in_senate = senate_passed or bool(svotes) or any(w in a for w in ("received in the senate", "senate legislative calendar", "cloture",
                                                        "in senate", "senator ")) or ("read twice" in a and house_first)
     stop, note, back = None, "", False
@@ -856,6 +872,7 @@ def main():
         "term": f"{ordinal(cfg['congress'])} Congress",
         "week": [{"id": v["id"], "pre": v["pre"], "chamber": v["chamber"], "date": v["date"], "name": v["info"]["name"], "plain": v["info"].get("plain") or "",
                   "outcome": v["info"]["outcome"], "yea": v["totals"]["yea"], "nay": v["totals"]["nay"], "close": any(k == "close" for k, _ in v["tags"]),
+                  "news": v["id"] in news_ids, "now": since_vote(v, measures, bills),
                   "pos": {r[0]: r[3] for r in v["positions"]},
                   "by": {side: [sum(1 for r in v["positions"] if r[3] == side and r[1] == pty) for pty in ("R", "D")]
                          + [sum(1 for r in v["positions"] if r[3] == side and r[1] not in ("R", "D"))] for side in ("yea", "nay")}}

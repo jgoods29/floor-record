@@ -18,7 +18,8 @@ import sys
 import time
 import urllib.error
 import urllib.request
-from datetime import date, timedelta
+from datetime import date, datetime, timedelta
+from zoneinfo import ZoneInfo
 from pathlib import Path
 
 from .common import SITE, config, read_json
@@ -46,6 +47,23 @@ def load():
 
 
 REP, DEM, IND, GREEN, NO, PTINT = "#D61F45", "#2347F5", "#8A93A3", "#17603A", "#9B1C1C", "#F4EFFE"
+def today():
+    """Today for the readers, U.S. Eastern. The sending computer runs on UTC, where a Friday evening email
+    is already Saturday: an email sent that way would have been dated a day late."""
+    return datetime.now(ZoneInfo("America/New_York")).date()
+
+
+STEPS = ("Taken Up", "Not Taken Up", "Set Aside", "Debate Ended", "Debate Not Ended", "Vote Forced", "Left In Committee")  # votes on a step, not on the thing itself
+
+
+def top_votes(week, n=6):
+    """The votes to lead the Friday email with. In the news first, then final votes from closest to widest.
+    A vote on a step (taking a measure up, setting one aside) only fills a place a final vote did not."""
+    def margin(v): return abs(v["yea"] - v["nay"]) / max(1, v["yea"] + v["nay"])
+    order = sorted(week, key=lambda v: (not v.get("news"), v["outcome"] in STEPS, v["outcome"] == "Confirmed", margin(v), v["id"]))
+    return order[:n]
+
+
 GOOD = ("Passed", "Confirmed", "Adopted", "Taken Up", "Debate Ended", "Agreed To", "Vote Forced", "Veto Overridden")
 
 
@@ -74,14 +92,16 @@ def party_bar(label, counts, total):
 
 def vote_block(v, site):
     ok = v["outcome"] in GOOD
-    tags = pill(v["outcome"], GREEN if ok else NO) + (" " + pill("Close vote", PURPLE) if v["close"] else "")
+    tags = pill(v["outcome"], GREEN if ok else NO) + (" " + pill("Close vote", PURPLE) if v["close"] else "") + (" " + pill("In the news", "#127A3E") if v.get("news") else "")
     by, total = v.get("by") or {}, max(1, v["yea"] + v["nay"])
     bars = (f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-top:10px">{party_bar("Yes", by.get("yea", [0, 0, 0]), total)}'
             f'{party_bar("No", by.get("nay", [0, 0, 0]), total)}</table>') if by else f'<div style="font-size:14px;font-weight:700;color:{INK};margin-top:6px">{v["yea"]} to {v["nay"]}</div>'
     return (f'<div style="border:1px solid {LINE};border-top:4px solid {GREEN if ok else NO};border-radius:12px;padding:16px 18px;margin-bottom:12px">'
             f'<div style="font-size:12px;color:{MUTED};margin-bottom:6px">{e(v["chamber"])} · {nice(v["date"])} &nbsp;{tags}</div>'
             f'<a href="{site}{v["pre"]}votes/{v["id"]}/" style="color:{INK};font-size:18px;font-weight:700;text-decoration:none;line-height:1.3">{e(v["name"])}</a>'
-            + (f'<div style="font-size:14px;color:{T2};margin-top:6px;line-height:1.5">{e(v["plain"])}</div>' if v["plain"] else "") + bars + "</div>")
+            + (f'<div style="font-size:14px;color:{T2};margin-top:6px;line-height:1.5">{e(v["plain"])}</div>' if v["plain"] else "")
+            + (f'<div style="font-size:13px;color:{INK};margin-top:8px;line-height:1.45;background:{PTINT};border-radius:8px;padding:8px 10px"><strong>Since this vote:</strong> {e(v["now"])}</div>' if v.get("now") else "")
+            + bars + "</div>")
 
 
 def person_block(p, week, site, friday):
@@ -97,7 +117,7 @@ def person_block(p, week, site, friday):
             chip = pill({"yea": "Yes", "nay": "No"}.get(pos, "Missed"), {"yea": GREEN, "nay": NO}.get(pos, IND))
             rows += (f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-top:8px"><tr><td width="66" valign="top">{chip}</td>'
                      f'<td style="font-size:14px;color:{T2};line-height:1.4"><a href="{site}{v["pre"]}votes/{v["id"]}/" style="color:{INK};text-decoration:none">{e(v["name"])}</a>'
-                     f' <span style="color:{MUTED}">({e(v["outcome"].lower())})</span></td></tr></table>')
+                     f' <span style="color:{MUTED}">({e(v["outcome"].lower().replace("senate", "Senate").replace("house", "House"))})</span></td></tr></table>')
         if not mine:
             rows = f'<div style="font-size:14px;margin-top:8px;color:{MUTED}">No votes on real questions this week.</div>'
     elif p["phone"]:
@@ -115,17 +135,17 @@ def stat(num, label, bg, fg):
 def build_email(edition, data, people, site, acct, unsub="{{unsub}}"):
     """One finished email: (subject, html). `people` is the reader's representative (if known) and two senators."""
     friday = edition == "friday"
-    when = f"{date.today().strftime('%A, %B')} {date.today().day}"
+    when = f"{today().strftime('%A, %B')} {today().day}"
     week, coming = data.get("week", []), data.get("upcoming", [])
     parts = []
     if friday:
-        top = sorted(week, key=lambda v: (not v["close"], -date.fromisoformat(v["date"]).toordinal()))[:6]
+        top = top_votes(week)
         title, kicker = "How They Voted", "The week in Congress, in plain English."
         # Sent after the week it covers (held for the owner's check, or a recess): say so in the heading.
         if week:
             last = max(date.fromisoformat(v["date"]) for v in week)
             monday = last - timedelta(days=last.weekday())
-            if date.today() > monday + timedelta(days=5):
+            if today() > monday + timedelta(days=5):
                 kicker, when = "Last week in Congress, in plain English.", f"Week Of {monday.strftime('%B')} {monday.day}"
         passed = sum(1 for v in week if v["outcome"] in GOOD)
         parts.append(f'<tr><td style="padding:22px 27px 0 27px"><table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>'
@@ -206,7 +226,7 @@ def main():
     ap.add_argument("--dry", help="write a sample email into this folder instead of sending")
     ap.add_argument("--rep"), ap.add_argument("--state")
     args = ap.parse_args()
-    edition = args.edition or {0: "monday", 4: "friday"}.get(date.today().weekday())
+    edition = args.edition or {0: "monday", 4: "friday"}.get(today().weekday())
     if not edition:
         print("Not a Monday or a Friday: nothing to send.")
         return
