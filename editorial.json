@@ -139,6 +139,14 @@
     "2025-262": {
       "name": "National Defense Authorization Act For Fiscal Year 2026",
       "plain": "The House passed its version of the yearly defense policy bill, 231 to 196. It authorizes funding for the military, military construction, and the Energy Department's nuclear weapons programs for fiscal year 2026. Its full name starts with the Streamlining Procurement for Effective Execution and Delivery Act, a part that changes how the Pentagon buys weapons and equipment. The House version also carried the Coast Guard Authorization Act of 2025. It went to the Senate."
+    },
+    "s2026-288": {
+      "name": "Overturning EPA Approval Of California Ship Emissions Rules",
+      "plain": "The Senate voted 51 to 46 to pass a resolution that cancels the EPA's approval of California's pollution limits for ships at berth. If enacted, the approval would no longer apply."
+    },
+    "s2026-291": {
+      "name": "Overturning EPA Approval Of California Harbor Boat Pollution Rules",
+      "plain": "The Senate voted 50 to 39 to pass a resolution that cancels the EPA's approval of California's rules on emissions from commercial harbor boats. If enacted, the approval would no longer apply."
     }
   },
   "carried": {
