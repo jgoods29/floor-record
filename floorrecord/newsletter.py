@@ -100,7 +100,7 @@ def vote_block(v, site):
             f'<div style="font-size:12px;color:{MUTED};margin-bottom:6px">{e(v["chamber"])} · {nice(v["date"])} &nbsp;{tags}</div>'
             f'<a href="{site}{v["pre"]}votes/{v["id"]}/" style="color:{INK};font-size:18px;font-weight:700;text-decoration:none;line-height:1.3">{e(v["name"])}</a>'
             + (f'<div style="font-size:14px;color:{T2};margin-top:6px;line-height:1.5">{e(v["plain"])}</div>' if v["plain"] else "")
-            + (f'<div style="font-size:13px;color:{INK};margin-top:8px;line-height:1.45;background:{PTINT};border-radius:8px;padding:8px 10px"><strong>Since this vote:</strong> {e(v["now"])}</div>' if v.get("now") else "")
+            + (f'<div style="font-size:13px;color:{INK};margin-top:8px;line-height:1.45;background:{PTINT};border-radius:8px;padding:8px 10px"><strong>Since this vote:</strong> {e(v["now"])}</div>' if v.get("now") and not any(w in v["plain"] for w in ("goes to the President", "became law", "It became law")) else "")
             + bars + "</div>")
 
 
