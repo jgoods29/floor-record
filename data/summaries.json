@@ -2445,6 +2445,12 @@
   "one_sentence": "The bill changes FEMA disaster-mitigation rules for building codes, bars certain loan funds from building code work, and creates a pilot program to fund home resilience retrofits.",
   "short": "The bill allows FEMA predisaster mitigation assistance for building codes to cover the two most recently published editions of relevant codes, rather than only the latest edition. It removes the authority to use FEMA Safeguarding Tomorrow Revolving Loan Fund loans for building code and standards activities. It also creates a pilot program, ending at the end of fiscal year 2030, under which government entities receive FEMA grants to fund residential resilience retrofits for individuals who show financial need."
  },
+ "s-3897": {
+  "basis": "summary",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "The bill sets deadlines and new duties for the Justice Department's handling of death and disability benefit claims under the Public Safety Officers' Benefits program for injured or killed public safety officers and their survivors.",
+  "short": "The bill requires the Bureau of Justice Assistance to tell claimants within 90 days of receiving a claim what information is missing, and generally to decide eligibility within 270 days of a completed claim. If a public agency does not provide requested information within 30 days, the bureau must use its subpoena authority to obtain it. The bill also requires ongoing outreach about the program, reporting on causes of claim delays, implementation of a 2024 Government Accountability Office report's recommendations, and an annual GAO audit of claims pending more than one year."
+ },
  "s-3971": {
   "model": "claude-haiku-5-5",
   "one_sentence": "The bill would extend and modify federal programs that give competitive research and development awards to small businesses, adding security risk reviews and other changes.",

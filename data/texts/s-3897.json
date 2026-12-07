@@ -1,0 +1,37 @@
+{
+ "checked": "2026-12-07",
+ "compare": {
+  "earlier": "is",
+  "from_earlier": 0.902,
+  "kept": 0.474,
+  "later": "es",
+  "verdict": "similar"
+ },
+ "review": false,
+ "versions": [
+  {
+   "chars": 21192,
+   "code": "is",
+   "full_text": true,
+   "parts": [],
+   "sections": 6,
+   "short_titles": [
+    "Officer John Barnes and Chief Michael Ansbro Public Safety Officers' Benefit Program Expansion Act of 2026"
+   ],
+   "stage": "As introduced in the Senate",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119s3897is/html/BILLS-119s3897is.htm"
+  },
+  {
+   "chars": 10475,
+   "code": "es",
+   "full_text": true,
+   "parts": [],
+   "sections": 4,
+   "short_titles": [
+    "Officer John Barnes and Chief Michael Ansbro Public Safety Officers' Benefit Program Expansion Act of 2026"
+   ],
+   "stage": "As passed by the Senate",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119s3897es/html/BILLS-119s3897es.htm"
+  }
+ ]
+}
