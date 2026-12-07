@@ -5,7 +5,7 @@
  "intro": "57 bills are scheduled this week. These four stand out.",
  "watch": [
   {"name": "A Ban On Stock Trading", "label": "H.R. 11236 · Fast track, needs two-thirds", "url": "bills/hr-11236/",
-   "line": "Members of Congress, the President, federal judges, and their spouses and children could not buy stocks or crypto."},
+   "line": "Members of Congress, the President, federal judges, and their spouses and dependent children could not buy stocks or crypto."},
   {"name": "New Rules For College Sports", "label": "S. 4668 · Passed the Senate in September", "url": "bills/s-4668/",
    "line": "National rules on paying college athletes, on agents, and on transfers."},
   {"name": "Terrorism Insurance, Extended To 2034", "label": "S. 4395 · Fast track", "url": "bills/s-4395/",
@@ -15,7 +15,7 @@
  ],
  "also_title": "Also This Week",
  "also": [
-  {"when": "Friday", "what": "Government funding runs out. No funding bill was posted as of Monday morning."},
-  {"when": "Waiting", "what": "The Epstein files bill reached the President on December 4. He has not said if he will sign it."}
+  {"when": "Friday", "what": "Government funding runs out at the end of the day. Congress has to pass a new funding bill first."},
+  {"when": "Waiting", "what": "The Epstein files bill was sent to the President on December 4. He has not said if he will sign it."}
  ]
 }
