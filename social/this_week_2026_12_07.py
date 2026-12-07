@@ -61,16 +61,16 @@ HOOK = ('This Week 1: This Week In Congress', 'DARK', '\n'.join([
     + old.line(old.word('In Congress'), old.bar())
     + old.line(old.bar(2), old.bar(1))
     + '<div style="display:flex;flex-direction:column;gap:26px;margin-top:34px">'
-    + item('A Vote To Ban Stock Trading')
-    + item('A Friday Shutdown Deadline')
-    + item('A Clock On The Epstein Files Bill')
+    + item('Vote To Ban Stock Trading')
+    + item('Friday Shutdown Deadline')
+    + item('On The Clock: The Epstein Files Bill')
     + '</div></div>',
     f'<div style="display: flex; align-items: center; gap: 14px; {old.CAP}; color: {old.LILAC}; flex: none">Swipe For The Votes And The Dates<span style="font-size: 30px; line-height: 0.8">&rarr;</span></div>',
 ]))
 
 VOTES = ('This Week 2: Key Votes In The House', TAG, head('Key Votes In The House', f'Three Things<br>{P}On The Floor</span>')
     + '<style>.body .tile:nth-child(1){flex:1.25}</style>'
-    + tiles((num(1), 'A Ban On Stock Trading', f'Members of Congress, the President, the Vice President, federal judges, and their spouses and children could not buy stocks or crypto. It needs two-thirds to pass.<span style="color:{PURPLE};font-weight:800">*</span>'),
+    + tiles((num(1), 'A Ban On Stock Trading', f'Members of Congress, the President, the Vice President, federal judges, and their spouses and dependent children could not buy stocks or crypto. It needs two-thirds to pass.<span style="color:{PURPLE};font-weight:800">*</span>'),
             (num(2), 'New Rules For College Sports', 'National rules on paying college athletes for their name and image, on agents, and on transfers. The Senate passed it in September.'),
             (num(3), 'More Than 50 Fast-Track Bills', 'Aviation safety, disaster aid, national parks, post office names. The full list is on our site.'))
     + foot(2, 'Sources: House Majority Leader&rsquo;s schedule. H.R. 11236. S. 4668.'))
@@ -83,9 +83,10 @@ def date_row(day, date, what, sub):
 
 
 DATES = ('This Week 3: Mark Your Calendar', TAG, head('Mark Your Calendar', f'Three Dates<br>{P}To Know</span>')
+    + '<style>.body .tile:nth-child(2){flex:1.45}</style>'
     + '<div class="body">'
     + date_row('Friday', 'Dec. 11', 'Funding Runs Out', 'Without a new funding law, parts of the government shut down.')
-    + date_row('Wednesday', 'Dec. 16', 'Epstein Bill Deadline', 'The President&rsquo;s last day to sign or veto it. After that it becomes law without him, if Congress is in session.')
+    + date_row('Wednesday', 'Dec. 16', 'Epstein Bill Deadline', 'His last day to sign or veto it. A veto sends it back to Congress, where <span style="white-space:nowrap">two-thirds</span> of the House and Senate can pass it anyway.')
     + date_row('Sunday', 'Jan. 3', 'This Congress Ends', 'A bill that is not law by then has to start over in the new Congress.')
     + '</div>' + foot(3, 'Sources: The Hill. Official record of H.R. 185. U.S. Constitution.'))
 

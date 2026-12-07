@@ -200,3 +200,17 @@ Recorded 2026-12-03 from the owner's own edits to the Epstein update post on the
 ## Key Terms
 
 Added 2026-12-03. The Start Here page has a "Key Terms" section (`data/words.json`, linked from the footer of every page). When a post or page uses a term a newcomer may not know (override, unanimous consent, pocket veto), the term must be defined there first. On a slide, mark the term with a purple asterisk and point to Start Here on the last slide. Never promise an explanation the site does not have yet.
+
+## The Weekly "This Week" Post
+
+Started 2026-12-07 at the owner's request. Four slides every Monday, saved as `social/this_week_<date>.py`:
+1. Dark hook with a green "THIS WEEK" bar, "In Congress", and a three-line rundown.
+2. Key votes this week.
+3. Mark your calendar: three dates.
+4. Subscribe for free, with the pitch "Stay up to date in a few minutes a week."
+
+From the owner's edits to the first one:
+- Rundown lines on the hook have no leading "A": "Vote To Ban Stock Trading", "Friday Shutdown Deadline".
+- A label and colon reads better than a sentence: "On The Clock: The Epstein Files Bill".
+- On a date about a possible veto, say what a veto triggers ("A veto sends it back to Congress, where two-thirds of the House and Senate can pass it anyway") instead of the fine print about Congress being in session.
+- The Monday email leads with the bills on the House list (hand-picked in `data/week_ahead.json`), not a mirror of the post.
