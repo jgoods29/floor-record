@@ -1,0 +1,17 @@
+{
+ "week": "2026-12-07",
+ "note": "Hand-picked items for the Monday email. Checked against the bill text and the Majority Leader's schedule. The email falls back to the automatic list when 'week' is not this week's Monday.",
+ "watch": [
+  {"name": "A Ban On Stock Trading", "label": "H.R. 11236", "url": "bills/hr-11236/",
+   "line": "Members of Congress, the President, federal judges, and their spouses and children could not buy stocks or crypto. It needs two-thirds to pass."},
+  {"name": "New Rules For College Sports", "label": "S. 4668", "url": "bills/s-4668/",
+   "line": "National rules on paying college athletes, on agents, and on transfers. The Senate passed it in September."},
+  {"name": "A Funding Deadline", "label": "", "url": "upcoming/",
+   "line": "Government funding runs out Friday. No bill was posted as of Monday morning."}
+ ],
+ "dates": [
+  {"when": "Fri, Dec. 11", "what": "Funding runs out."},
+  {"when": "Wed, Dec. 16", "what": "The President's last day to sign or veto the Epstein files bill."},
+  {"when": "Sun, Jan. 3", "what": "This Congress ends."}
+ ]
+}

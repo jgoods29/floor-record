@@ -22,7 +22,7 @@ from datetime import date, datetime, timedelta
 from zoneinfo import ZoneInfo
 from pathlib import Path
 
-from .common import SITE, config, read_json
+from .common import DATA, SITE, config, read_json
 
 INK, T2, MUTED, LINE, TINT = "#14213D", "#3B4A66", "#5A6473", "#DDE3EC", "#F4F6FA"
 RED, PURPLE, BLUE = "#D61F45", "#6D28D9", "#2347F5"
@@ -71,6 +71,12 @@ def section(title, inner):
     return (f'<tr><td style="padding:30px 32px 0 32px"><table role="presentation" cellpadding="0" cellspacing="0"><tr><td style="background:{PURPLE};color:#fff;'
             f'font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;border-radius:99px;padding:6px 14px">{e(title)}</td></tr></table>'
             f'<div style="margin-top:14px">{inner}</div></td></tr>')
+
+
+def label_section(title, inner):
+    """A section with a plain small label. Everything in the email starts on the same left edge."""
+    return (f'<tr><td style="padding:26px 32px 0 32px"><div style="font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:{PURPLE}">{e(title)}</div>'
+            f'<div style="margin-top:6px">{inner}</div></td></tr>')
 
 
 def pill(text, bg, fg="#fff"):
@@ -156,24 +162,47 @@ def build_email(edition, data, people, site, acct, unsub="{{unsub}}"):
         if people:
             parts.append(section("Your Own Three" if len(people) == 3 else "Your Members", "".join(person_block(p, week, site, True) for p in people)))
     else:
-        title, kicker = "The Week Ahead", "What Congress may vote on, while there is still time to speak up."
-        if coming:
-            items = "".join(f'<div style="padding:12px 0;border-bottom:1px solid {LINE}"><a href="{e(i["url"] if i.get("outside") else site + (i.get("url") or "upcoming/"))}" style="font-size:16px;font-weight:700;color:{INK};text-decoration:underline;text-decoration-color:#B9A5F3">{e(i["name"])}</a>'
-                            + (f'<div style="font-size:14px;color:{T2};margin-top:4px;line-height:1.45">{e(i["plain"])}</div>' if i.get("plain") else "") +
-                            f'<div style="font-size:13px;color:{MUTED};margin-top:4px">{e(i["label"])} &nbsp;{pill(i["how"], PTINT, PURPLE)}{" &nbsp;" + pill(i["topic"], TINT, T2) if i["topic"] else ""}</div></div>' for i in coming[:10])
-            more = f'<div style="margin-top:14px"><a href="{site}upcoming/" style="display:inline-block;background:{PURPLE};color:#fff;font-weight:700;font-size:14px;text-decoration:none;border-radius:99px;padding:10px 18px">See All {len(coming)} And What The Labels Mean</a></div>'
-            parts.append(section("Coming Up In The House", items + more))
+        title, kicker = "The Week Ahead", "What Congress may vote on this week."
+        monday = today() - timedelta(days=today().weekday())
+        ahead = read_json(DATA / "week_ahead.json", {})
+        picked = ahead if ahead.get("week") == monday.isoformat() else {}
+        if picked.get("watch"):
+            rows = "".join(
+                f'<tr><td width="34" valign="top" style="padding:12px 0"><div style="width:24px;height:24px;border-radius:7px;background:{PTINT};color:{PURPLE};font-weight:800;font-size:13px;line-height:24px;text-align:center">{n}</div></td>'
+                f'<td style="padding:12px 0;border-bottom:1px solid {LINE}"><a href="{site}{e(i.get("url") or "upcoming/")}" style="font-size:17px;font-weight:700;color:{INK};text-decoration:none;line-height:1.3">{e(i["name"])}</a>'
+                f'<div style="font-size:14px;color:{T2};margin-top:3px;line-height:1.45">{e(i["line"])}</div></td></tr>'
+                for n, i in enumerate(picked["watch"], 1))
+            parts.append(label_section(f'{len(picked["watch"])} Things To Watch', f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0">{rows}</table>'))
+        elif coming:
+            plain_first = sorted(coming, key=lambda i: (not i.get("plain"), i["name"].startswith("To Designate"), "Medical Center" in i["name"] or "Clinic" in i["name"]))[:5]
+            rows = "".join(
+                f'<tr><td style="padding:12px 0;border-bottom:1px solid {LINE}"><a href="{e(i["url"] if i.get("outside") else site + (i.get("url") or "upcoming/"))}" style="font-size:16px;font-weight:700;color:{INK};text-decoration:none;line-height:1.3">{e(i["name"])}</a>'
+                + (f'<div style="font-size:14px;color:{T2};margin-top:3px;line-height:1.45">{e(i["plain"])}</div>' if i.get("plain") else "") + '</td></tr>' for i in plain_first)
+            parts.append(label_section("On The House Floor", f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0">{rows}</table>'))
         else:
-            parts.append(section("Coming Up In The House", f'<div style="font-size:15px;color:{T2}">The House has not posted a list for this week. It may be out of session.</div>'))
-        parts.append(section("Waiting On The Senate", f'<div style="font-size:15px;color:{T2}">The Senate does not post a weekly list. <a href="{site}senate/upcoming/" style="color:{PURPLE};font-weight:700">See what is in line</a>.</div>'))
+            parts.append(label_section("On The House Floor", f'<div style="font-size:15px;color:{T2}">The House has not posted a list for this week. It may be out of session.</div>'))
+        if picked.get("dates"):
+            rows = "".join(f'<tr><td width="104" valign="top" style="padding:8px 0;font-size:14px;font-weight:700;color:{PURPLE};white-space:nowrap">{e(d["when"])}</td>'
+                           f'<td style="padding:8px 0;font-size:14px;color:{INK};line-height:1.45">{e(d["what"])}</td></tr>' for d in picked["dates"])
+            parts.append(label_section("Mark Your Calendar", f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0">{rows}</table>'))
+        if coming:
+            parts.append(f'<tr><td style="padding:22px 32px 0 32px"><a href="{site}upcoming/" style="display:inline-block;background:{PURPLE};color:#fff;font-weight:700;font-size:14px;text-decoration:none;border-radius:99px;padding:10px 18px">See All {len(coming)} Bills On The List</a>'
+                         f'<div style="font-size:13px;color:{MUTED};margin-top:10px">The Senate posts no weekly list. <a href="{site}senate/upcoming/" style="color:{PURPLE};font-weight:700">See what is in line</a>.</div></td></tr>')
         if people:
-            parts.append(section("Tell Them What You Think", f'<div style="font-size:15px;color:{T2};margin-bottom:10px">A call from someone they represent is counted. It takes two minutes.</div>'
-                                 + "".join(person_block(p, week, site, False) for p in people)))
+            rows = "".join(
+                f'<tr><td width="34" valign="middle" style="padding:9px 0"><div style="width:24px;height:24px;border-radius:50%;background:{ {"R": REP, "D": DEM}.get(p["party"], IND) };color:#fff;font-weight:700;font-size:12px;line-height:24px;text-align:center">{e(p["party"])}</div></td>'
+                f'<td valign="middle" style="padding:9px 0;border-bottom:1px solid {LINE}"><a href="{site}{p["pre"]}members/{p["id"]}/" style="color:{INK};font-size:15px;font-weight:700;text-decoration:none">{e(p["name"])}</a>'
+                f'<div style="font-size:12px;color:{MUTED};margin-top:1px">{e(p["role"].replace("Your ", "").title())}</div></td>'
+                f'<td align="right" valign="middle" style="padding:9px 0;border-bottom:1px solid {LINE};white-space:nowrap">'
+                + (f'<a href="tel:{e(p["phone"])}" style="color:{PURPLE};font-weight:700;font-size:14px;text-decoration:none">{e(p["phone"])}</a>' if p["phone"] else "") + '</td></tr>' for p in people)
+            parts.append(label_section("Call Your Three" if len(people) == 3 else "Call Your Members",
+                                       f'<div style="font-size:14px;color:{T2};margin-bottom:4px">A call from someone they represent gets counted.</div>'
+                                       f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0">{rows}</table>'))
     if not people:
         parts.append(section("Make It Yours", f'<div style="font-size:15px;color:{T2}">Add your ZIP code to <a href="{site}account/" style="color:{PURPLE};font-weight:700">your account</a> and this email will show how your own representative and senators voted.</div>'))
     if acct.get("sponsor"):
         parts.append(section("Presented By", f'<div style="font-size:15px;color:{T2}">{acct["sponsor"]}</div>'))
-    parts.append(f'<tr><td align="center" style="padding:30px 32px 0 32px"><a href="{site}" style="display:inline-block;background:{INK};color:#fff;font-weight:700;font-size:15px;text-decoration:none;border-radius:99px;padding:12px 26px">Open Floor The Record</a></td></tr>')
+    parts.append(f'<tr><td align="{"center" if friday else "left"}" style="padding:30px 32px 0 32px"><a href="{site}" style="display:inline-block;background:{INK};color:#fff;font-weight:700;font-size:15px;text-decoration:none;border-radius:99px;padding:12px 26px">Open Floor The Record</a></td></tr>')
     name = config().get("site_name", "Floor The Record")
     address = f'<br>{e(acct["postal_address"])}' if acct.get("postal_address") else ""
     foot = (f'<tr><td style="padding:28px 32px 32px 32px"><div style="border-top:1px solid {LINE};padding-top:16px;font-size:12px;color:{MUTED};line-height:1.6">'
