@@ -1,17 +1,21 @@
 {
  "week": "2026-12-07",
- "note": "Hand-picked items for the Monday email. Checked against the bill text and the Majority Leader's schedule. The email falls back to the automatic list when 'week' is not this week's Monday.",
+ "note": "Hand-picked items for the Monday email. Each line was checked against the bill text and the Majority Leader's schedule. The email falls back to the automatic list when 'week' is not this week's Monday.",
+ "title": "On The House Floor",
+ "intro": "57 bills are scheduled this week. These four stand out.",
  "watch": [
-  {"name": "A Ban On Stock Trading", "label": "H.R. 11236", "url": "bills/hr-11236/",
-   "line": "Members of Congress, the President, federal judges, and their spouses and children could not buy stocks or crypto. It needs two-thirds to pass."},
-  {"name": "New Rules For College Sports", "label": "S. 4668", "url": "bills/s-4668/",
-   "line": "National rules on paying college athletes, on agents, and on transfers. The Senate passed it in September."},
-  {"name": "A Funding Deadline", "label": "", "url": "upcoming/",
-   "line": "Government funding runs out Friday. No bill was posted as of Monday morning."}
+  {"name": "A Ban On Stock Trading", "label": "H.R. 11236 · Fast track, needs two-thirds", "url": "bills/hr-11236/",
+   "line": "Members of Congress, the President, federal judges, and their spouses and children could not buy stocks or crypto."},
+  {"name": "New Rules For College Sports", "label": "S. 4668 · Passed the Senate in September", "url": "bills/s-4668/",
+   "line": "National rules on paying college athletes, on agents, and on transfers."},
+  {"name": "Terrorism Insurance, Extended To 2034", "label": "S. 4395 · Fast track", "url": "bills/s-4395/",
+   "line": "Keeps the federal program that covers part of insurers' losses from a terrorist attack. It ends in 2027 otherwise."},
+  {"name": "Youth Poisoning Protection Act", "label": "S. 289 · Fast track", "url": "bills/s-289/",
+   "line": "Bans consumer products that are 10 percent or more sodium nitrite. Food, drugs and cosmetics are not covered."}
  ],
- "dates": [
-  {"when": "Fri, Dec. 11", "what": "Funding runs out."},
-  {"when": "Wed, Dec. 16", "what": "The President's last day to sign or veto the Epstein files bill."},
-  {"when": "Sun, Jan. 3", "what": "This Congress ends."}
+ "also_title": "Also This Week",
+ "also": [
+  {"when": "Friday", "what": "Government funding runs out. No funding bill was posted as of Monday morning."},
+  {"when": "Waiting", "what": "The Epstein files bill reached the President on December 4. He has not said if he will sign it."}
  ]
 }

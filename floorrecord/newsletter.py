@@ -170,9 +170,11 @@ def build_email(edition, data, people, site, acct, unsub="{{unsub}}"):
             rows = "".join(
                 f'<tr><td width="34" valign="top" style="padding:12px 0"><div style="width:24px;height:24px;border-radius:7px;background:{PTINT};color:{PURPLE};font-weight:800;font-size:13px;line-height:24px;text-align:center">{n}</div></td>'
                 f'<td style="padding:12px 0;border-bottom:1px solid {LINE}"><a href="{site}{e(i.get("url") or "upcoming/")}" style="font-size:17px;font-weight:700;color:{INK};text-decoration:none;line-height:1.3">{e(i["name"])}</a>'
-                f'<div style="font-size:14px;color:{T2};margin-top:3px;line-height:1.45">{e(i["line"])}</div></td></tr>'
+                f'<div style="font-size:14px;color:{T2};margin-top:3px;line-height:1.45">{e(i["line"])}</div>'
+                + (f'<div style="font-size:12px;color:{MUTED};margin-top:4px">{e(i["label"])}</div>' if i.get("label") else "") + '</td></tr>'
                 for n, i in enumerate(picked["watch"], 1))
-            parts.append(label_section(f'{len(picked["watch"])} Things To Watch', f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0">{rows}</table>'))
+            intro = f'<div style="font-size:14px;color:{T2};margin-bottom:2px">{e(picked["intro"])}</div>' if picked.get("intro") else ""
+            parts.append(label_section(picked.get("title") or f'{len(picked["watch"])} Things To Watch', intro + f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0">{rows}</table>'))
         elif coming:
             plain_first = sorted(coming, key=lambda i: (not i.get("plain"), i["name"].startswith("To Designate"), "Medical Center" in i["name"] or "Clinic" in i["name"]))[:5]
             rows = "".join(
@@ -181,12 +183,13 @@ def build_email(edition, data, people, site, acct, unsub="{{unsub}}"):
             parts.append(label_section("On The House Floor", f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0">{rows}</table>'))
         else:
             parts.append(label_section("On The House Floor", f'<div style="font-size:15px;color:{T2}">The House has not posted a list for this week. It may be out of session.</div>'))
-        if picked.get("dates"):
-            rows = "".join(f'<tr><td width="104" valign="top" style="padding:8px 0;font-size:14px;font-weight:700;color:{PURPLE};white-space:nowrap">{e(d["when"])}</td>'
-                           f'<td style="padding:8px 0;font-size:14px;color:{INK};line-height:1.45">{e(d["what"])}</td></tr>' for d in picked["dates"])
-            parts.append(label_section("Mark Your Calendar", f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0">{rows}</table>'))
+        for key, default in (("also", "Also This Week"), ("dates", "Mark Your Calendar")):
+            if picked.get(key):
+                rows = "".join(f'<tr><td width="{78 if key == "also" else 104}" valign="top" style="padding:8px 0;font-size:14px;font-weight:700;color:{PURPLE};white-space:nowrap">{e(d["when"])}</td>'
+                               f'<td style="padding:8px 0;font-size:14px;color:{INK};line-height:1.45">{e(d["what"])}</td></tr>' for d in picked[key])
+                parts.append(label_section(picked.get(key + "_title") or default, f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0">{rows}</table>'))
         if coming:
-            parts.append(f'<tr><td style="padding:22px 32px 0 32px"><a href="{site}upcoming/" style="display:inline-block;background:{PURPLE};color:#fff;font-weight:700;font-size:14px;text-decoration:none;border-radius:99px;padding:10px 18px">See All {len(coming)} Bills On The List</a>'
+            parts.append(f'<tr><td style="padding:22px 32px 0 32px"><a href="{site}upcoming/" style="display:inline-block;background:{PURPLE};color:#fff;font-weight:700;font-size:14px;text-decoration:none;border-radius:99px;padding:10px 18px">See All {len(coming)} Fast-Track Bills</a>'
                          f'<div style="font-size:13px;color:{MUTED};margin-top:10px">The Senate posts no weekly list. <a href="{site}senate/upcoming/" style="color:{PURPLE};font-weight:700">See what is in line</a>.</div></td></tr>')
         if people:
             rows = "".join(
