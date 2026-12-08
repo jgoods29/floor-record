@@ -6809,6 +6809,12 @@
   "plain": "The Senate voted 51 to 36 to end debate on a resolution that would let it consider several nominations together as a group. Under this step, senators can now move ahead to act on the nominations in that combined way.",
   "v": 1
  },
+ "s2026-294": {
+  "model": "claude-haiku-5-5",
+  "name": "Resolution to confirm a batch of nominations together",
+  "plain": "The Senate approved a resolution that lets it consider several pending government nominations as a single group rather than one at a time. The vote was 51 in favor and 43 against, with all Republicans voting yes and Democrats voting no.",
+  "v": 1
+ },
  "s2026-35": {
   "model": "claude-haiku-5-5",
   "name": "Senate vote on IRS corporate minimum tax rule for partnerships",
