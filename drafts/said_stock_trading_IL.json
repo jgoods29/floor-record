@@ -1,0 +1,197 @@
+{
+ "B001295": {
+  "name": "Mike Bost",
+  "party": "R",
+  "chamber": "House",
+  "pages_found": 18,
+  "said": []
+ },
+ "B001315": {
+  "name": "Nikki Budzinski",
+  "party": "D",
+  "chamber": "House",
+  "pages_found": 17,
+  "said": []
+ },
+ "C001117": {
+  "name": "Sean Casten",
+  "party": "D",
+  "chamber": "House",
+  "pages_found": 20,
+  "said": [
+   {
+    "date": "2026-07-22",
+    "title": "NATIONAL DEFENSE AUTHORIZATION ACT FOR FISCAL YEAR 2027",
+    "page": "https://www.govinfo.gov/content/pkg/CREC-2026-07-22/html/CREC-2026-07-22-pt1-PgH5029-6.htm",
+    "quote": "What we have here is an amendment to provide investment professionals with both the means and the motive to engage in insider trading, to help the rich get richer, and to compromise the integrity of U.S. financial markets.",
+    "before": "I think we know better.",
+    "after": "The question that we have right now in this amendment is a really simple one: What do you stand for?"
+   }
+  ]
+ },
+ "D000096": {
+  "name": "Danny K. Davis",
+  "party": "D",
+  "chamber": "House",
+  "pages_found": 34,
+  "said": [
+   {
+    "date": "2026-06-03",
+    "title": "PREVENTING WASTE, FRAUD, AND ABUSE IN TANF ACT",
+    "page": "https://www.govinfo.gov/content/pkg/CREC-2026-06-03/html/CREC-2026-06-03-pt1-PgH3805.htm",
+    "quote": "Over the 17 months he has been back in office, President Trump increased his net worth by over $4 billion by selling cryptocurrency, insider trading, and leveraging his position.",
+    "before": "If Republicans want to protect taxpayers, they should stop accusing hardworking parents and look to the graft and vanity projects they keep enabling.",
+    "after": "Most recently, the President spent $5 million of taxpayer money to coat bronze statues in gold leaf, enough money to buy a week's worth of groceries for 20,000 families."
+   }
+  ]
+ },
+ "F000454": {
+  "name": "Bill Foster",
+  "party": "D",
+  "chamber": "House",
+  "pages_found": 30,
+  "said": []
+ },
+ "G000586": {
+  "name": "Jes\u00fas G. \"Chuy\" Garc\u00eda",
+  "party": "D",
+  "chamber": "House",
+  "pages_found": 28,
+  "said": []
+ },
+ "J000309": {
+  "name": "Jonathan L. Jackson",
+  "party": "D",
+  "chamber": "House",
+  "pages_found": 29,
+  "said": []
+ },
+ "K000385": {
+  "name": "Robin L. Kelly",
+  "party": "D",
+  "chamber": "House",
+  "pages_found": 41,
+  "said": []
+ },
+ "K000391": {
+  "name": "Raja Krishnamoorthi",
+  "party": "D",
+  "chamber": "House",
+  "pages_found": 21,
+  "said": [
+   {
+    "date": "2026-07-22",
+    "title": "STOP INSIDER TRADING ACT",
+    "page": "https://www.govinfo.gov/content/pkg/CREC-2026-07-22/html/CREC-2026-07-22-pt1-PgH5143.htm",
+    "quote": "Speaker, I have helped lead bipartisan efforts to ban stock trading by Members of Congress, and I am deeply frustrated that the majority refuses to take the issue seriously enough at this crucial time when Congress' stock is at an all-time low.",
+    "before": "Mr.",
+    "after": "We should not be playing partisan games on this."
+   },
+   {
+    "date": "2026-07-22",
+    "title": "STOP INSIDER TRADING ACT",
+    "page": "https://www.govinfo.gov/content/pkg/CREC-2026-07-22/html/CREC-2026-07-22-pt1-PgH5143.htm",
+    "quote": "The Republican majority is pushing a bill that still allows Members of Congress to hold, sell, and even buy certain individual stocks.",
+    "before": "We should not be playing partisan games on this.",
+    "after": "They have paired it with the SAVE America Act, a voter suppression measure, that would make it harder, not easier, for Americans to participate in our elections."
+   }
+  ]
+ },
+ "L000585": {
+  "name": "Darin LaHood",
+  "party": "R",
+  "chamber": "House",
+  "pages_found": 15,
+  "said": []
+ },
+ "M001211": {
+  "name": "Mary E. Miller",
+  "party": "R",
+  "chamber": "House",
+  "pages_found": 33,
+  "said": [
+   {
+    "date": "2026-07-22",
+    "title": "STOP INSIDER TRADING ACT",
+    "page": "https://www.govinfo.gov/content/pkg/CREC-2026-07-22/html/CREC-2026-07-22-pt1-PgH5143.htm",
+    "quote": "Speaker, I rise today in strong support of Chairman Steil's bill, H.R. 7008, the Stop Insider Trading Act, of which I am a proud cosponsor.",
+    "before": "Mr.",
+    "after": "As Members of the United States Congress, it is our job to preserve the integrity of this institution and take seriously the responsibility placed on us by our constituents."
+   }
+  ]
+ },
+ "Q000023": {
+  "name": "Mike Quigley",
+  "party": "D",
+  "chamber": "House",
+  "pages_found": 19,
+  "said": []
+ },
+ "R000617": {
+  "name": "Delia C. Ramirez",
+  "party": "D",
+  "chamber": "House",
+  "pages_found": 19,
+  "said": [
+   {
+    "date": "2026-09-01",
+    "title": "PROVIDING FOR THE CONDEMNATION AND DENOUNCEMENT OF SOCIALISM IN ALL ITS FORMS, AND FOR OTHER...",
+    "page": "https://www.govinfo.gov/content/pkg/CREC-2026-09-01/html/CREC-2026-09-01-pt1-PgH5401.htm",
+    "quote": "They won't pass the stock trading bill because they work for Wall Street and the venture capitalists.",
+    "before": "They cut your Medicaid because they work for Big Pharma and for- profit insurance providers.",
+    "after": "They won't end mass detention or take on the criminal legal system reform because they work for for-profit prisons."
+   }
+  ]
+ },
+ "S001145": {
+  "name": "Janice D. Schakowsky",
+  "party": "D",
+  "chamber": "House",
+  "pages_found": 21,
+  "said": []
+ },
+ "S001190": {
+  "name": "Bradley Scott Schneider",
+  "party": "D",
+  "chamber": "House",
+  "pages_found": 16,
+  "said": []
+ },
+ "S001225": {
+  "name": "Eric Sorensen",
+  "party": "D",
+  "chamber": "House",
+  "pages_found": 17,
+  "said": []
+ },
+ "U000040": {
+  "name": "Lauren Underwood",
+  "party": "D",
+  "chamber": "House",
+  "pages_found": 16,
+  "said": []
+ },
+ "D000622": {
+  "name": "Tammy Duckworth",
+  "party": "D",
+  "chamber": "Senate",
+  "pages_found": 12,
+  "said": []
+ },
+ "D000563": {
+  "name": "Richard J. Durbin",
+  "party": "D",
+  "chamber": "Senate",
+  "pages_found": 21,
+  "said": [
+   {
+    "date": "2026-12-01",
+    "title": "STATEMENTS ON INTRODUCED BILLS AND JOINT RESOLUTIONS",
+    "page": "https://www.govinfo.gov/content/pkg/CREC-2026-12-01/html/CREC-2026-12-01-pt1-PgS5884.htm",
+    "quote": "They said individuals cannot purchase individual stocks, and that makes sense to me.",
+    "before": "Several years ago, they started changing the rules around here for the better.",
+    "after": "They moved to mutual funds and ETFs as an alternative, and that is what I am following to make the modest investments my wife and I make for our future and our retirement."
+   }
+  ]
+ }
+}
