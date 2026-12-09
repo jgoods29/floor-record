@@ -271,6 +271,12 @@
   "one_sentence": "The bill would bar the Department of Veterans Affairs from sending a veteran's or beneficiary's personal information to the national firearms background check system merely because a fiduciary manages their benefits.",
   "short": "The bill prohibits the Department of Veterans Affairs from transmitting personally identifying information about a veteran or beneficiary to the National Instant Criminal Background Check System (NICS) used by licensed firearms importers and dealers. The prohibition applies solely because the veteran or beneficiary has an appointed fiduciary to manage their benefits. The bill makes an exception where a judicial authority has issued an order or finding that the person is a danger to themselves or others."
  },
+ "hr-10443": {
+  "basis": "summary",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "The bill revises the AbilityOne program, which provides federal contract work for people with disabilities, by widening eligibility, roles, and employer requirements.",
+  "short": "The bill expands the AbilityOne program, which lets blind or severely disabled workers supply goods and services to federal agencies, to cover a broader range of individuals with disabilities who face barriers to employment. It allows participating employees to hold supervisory and administrative roles in addition to their current roles. It lowers the minimum share of work hours that must be performed by participating employees from 75% to 51%, and requires employers to provide professional development. It also adds maximum employment of the blind and significantly disabled as a factor, alongside fair market value, in setting prices."
+ },
  "hr-1047": {
   "model": "claude-haiku-5-5",
   "one_sentence": "The bill would require FERC to create a rule that speeds up grid connection approval for dispatchable power projects, such as certain fossil fuel plants, to support grid reliability.",
@@ -303,10 +309,10 @@
   "short": "The bill concerns the General Services Administration's multiple award schedule program, which gives federal agencies a simplified way to buy commercial supplies and services. Under the bill, contracts and orders could be judged on best value, meaning non-cost factors can be considered alongside price, rather than only on lowest overall cost. The GSA would make this choice when it determines that it is in the best interests of the federal government."
  },
  "hr-11236": {
-  "basis": "title",
+  "basis": "summary",
   "model": "claude-haiku-5-5",
-  "one_sentence": "The bill would amend federal law to prohibit certain government officials, along with their spouses and dependents, from trading stocks.",
-  "short": "The measure would amend chapter 131 of title 5 of the U.S. Code. Its stated purpose is to prohibit certain government officials and their spouses and dependents from trading stocks. The official summary is not available, so the bill's specific covered officials and enforcement details cannot be described from the material provided."
+  "one_sentence": "This bill would prohibit members of Congress, federal judges, the President, Vice President, Cabinet officials, and their spouses and dependent children from buying most stocks, cryptocurrencies, and similar investments.",
+  "short": "The bill generally bars covered officials, including members of Congress, Supreme Court justices and federal judges, the President and Vice President, senior federal officials, and their spouses and dependent children, from purchasing covered investments such as stocks and cryptocurrencies. Certain investments, such as widely held investment funds, are exempt. Officials may sell a covered investment only after requesting a waiver due to a qualifying life event and publicly filing notice of the intended sale 7 to 14 days beforehand. Violators would face a fine of 10% of the investment's value and must turn over any profits from the prohibited transaction to the federal government."
  },
  "hr-11244": {
   "basis": "title",
@@ -871,6 +877,12 @@
   "one_sentence": "The bill would give statutory authority to the Urban Bird Treaty Program, which supports the conservation of birds living in or migrating through urban areas.",
   "short": "The bill provides legal authority for the Urban Bird Treaty Program, which is run by the U.S. Fish and Wildlife Service. The program works with communities to help conserve and manage birds that live in or pass through cities. Support can include grants administered by the National Fish and Wildlife Foundation to government agencies, community groups, and academic institutions for related activities."
  },
+ "hr-3286": {
+  "basis": "summary",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "The bill would let the National Park Service expand the boundary of Mammoth Cave National Park in Kentucky by acquiring about 551 acres of land and land interests.",
+  "short": "The measure authorizes the National Park Service to expand the boundary of Mammoth Cave National Park in Kentucky. It would allow the agency to acquire approximately 551.14 acres of land and land interests for the park. Under the bill, the land could be obtained only from a willing seller, through donation, or through exchange."
+ },
  "hr-3351": {
   "model": "claude-haiku-5-5",
   "one_sentence": "The bill would exempt certain information-gathering actions by an SEC office that supports small business capital formation from the Paperwork Reduction Act's usual procedures.",
@@ -1295,6 +1307,12 @@
   "one_sentence": "The bill would require the Department of Justice to publish an annual list of state and local governments that allow certain serious charged offenses to be released before trial without cash bail.",
   "short": "The Cashless Bail Reporting Act would direct the Department of Justice to publish a yearly list of state and local governments that let people charged with certain offenses be released before trial on personal recognizance or an unsecured appearance bond. The covered offenses include crimes involving a violent or sexual act, such as burglary, murder, or rape, as well as offenses that promote public disorder, such as looting or vandalism. The bill's summary notes that a related executive order issued on August 25, 2025, already required the Department of Justice to compile a similar list for the Assistant to the President for Homeland Security."
  },
+ "hr-5645": {
+  "basis": "summary",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "The Pray Safe Act of 2025 would temporarily create a federal clearinghouse at the Department of Homeland Security to share safety and security information with nonprofits and houses of worship.",
+  "short": "The bill sets up a centralized federal clearinghouse within the Department of Homeland Security that provides information and resources, such as best practices and grant information, on safety and security for nonprofit organizations, including faith-based organizations and houses of worship. The clearinghouse covers disasters, terrorist attacks, and other threats or incidents, and DHS must update it annually and report updates to Congress periodically. The bill also requires the Government Accountability Office to report to Congress on federal grants and other resources devoted to these organizations' safety and security. These requirements expire four years after the bill's enactment."
+ },
  "hr-5763": {
   "model": "claude-haiku-5-5",
   "one_sentence": "The Main Street Parity Act would lower the amount of equity small businesses must contribute to certain SBA loans used for buying, building, converting, or expanding plant property, including land.",
@@ -1388,16 +1406,16 @@
   "short": "The act directs HUD to review housing counseling organizations and to support permitting for point-access block buildings, and it exempts certain rural infill housing projects from environmental review. It creates or expands several programs, including a pilot for smaller mortgages, grants for local housing plans, and a permanent Rental Assistance Demonstration program with a higher conversion limit. It also removes the permanent chassis requirement for manufactured homes, expands appraiser eligibility, and modifies the HOME program's income limits; the official summary is cut off before covering all sections."
  },
  "hr-6685": {
-  "basis": "title",
+  "basis": "summary",
   "model": "claude-haiku-5-5",
-  "one_sentence": "Would amend the Internal Revenue Code to create an exception, for participants in multiemployer retirement plans, to the rules requiring automatic enrollment.",
-  "short": "The bill's title says it would amend the Internal Revenue Code of 1986 to establish an exception for multiemployer plan participants from the requirements for automatic enrollment. A multiemployer plan is a retirement plan maintained under a collective bargaining agreement with more than one employer. The official summary is not yet available, so the specific mechanics of the exception cannot be described from the material provided."
+  "one_sentence": "Exempts certain multiemployer retirement plans, those sponsored by more than one employer under a collective bargaining agreement, from federal automatic enrollment requirements.",
+  "short": "The bill amends the Internal Revenue Code to add an exception to the automatic enrollment requirements for certain retirement plans. Currently, 401(k) and 403(b) defined contribution plans must allow automatic enrollment of employees, with exceptions for government and church plans. The bill would add multiemployer defined contribution plans that are sponsored by more than one employer and maintained under a collective bargaining agreement to the list of exempt plans."
  },
  "hr-6869": {
-  "basis": "title",
+  "basis": "summary",
   "model": "claude-haiku-5-5",
-  "one_sentence": "The bill would amend the Aamodt Litigation Settlement Act to change a provision that extends certain deadlines for completing the Regional Water System, and it addresses other purposes.",
-  "short": "The bill would modify one provision of the Aamodt Litigation Settlement Act concerning the extension of certain dates for completing the Regional Water System. The official title also says the bill covers other purposes. No official summary is available, so the specific changes to the deadlines and any other provisions cannot be described from the available material."
+  "one_sentence": "The bill would let the parties to the Aamodt Litigation Settlement Act mutually agree to extend certain deadlines for completing New Mexico's Pojoaque Basin Regional Water System.",
+  "short": "The bill amends the Aamodt Litigation Settlement Act, which resolved water rights claims of four Pueblos in the Pojoaque River Basin in New Mexico and directed construction of a regional water system to serve the pueblos and non-Indian water users. Under current law, the system must be substantially complete by June 30, 2028. Under the bill, the settlement parties, including the four pueblos, the United States, the State of New Mexico, and Santa Fe city and county, could extend that deadline if they agree an extension is reasonably necessary."
  },
  "hr-692": {
   "model": "claude-haiku-5-5",
@@ -1482,10 +1500,10 @@
   "short": "The bill broadens the legal definition of \"foreign opioid trafficker\" to include certain Chinese entities involved in synthetic opioids or related ingredients that fail to prevent trafficking, and certain senior Chinese government officials who aid trafficking, including through intentional inaction. It extends through 2029 the requirement that the President report annually to Congress on identified foreign opioid traffickers and any sanctions imposed, a requirement that expired in December 2024. It also requires the President, before issuing certain economic regulations under emergency powers tied to international drug trafficking, to evaluate and publish the costs and benefits of those regulations."
  },
  "hr-7495": {
-  "basis": "title",
+  "basis": "summary",
   "model": "claude-haiku-5-5",
-  "one_sentence": "Would authorize the establishment of memorials honoring Wisconsin infantry officers and enlisted men who fought at the Battle of Antietam and the Second Battle of Bull Run.",
-  "short": "The bill's title states that it would authorize memorials to Wisconsin infantry officers and enlisted men who fought in the Battle of Antietam and the Second Battle of Bull Run. It also includes other purposes, but no official summary is available to describe them. The available material does not specify details such as location, funding, or who would build the memorials."
+  "one_sentence": "This bill would let the Interior Department authorize memorials honoring Wisconsin infantry troops who fought at the Battles of Antietam and Second Bull Run during the Civil War.",
+  "short": "The bill directs the Department of the Interior to authorize a memorial at Antietam National Battlefield in Maryland honoring the officers and enlisted men of five Wisconsin infantry regiments who fought there. It also authorizes a memorial at Manassas National Battlefield Park in Virginia honoring three Wisconsin infantry regiments that fought at the Second Battle of Bull Run. The bill prohibits the use of federal funds to pay for establishing either memorial."
  },
  "hr-7567": {
   "model": "claude-haiku-5-5",
@@ -1538,10 +1556,10 @@
   "short": "The bill directs the Department of Energy and the Small Business Administration to enter into an agreement to collaborate on research and development activities. These activities must include small businesses as appropriate. The two agencies would also be required to report on any collaborative research achievements and on potential opportunities to expand their technical capabilities."
  },
  "hr-7882": {
-  "basis": "title",
+  "basis": "summary",
   "model": "claude-haiku-5-5",
-  "one_sentence": "The bill would provide for the leasing of certain mineral deposits located within the City of Carlsbad, New Mexico.",
-  "short": "The official title states that the measure provides for the leasing of certain deposits of minerals within the City of Carlsbad, New Mexico. No official summary is available, so the specific provisions, terms, and conditions of the leasing cannot be described from the material provided."
+  "one_sentence": "The bill would let the Bureau of Land Management lease certain federal mineral deposits within Carlsbad, New Mexico, if the city consents in writing.",
+  "short": "The bill authorizes the Bureau of Land Management to lease deposits of minerals on federal land within the city of Carlsbad, New Mexico. Such leases could be issued only if the city provides written consent. Any lease must include a no surface occupancy stipulation, and the lessee or operator must provide certain financial assurances before beginning operations."
  },
  "hr-7892": {
   "model": "claude-haiku-5-5",
@@ -1597,6 +1615,12 @@
   "one_sentence": "The bill would bar people convicted of certain COVID-19 loan or grant fraud from receiving most Small Business Administration financial assistance, including through businesses they own or run.",
   "short": "The bill prohibits individuals convicted of financial misconduct or false statements involving certain COVID-19 relief programs, such as Paycheck Protection Program loans, Restaurant Revitalization Fund grants, and Shuttered Venue Operators grants, from receiving SBA financial assistance. Disaster loans are excluded from this prohibition. The restriction also applies to small businesses that have an owner, officer, director, or key employee with such a conviction."
  },
+ "hr-8276": {
+  "basis": "summary",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "This bill would designate the Quindaro Townsite in Kansas City, Kansas, as a National Historic Landmark.",
+  "short": "The bill designates the Quindaro Townsite in Kansas City, Kansas, as the Quindaro Townsite National Historic Landmark. It allows the Department of the Interior to enter into cooperative agreements with public or private entities to protect historic resources at the site. Those agreements may also provide educational and interpretive facilities and programs for the public, and Interior may give technical and financial assistance to these entities. The summary is based on draft text that may differ from the introduced bill."
+ },
  "hr-8278": {
   "model": "claude-haiku-5-5",
   "one_sentence": "This bill would require eight federal financial agencies to assess their supervisory technology, procurement practices, and data sharing, and report to Congress every five years.",
@@ -1619,10 +1643,10 @@
   "short": "The bill designates the U.S. Postal Service facility located at 16 Rev Dr Martin Luther King Jr Drive in Willingboro, New Jersey, as the \"James A. Cotten Post Office.\" The official summary contains no further provisions. The material does not describe any other changes to the facility or its operations."
  },
  "hr-8359": {
-  "basis": "title",
+  "basis": "summary",
   "model": "claude-haiku-5-5",
-  "one_sentence": "This bill would change the address of the postal facility named in honor of Specialist Jeffrey L. White, Jr.",
-  "short": "The bill would change the street address of a U.S. Postal Service facility that is already designated in honor of Specialist Jeffrey L. White, Jr. The official title describes only the address change. No official summary is available, so the bill's full text would be needed to confirm details such as the new address or any other provisions."
+  "one_sentence": "This bill would update the address listed in federal law for the Specialist Jeffrey L. White, Jr. Post Office in Pacific, Missouri, because the post office has moved to a new building.",
+  "short": "The bill changes the address written into statute for the postal facility named after Specialist Jeffrey L. White, Jr. in Pacific, Missouri. According to the official summary, the post office has moved to a new building, so the bill updates the listed address to match. The official material does not describe any other changes."
  },
  "hr-8365": {
   "model": "claude-haiku-5-5",
@@ -1672,6 +1696,12 @@
   "one_sentence": "This bill would place about 847 acres of federal land in San Diego County, California, into trust for the Barona Group of Capitan Grande Band of Mission Indians as part of its reservation.",
   "short": "The bill would take three parcels of federal land in San Diego County, totaling about 847 acres, into trust for the Barona Group of Capitan Grande Band of Mission Indians, making the land part of the Tribe's reservation. One parcel of about 164 acres is managed by the Bureau of Land Management, and two parcels of about 683 acres are managed by the Forest Service, whose administrative jurisdiction would be transferred to the Department of the Interior. The land would remain subject to existing liens, rights-of-way, leases, permits, and easements, would keep public access to roads and trails, and would allow federal employees access for operations and emergencies such as wildfire suppression. The Tribe would have to maintain a fuel break on two of the parcels under Forest Service standards, and gaming would be prohibited on the land."
  },
+ "hr-8546": {
+  "basis": "summary",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "The bill revises a 2016 water rights settlement with the Pechanga Band of Luiseño Mission Indians by changing how its reservation is defined and widening how one water quality fund may be used.",
+  "short": "The bill amends the Pechanga Settlement Agreement, which resolved the Tribe's water rights claims in the Santa Margarita River Watershed in California and became enforceable in October 2020. It revises the settlement's definition of the reservation to include contiguous land already held in trust for the Tribe as of the enforceability date, and contiguous watershed land placed into trust for the Tribe afterward. It also expands the permitted uses of the Pechanga Water Quality Account to cover water quality activities in the Wolf Valley Basin, whereas the account currently may be used only for groundwater desalination there."
+ },
  "hr-8552": {
   "basis": "summary",
   "model": "claude-haiku-5-5",
@@ -1693,16 +1723,34 @@
   "one_sentence": "This bill would provide funding for U.S. national security, State Department operations, and related foreign affairs programs for fiscal year 2027, which ends September 30, 2027.",
   "short": "The bill provides fiscal year 2027 appropriations to the State Department for foreign affairs administration, international organizations, and international commissions. It also funds related programs such as the Asia Foundation, the East-West Center, the Eisenhower Exchange Fellowship Program, and the National Endowment for Democracy, as well as commissions including the U.S.-China Economic and Security Review Commission and the Commission on Security and Cooperation in Europe. Additional funding covers international security assistance, bilateral economic assistance, the Peace Corps, the Millennium Challenge Corporation, and export and investment agencies such as the Export-Import Bank. The bill also sets requirements and restrictions on how the funds may be used."
  },
+ "hr-8597": {
+  "basis": "summary",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "The bill would require the FAA to install situational awareness tools at contract air traffic control towers that lack them, and to reimburse costs already paid for such equipment.",
+  "short": "The bill requires the Federal Aviation Administration to acquire and install supplemental surveillance tools, called Airborne Position Reference Tools, at contract air traffic control towers that lack situational awareness equipment. For contract towers without Standard Terminal Automation Replacement Systems or other such tools, the FAA must purchase, install, and maintain those systems. The Department of Transportation must reimburse airport sponsors or towers that already paid for approved equipment on their own. The bill authorizes funding from the Airport and Airway Trust Fund."
+ },
  "hr-8646": {
   "model": "claude-haiku-5-5",
   "one_sentence": "This bill would provide fiscal year 2027 funding for the Department of Agriculture, the Food and Drug Administration, and several related agencies.",
   "short": "The bill gives appropriations to Department of Agriculture programs, including research, statistics, animal and plant health, food safety, farm production and conservation, crop insurance, and rural development. It also funds nutrition programs such as school meals, WIC, and SNAP, along with international food aid programs. Additional funding goes to the Food and Drug Administration, the Commodity Futures Trading Commission, and the Farm Credit Administration. The bill also sets spending requirements and restrictions and includes provisions on animal food regulation, liability for pet-related donations, and construction of the Arkansas Valley Conduit."
+ },
+ "hr-8674": {
+  "basis": "summary",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "The bill would direct the Interior Department to transfer about 21,578 acres of federal land in Denali National Park and Preserve, Alaska, to the Alaska Native corporation Doyon, Limited, with restrictions.",
+  "short": "The bill directs the Department of the Interior to convey roughly 21,578 acres within Denali National Park and Preserve in Alaska to Doyon, Limited, an Alaska Native regional corporation based in Fairbanks. Certain lots and lakebed areas are excluded from the transfer, and public easements must be reserved. Doyon would be barred from transferring the land to anyone other than the United States, authorizing mining or mineral activities on it, or allowing development that would diminish the cultural value of the Geese House, a geological formation of cultural and spiritual significance to the Athabascan people near Lake Minchumina."
  },
  "hr-8730": {
   "basis": "summary",
   "model": "claude-haiku-5-5",
   "one_sentence": "The bill would bar importing, making, selling, or introducing into U.S. commerce connected vehicles and related parts associated with China, Russia, Iran, or North Korea.",
   "short": "The bill prohibits the importation, manufacture, sale, resale, or introduction into interstate commerce of connected vehicles and related software and hardware associated with China, Russia, Iran, or North Korea. A connected vehicle is one with onboard networked hardware that can communicate with other networks or devices, including vehicles built with that capability even if it is disabled. Current Commerce Department rules cover only China and Russia, and the bill expands them to four countries and specifies certain artificial intelligence components. The bill requires the Bureau of Industry and Security to publish a list of authorized items by January 1, 2027, and to assess civil penalties for violations."
+ },
+ "hr-8735": {
+  "basis": "summary",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "This bill would direct the Interior Department to study whether the Lower Presidio Historic Park in Monterey, California, should become part of the National Park System.",
+  "short": "The bill requires the Department of the Interior to conduct a study of the Lower Presidio Historic Park in Monterey, California. The study would assess whether the park is suitable and feasible to designate as a unit of the National Park System. Interior would have to evaluate the park's national significance and consider options for preserving it."
  },
  "hr-875": {
   "model": "claude-haiku-5-5",
@@ -1768,6 +1816,12 @@
   "one_sentence": "The bill would require the Department of Energy to publicly post, within 72 hours, information about its authorizations of certain nuclear facilities and related safety actions.",
   "short": "The bill directs the Department of Energy to post on a public website, within 72 hours, information about agreements to authorize higher-hazard nuclear facilities (Hazard Categories 1, 2, or 3) and any actions taken to change related directives or safety standards. The Department would also have to post preliminary and final documented safety analyses for these facilities. In addition, it would issue an annual report describing its activities to authorize such facilities during the previous year."
  },
+ "hr-9148": {
+  "basis": "summary",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "The bill would require the Department of the Interior to study whether the Scipio A. Jones House in Little Rock, Arkansas, should become a National Historic Landmark or a unit of the National Park System.",
+  "short": "The bill directs the Department of the Interior to study the Scipio A. Jones House in Little Rock, Arkansas. The study would assess whether the house is suitable and feasible to designate as a National Historic Landmark or affiliated area of the National Park System. It would also examine whether the house should be added to the Little Rock Central High School National Historic Site. As part of the study, Interior must evaluate the house's national significance and consider options for preserving it."
+ },
  "hr-915": {
   "model": "claude-haiku-5-5",
   "one_sentence": "The bill would allow the Small Business Administration to fund business software and cloud computing services, including AI-based tools, through its 7(a) loan program.",
@@ -1794,10 +1848,22 @@
   "one_sentence": "The bill asks state utility regulators and nonregulated utilities to consider a standard making large data-center-type customers pay the full added cost of power upgrades needed to serve them.",
   "short": "The bill would require state utility regulators and nonregulated utilities to consider adopting a standard for large-load customers, defined as non-residential electric customers, such as data centers, with a peak demand of 100 megawatts or more at a single site or campus. Under the standard, rates would be designed to recover the full incremental cost of any generation, transmission, or distribution upgrade needed to serve those customers, including costs incurred if a customer terminates its agreement or stops buying power. Utilities would also have to require financial assurances or contributions from these customers to cover upgrade costs before making such upgrades."
  },
+ "hr-9416": {
+  "basis": "summary",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "The bill would rename Ocmulgee Mounds National Historical Park in Georgia as Ocmulgee Mounds National Park and place about 133.88 acres of Muscogee (Creek) Nation land into trust for the Tribe.",
+  "short": "The bill renames Ocmulgee Mounds National Historical Park in Georgia as Ocmulgee Mounds National Park. It requires the National Park Service to allow fishing in the park's waters, while letting the Service limit fishing in certain areas or times for safety, management, or emergencies. Upon the Muscogee (Creek) Nation's request, the Department of the Interior would take about 133.88 acres of Tribe-owned land into trust for the Tribe, making it part of the Muscogee Creek Indian Reservation. The bill bars gaming activities on that land."
+ },
  "hr-9436": {
   "model": "claude-haiku-5-5",
   "one_sentence": "Would extend from 2028 to 2035 the deadline for federal regulators to issue rules protecting endangered Atlantic large whales from lobster and crab fishing gear.",
   "short": "The bill pushes back the deadline for the National Marine Fisheries Service to issue new regulations protecting the endangered Atlantic large whale from certain lobster and crab fishing gear, moving it from 2028 to 2035. Under current law, those regulations must require the American lobster and Jonah crab fisheries to use existing and innovative gear technologies, as appropriate, to reduce the risk of whales becoming entangled."
+ },
+ "hr-9489": {
+  "basis": "summary",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "The bill extends from one year to three years the window in which a military death gratuity or SGLI payment can be contributed to a Roth IRA or Coverdell account without counting toward contribution limits.",
+  "short": "Currently, a military death gratuity or Servicemembers' Group Life Insurance payment can be placed into a Roth IRA or Coverdell education savings account without counting toward annual limits, if the deposit is made within one year of receiving the payment. This bill extends that period to three years. Transition rules would apply to such payments received on or after October 7, 2001, and before the bill is enacted."
  },
  "hr-9497": {
   "model": "claude-haiku-5-5",
@@ -2275,10 +2341,22 @@
   "one_sentence": "The bill would let the Federal Energy Regulatory Commission grant hydropower licensees up to six more years to begin construction, and reinstate certain expired licenses.",
   "short": "The bill applies to hydropower projects licensed before March 13, 2020. Upon a licensee's request, the Federal Energy Regulatory Commission could extend the deadline to begin construction by six years beyond the eight-year extension already allowed under current law. That extension would come in no more than three consecutive two-year periods. The commission could also reinstate certain expired licenses for projects covered by these extensions, effective as of the date they expired."
  },
+ "s-1051": {
+  "basis": "summary",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "This bill would establish the Historic Greenwood District—Black Wall Street National Monument in Tulsa, Oklahoma, to preserve and interpret the area's history, including the 1921 Tulsa Race Massacre.",
+  "short": "The bill would create a national monument in Tulsa's Greenwood District, known as Black Wall Street, once the Department of the Interior acquires enough land. The monument would preserve and interpret resources related to the neighborhood and the Tulsa Race Massacre of 1921, when racial violence killed hundreds of Black residents and displaced thousands. Interior could acquire up to five acres within a specified area and enter into agreements for interpretive, educational, and administrative support. The bill also would temporarily establish a commission to advise Interior on the monument's development and management."
+ },
  "s-1071": {
   "model": "claude-haiku-5-5",
   "one_sentence": "The bill would set policies and authorize funding and personnel levels for Department of Defense, Department of Energy national security, State Department, Coast Guard, and Intelligence Community programs for fiscal year 2026.",
   "short": "The National Defense Authorization Act for Fiscal Year 2026 sets policies and authorities for defense and national security programs for fiscal year 2026. It authorizes procurement of items such as aircraft, ships, and missiles, sets active duty and reserve personnel levels, and covers military health care and compensation. It also includes provisions on defense acquisitions, relations with countries including Israel, Ukraine, and in the Indo-Pacific, cyber operations and artificial intelligence, military construction, and Coast Guard and State Department matters."
+ },
+ "s-1112": {
+  "basis": "summary",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "The bill would let the Interior Department acquire about 6,100 acres of land near Big Bend National Park through donation or exchange and add it to the park.",
+  "short": "The bill authorizes the Department of the Interior to acquire, by donation or exchange, roughly 6,100 acres of land or interests in land identified on a map dated November 2022. Once land is acquired, Interior must revise the park boundary to include it and manage it as part of Big Bend National Park. The Department may not use eminent domain or condemnation to obtain the land."
  },
  "s-1157": {
   "basis": "summary",
@@ -2366,6 +2444,12 @@
   "one_sentence": "The ARTIST Act would stop states from banning the sale, trade, or possession of marine mammal ivory, bone, or baleen legally made by Alaska Natives into handicrafts and clothing.",
   "short": "The bill, also called Alaska's Right to Ivory Sales and Tradition Act, would prohibit states from banning certain marine mammal products made by Alaska Natives. Covered items include marine mammal ivory, bone, and baleen that are legally produced as authentic Alaska Native handicrafts and clothing. Under the bill, states could not block the interstate commerce, importation, sale, transfer, trade, barter, or possession of these items."
  },
+ "s-2563": {
+  "basis": "summary",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "The bill would require the Commerce Department and the Government Accountability Office to review how competitive the U.S. is in attracting foreign direct investment from trusted countries and report findings to Congress.",
+  "short": "The bill directs the Department of Commerce and the Government Accountability Office to review the global competitiveness of the United States in attracting foreign direct investment from responsible private companies based in trusted countries. The review must cover the economic impact of such investment, federal policies that support it, challenges posed by acquisitions by state-owned or state-backed enterprises, including those from countries of concern such as China, and whether federal efforts are adequate. It also addresses trade barriers faced by advanced technology firms. Commerce must report the findings to Congress with recommendations for increasing U.S. competitiveness in attracting this investment."
+ },
  "s-257": {
   "basis": "summary",
   "model": "claude-haiku-5-5",
@@ -2377,6 +2461,12 @@
   "model": "claude-haiku-5-5",
   "one_sentence": "The bill would name the Department of Veterans Affairs medical center in West Haven, Connecticut, after Captain Paul W. \"Bud\" Bucha.",
   "short": "The bill renames the Department of Veterans Affairs medical center in West Haven, Connecticut, as the Captain Paul W. \"Bud\" Bucha Department of Veterans Affairs Medical Center. It also allows the facility to be referred to as the Captain Paul W. \"Bud\" Bucha VA Medical Center. The summary provided does not describe any other changes to the facility's operations or funding."
+ },
+ "s-2754": {
+  "basis": "summary",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "The bill would transfer Forest Service land, water rights, and a dam in Ouray County, Colorado, to the City of Ouray at no cost for public open-space recreation.",
+  "short": "The bill directs the Forest Service to convey to the City of Ouray, Colorado, about 45 acres around Crystal Reservoir, along with the reservoir, Full Moon Dam, and related water rights, at no cost except for necessary surveys. The land must stay open to the public for recreation such as fishing, and it reverts to the United States if used in violation of the conveyance. The city would take responsibility for Full Moon Dam and must avoid unneeded development and harm to upstream wetlands. After the transfer, the Forest Service must recognize a perpetual easement for the Red Mountain Ditch for the city's use related to the reservoir."
  },
  "s-2806": {
   "basis": "summary",
@@ -2394,6 +2484,12 @@
   "model": "claude-haiku-5-5",
   "one_sentence": "This bill would fund most federal agencies at fiscal year 2025 levels through October 31, 2025, or until full-year appropriations are enacted, to avoid a government shutdown.",
   "short": "The bill provides temporary, or continuing, funding for federal agencies for fiscal year 2026, mostly at fiscal year 2025 levels, through the earlier of October 31, 2025, or enactment of the applicable full appropriations act. It also includes additional funding for the Corporation for Public Broadcasting and security for federal officials. Other provisions permanently extend the expanded premium tax credit for health insurance purchased through exchanges, repeal certain health care provisions from the One Big Beautiful Bill Act, and extend several expiring programs on health care, veterans, homeland security, and agriculture."
+ },
+ "s-2887": {
+  "basis": "summary",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "The bill would designate a roughly 2,400-mile route from Chicago, Illinois, to Santa Monica, California, as the Route 66 National Historic Trail.",
+  "short": "The Route 66 National Historic Trail Designation Act would name an approximately 2,400-mile trail, running from Chicago, Illinois, to Santa Monica, California, the Route 66 National Historic Trail. The Department of the Interior would administer the trail in a way that respects and maintains its distinctive character. Interior would have to consult with affected Indian tribes before taking any action with substantial direct impacts on them. The bill also prohibits Interior from using eminent domain or condemnation to carry it out."
  },
  "s-289": {
   "basis": "summary",
@@ -2422,6 +2518,12 @@
   "model": "claude-haiku-5-5",
   "one_sentence": "The Local Access to Courts Act would add College Station, Texas, and El Centro, California, to the places where federal court must be held in their respective districts.",
   "short": "The bill adds College Station to the list of locations where federal court must be held in the Galveston Division of the Southern District of Texas. It also adds El Centro to the list of locations where federal court must be held in the Southern District of California."
+ },
+ "s-3257": {
+  "basis": "summary",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "The bill would require the FAA to review and update its rules on pilot and air traffic controller mental health, including how they can seek help and how mental health special issuances are handled.",
+  "short": "The bill directs the Federal Aviation Administration to review and update its regulations and policies on mental health for pilots and air traffic controllers, encouraging them to seek help and disclose conditions, and to carry out the 2024 recommendations of a related rulemaking committee. It also requires periodic review of special issuances, which allow people with disqualifying medical conditions to serve, and considers reclassifying certain mental health medications and improving aviation medical examiner training. The bill authorizes recruiting and training more aviation medical examiners and requires a public information campaign to reduce stigma around seeking mental health care."
  },
  "s-3258": {
   "basis": "summary",
@@ -2479,6 +2581,12 @@
   "model": "claude-haiku-5-5",
   "one_sentence": "The bill would extend and modify federal programs that give competitive research and development awards to small businesses, adding security risk reviews and other changes.",
   "short": "The act reauthorizes the Small Business Innovation Research and Small Business Technology Transfer programs through fiscal year 2031, which fund research projects by domestic small businesses that could be commercialized. It requires federal agencies to evaluate the security risks of applicants, and to explain the basis if an application is denied for security reasons. It also caps how many proposals a small business may submit per fiscal year and expands training for contracting staff on commercialization awards, and it creates additional Phase II awards for critical technology areas for businesses that show effective technology and receive matching funds."
+ },
+ "s-432": {
+  "basis": "summary",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "This bill would establish the Fort Ontario Holocaust Refugee Shelter National Historical Park in New York to preserve and tell the stories of World War II refugees housed at Fort Ontario.",
+  "short": "The bill creates a national historical park at Fort Ontario in New York, but only after the Department of the Interior acquires enough land for it. The park would preserve and explain the history of World War II refugees who were housed at the fort. Under the bill, Interior could acquire land within the park boundary and make agreements about historic resources on nearby nonfederal land, as long as public access is ensured. Interior would also have to complete a general management plan for the park within a set time period."
  },
  "s-4394": {
   "basis": "summary",
@@ -2572,6 +2680,12 @@
   "model": "claude-haiku-5-5",
   "one_sentence": "Would award a Congressional Gold Medal to recognize the individuals and communities that supported the North Platte Canteen in Nebraska during World War II.",
   "short": "The bill provides for a Congressional Gold Medal to honor the people and communities who gave financial and other support to the North Platte Canteen in North Platte, Nebraska, during World War II. The official summary describes only this award and does not list further details such as the medal's design or funding."
+ },
+ "s-675": {
+  "basis": "summary",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "The bill lets the Interior Department give grants and loan federal artifacts to a foundation to establish a Theodore Roosevelt Presidential Library in Medora, North Dakota.",
+  "short": "The bill authorizes the Department of the Interior to provide grants to the Theodore Roosevelt Presidential Library Foundation for establishing a presidential library in Medora, North Dakota, to offer public materials and educational services about Theodore Roosevelt's life. The foundation must first obtain matching funds from North Dakota or other nonfederal sources before receiving these grants. The grants cannot be used for the library's maintenance or operations. The bill also allows Interior to loan federal museum artifacts and objects relating to Roosevelt to the foundation."
  },
  "s-723": {
   "model": "claude-haiku-5-5",
