@@ -228,3 +228,32 @@ Found by the morning check: Senate vote pages said "Sponsored by Rep. Jeff Merkl
 The owner found purple was used too generously. On light slides the second headline line is now dark text with a thick green underline (a green band about a fifth of the letter height, sitting at the baseline), not purple text. Purple is saved for small labels, the swipe bar and the subscribe button. The full green block behind text is for hooks only. Red and blue are never headline colors because they mean party.
 
 On slides that are not about parties (for example "What A Shutdown Means"), a stop red and a warning orange may mark bad outcomes, but use shades that differ from the Republican red. Posts should carry at least one picture made from the record (the floor drawing, a bar, a map), because the owner finds text-only posts weak.
+
+## The Owner's Taste: What His Edits Teach (Started 2026-12-09)
+
+The owner asked that every note and fix he gives be studied and turned into a rule here, so each new piece starts closer to what he wants. Add to this list after every round of his edits. Read it before making anything.
+
+**Words**
+- If he has to ask what a phrase means, it failed. "Take up a resolution" and "bring to the floor" lost him. Write for someone who has never watched Congress. "Deal" beat "agreement." "Bill" beat "measure" and "resolution."
+- A vote is clearest as a plain question with Yes and No under the numbers ("Let the bill to block the deal move ahead?"). Never repeat a word clumsily ("The vote: should the Senate vote").
+- Headlines say what happened ("Effort To Block It Fails"), not a clever angle ("One Vote Apart"). He will ask whether a punchier headline is accurate; have the answer ready and offer accurate alternatives.
+- Cut words. When he says a slide is wordy, do not shrink the type: remove sentences, and turn what is left into a label, a chip or a picture.
+- He rewrites toward short label-and-colon lines and plain nouns ("Government Funding Runs Out").
+
+**What a slide must do**
+- A slide may not raise a question it does not answer. "A shutdown begins" needed "what does that actually mean," so it got its own slide. Before showing a draft, ask of every slide: what will he ask next? Answer it there or on the next slide, and make one slide lead to the next.
+- The most important fact is the biggest thing. He moved "what the vote was" from a small line to the top of the chart.
+- A supporting detail must not become the feature. The date boxes took over a slide about two plans; he had them cut down.
+- Things shown side by side must match: same number of lines, same starting height. He notices when two cards are "not in line."
+- Text-only posts are weak. Lead with a picture made from the record.
+
+**Colour**
+- Colour must match the feeling. Bad news gets a negative colour; a cheerful colour on bad news is wrong.
+- Purple is held back (see Headline Accent On Slides). Green underline for headlines.
+
+**How to work with him**
+- He edits the canvas while work is in progress. Read the saved version before every change and carry his edits over. Never rebuild from an older copy.
+- When he says "colder," go back to the last version he liked and change one thing, not everything.
+- When wording is stuck, give the full numbered list of options, including ones already tried, and let him pick a number.
+- Show colour and layout choices as pictures side by side rather than describing them.
+- He will ask "is that accurate" about anything new. Check each line before showing it and say which lines are confirmed and against what.

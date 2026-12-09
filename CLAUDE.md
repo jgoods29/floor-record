@@ -101,3 +101,7 @@ A chat cannot open the Clerk's or the Senate's roll call pages by address, so th
 Added 2026-12-03. The site is driven by recorded votes, so a bill that moves without one (unanimous consent, voice vote, signature, veto) changed nothing on the site, and hand-written lines like "It now goes to the Senate" went stale. Every build now writes `watch.json` (`floorrecord/watch.py`): hand-written lines that no longer match the official record, bills that moved after their last recorded vote, and recently voted bills whose status has not been refreshed. It is published at `https://floortherecord.com/watch.json`.
 
 Two scheduled chats read it: the morning accuracy check (6:49 am Central) and an evening check (5:47 pm Central) that reports what changed during the day. Both report only. See "Lines About What Happens Next" in STYLE.md.
+
+## Learn From The Owner's Edits
+
+After every round of notes or hand edits from the owner (on a canvas, an email, a page), compare his version with yours, work out what each change says about his taste, and add the lesson to "The Owner's Taste" in STYLE.md in the same sitting. Read that section before starting any new post, email or page. This is a standing instruction from the owner (2026-12-09).
