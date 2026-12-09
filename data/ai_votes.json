@@ -3749,6 +3749,18 @@
   "plain": "The House passed a bill, 379 to 23, to extend the Terrorism Risk Insurance Program through 2034. The program covers a portion of losses that private insurers face from terrorism-related property and casualty claims.",
   "v": 2
  },
+ "2026-342": {
+  "model": "claude-haiku-5-5",
+  "name": "Theodore Roosevelt Presidential Library Act",
+  "plain": "The House passed a bill, 390 to 31, that would let the Interior Department give grants and loan federal artifacts to a foundation building a Theodore Roosevelt presidential library in Medora, North Dakota. The grants could not pay for the library's maintenance or operations and required matching nonfederal funds.",
+  "v": 2
+ },
+ "2026-343": {
+  "model": "claude-haiku-5-5",
+  "name": "Concurrence on Senate Amendment to H.R. 1520",
+  "plain": "The House voted 344 to 74 to approve a resolution, using a fast-track process requiring two-thirds support, that agrees to a Senate change to the bill H.R. 1520. The official facts do not describe what the bill would do.",
+  "v": 2
+ },
  "2026-35": {
   "model": "claude-haiku-5-5",
   "name": "House Debate Rules for Three Measures",
@@ -6831,6 +6843,12 @@
   "model": "claude-haiku-5-5",
   "name": "Blocking Debate on Saudi Nuclear Cooperation Agreement",
   "plain": "The Senate voted on whether to begin considering a resolution to block a civilian nuclear cooperation agreement between the United States and Saudi Arabia. The vote was 49 in favor and 50 against, so the Senate did not take up the resolution.",
+  "v": 1
+ },
+ "s2026-299": {
+  "model": "claude-haiku-5-5",
+  "name": "Senate Vote on Starting Work on FY2027 Budget Resolution",
+  "plain": "The Senate voted 40 to 58 on whether to begin work on the congressional budget resolution setting federal spending and revenue targets for fiscal year 2027 and later years. The motion was rejected, so the Senate did not take up the resolution.",
   "v": 1
  },
  "s2026-35": {

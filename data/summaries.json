@@ -2721,6 +2721,12 @@
   "one_sentence": "This concurrent resolution sets the federal budget framework for fiscal year 2026 and budget levels through 2035, and directs four committees to draft reconciliation legislation adding no more than $70 billion to the deficit.",
   "short": "The resolution sets out recommended federal revenue, spending, deficit, and debt levels for fiscal year 2026 and projected levels for fiscal years 2027 through 2035. It instructs the House Homeland Security and Judiciary Committees and the Senate Homeland Security and Governmental Affairs and Judiciary Committees to submit recommendations by May 15, 2026, for legislation that would increase the deficit by no more than $70 billion over those years. It also creates reserve funds for certain reconciliation and immigration and border security legislation and sets budget enforcement rules for both chambers."
  },
+ "sconres-40": {
+  "basis": "summary",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "This concurrent resolution sets Congress's budget framework for federal spending and revenue in fiscal year 2027 and budget targets through fiscal year 2036.",
+  "short": "The resolution establishes the congressional budget for the federal government for fiscal year 2027 and sets budget levels for fiscal years 2028 through 2036. It recommends amounts for federal revenues, spending, deficits, and public debt, along with major categories of government spending. It also sets budget enforcement rules, including treatment of certain Social Security Administration and U.S. Postal Service administrative expenses and special adjustments for items such as disaster relief and wildfire suppression."
+ },
  "sconres-7": {
   "basis": "summary",
   "model": "claude-haiku-5-5",
