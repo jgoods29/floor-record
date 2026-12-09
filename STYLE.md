@@ -222,3 +222,9 @@ Found by the morning check: Senate vote pages said "Sponsored by Rep. Jeff Merkl
 - A vote to take up a resolution is named for what was voted on ("Senate Vote To Take Up Resolution Against Saudi Nuclear Agreement"), not "Blocking Debate On", which can be read two ways.
 - A link in the Trending row (`data/pulse.json`) must point to a page that exists in the build. A bill page disappears when the bill drops off the schedule with no vote. The morning check looks for this.
 - Bill status for bills voted on in the Senate, and bills on the House schedule, is refreshed every 2 days (it was 7), so `watch.json` is not blind to them.
+
+## Headline Accent On Slides (Decided 2026-12-09)
+
+The owner found purple was used too generously. On light slides the second headline line is now dark text with a thick green underline (a green band about a fifth of the letter height, sitting at the baseline), not purple text. Purple is saved for small labels, the swipe bar and the subscribe button. The full green block behind text is for hooks only. Red and blue are never headline colors because they mean party.
+
+On slides that are not about parties (for example "What A Shutdown Means"), a stop red and a warning orange may mark bad outcomes, but use shades that differ from the Republican red. Posts should carry at least one picture made from the record (the floor drawing, a bar, a map), because the owner finds text-only posts weak.
