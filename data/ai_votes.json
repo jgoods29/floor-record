@@ -3737,6 +3737,18 @@
   "plain": "The House voted 212 to 210 to end debate and move to a final vote on procedural rules for three measures: one on state use of funds for pregnancy centers, one requiring colleges to share information on rights and resources for pregnant students, and one to disapprove a federal rule on withdrawing land in three Minnesota counties. This was a procedural vote, not a vote on the measures themselves.",
   "v": 2
  },
+ "2026-340": {
+  "model": "claude-haiku-5-5",
+  "name": "Public Safety Officers' Benefits Program Expansion Act",
+  "plain": "The House passed the bill 392 to 8, sending it through a fast-track process that required two-thirds approval. The bill sets deadlines for processing benefit claims for public safety officers killed or injured in the line of duty, and requires more outreach and reporting on the program.",
+  "v": 2
+ },
+ "2026-341": {
+  "model": "claude-haiku-5-5",
+  "name": "Terrorism Risk Insurance Program Reauthorization Act of 2026",
+  "plain": "The House passed a bill, 379 to 23, to extend the Terrorism Risk Insurance Program through 2034. The program covers a portion of losses that private insurers face from terrorism-related property and casualty claims.",
+  "v": 2
+ },
  "2026-35": {
   "model": "claude-haiku-5-5",
   "name": "House Debate Rules for Three Measures",
@@ -6813,6 +6825,12 @@
   "model": "claude-haiku-5-5",
   "name": "Resolution to confirm a batch of nominations together",
   "plain": "The Senate approved a resolution that lets it consider several pending government nominations as a single group rather than one at a time. The vote was 51 in favor and 43 against, with all Republicans voting yes and Democrats voting no.",
+  "v": 1
+ },
+ "s2026-298": {
+  "model": "claude-haiku-5-5",
+  "name": "Blocking Debate on Saudi Nuclear Cooperation Agreement",
+  "plain": "The Senate voted on whether to begin considering a resolution to block a civilian nuclear cooperation agreement between the United States and Saudi Arabia. The vote was 49 in favor and 50 against, so the Senate did not take up the resolution.",
   "v": 1
  },
  "s2026-35": {

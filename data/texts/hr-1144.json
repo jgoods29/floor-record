@@ -1,0 +1,35 @@
+{
+ "checked": "2026-12-09",
+ "compare": null,
+ "review": false,
+ "versions": [
+  {
+   "chars": 37612,
+   "code": "ih",
+   "full_text": true,
+   "parts": [
+    [
+     "Title I",
+     "COMBATING TRAFFICKING IN PERSONS IN THE UNITED STATES",
+     ""
+    ],
+    [
+     "Title II",
+     "FIGHTING HUMAN TRAFFICKING ABROAD",
+     ""
+    ],
+    [
+     "Title III",
+     "AUTHORIZATION OF APPROPRIATIONS",
+     ""
+    ]
+   ],
+   "sections": 14,
+   "short_titles": [
+    "Frederick Douglass Trafficking Victims Prevention and Protection Reauthorization Act of 2025"
+   ],
+   "stage": "As introduced in the House",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr1144ih/html/BILLS-119hr1144ih.htm"
+  }
+ ]
+}

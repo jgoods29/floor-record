@@ -1,0 +1,37 @@
+{
+ "checked": "2026-12-09",
+ "compare": {
+  "earlier": "is",
+  "from_earlier": 0.76,
+  "kept": 0.903,
+  "later": "es",
+  "verdict": "similar"
+ },
+ "review": false,
+ "versions": [
+  {
+   "chars": 13062,
+   "code": "is",
+   "full_text": true,
+   "parts": [],
+   "sections": 5,
+   "short_titles": [
+    "Falun Gong and Victims of Forced Organ Harvesting Protection Act"
+   ],
+   "stage": "As introduced in the Senate",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119s4009is/html/BILLS-119s4009is.htm"
+  },
+  {
+   "chars": 16097,
+   "code": "es",
+   "full_text": true,
+   "parts": [],
+   "sections": 7,
+   "short_titles": [
+    "Falun Gong and Victims of Forced Organ Harvesting Protection Act"
+   ],
+   "stage": "As passed by the Senate",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119s4009es/html/BILLS-119s4009es.htm"
+  }
+ ]
+}

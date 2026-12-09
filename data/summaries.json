@@ -308,6 +308,12 @@
   "one_sentence": "The bill would amend federal law to prohibit certain government officials, along with their spouses and dependents, from trading stocks.",
   "short": "The measure would amend chapter 131 of title 5 of the U.S. Code. Its stated purpose is to prohibit certain government officials and their spouses and dependents from trading stocks. The official summary is not available, so the bill's specific covered officials and enforcement details cannot be described from the material provided."
  },
+ "hr-1144": {
+  "basis": "summary",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "This bill extends federal programs that combat international human trafficking through 2029, creates a new victim reintegration program, and updates the government's anti-trafficking framework.",
+  "short": "The bill reauthorizes through fiscal year 2029 federal programs at several agencies that combat international trafficking and modern slavery, and it reauthorizes International Megan's Law, which requires sex offenders to report certain intended foreign travel. It authorizes the Department of Health and Human Services to run a new program helping trafficking victims integrate or reintegrate into society. It also requires the State Department's Trafficking in Persons Report to cover trafficking for organ removal, changes the rules for the Tier 2 Watch List, and calls for counter-trafficking efforts to be further built into U.S. foreign assistance."
+ },
  "hr-1156": {
   "model": "claude-haiku-5-5",
   "one_sentence": "The bill would extend from five to ten years the deadline for federal criminal and civil fraud actions involving several COVID-19-era unemployment insurance programs.",
@@ -685,6 +691,12 @@
   "model": "claude-haiku-5-5",
   "one_sentence": "This bill extends through fiscal year 2030 federal grant programs that help fund health care services and networks in rural areas.",
   "short": "The bill reauthorizes, through fiscal year 2030, Health Resources and Services Administration grant programs that fund health care providers in rural areas. The grants cover expanding health care services, developing integrated networks of local health care organizations, and improving the quality of services provided by small rural providers. For grants that expand services or develop networks, the bill requires the agency to ensure funds are used to meet the needs of underserved populations and to involve those populations in planning and carrying out the activities."
+ },
+ "hr-255": {
+  "basis": "summary",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "This bill would rename the Department of Veterans Affairs community-based outpatient clinic in Lubbock, Texas, as the General Bernie Mittemeyer VA Clinic.",
+  "short": "The bill designates the Department of Veterans Affairs community-based outpatient clinic in Lubbock, Texas, with the name \"General Bernie Mittemeyer VA Clinic.\" The official materials describe only this naming change and do not include further provisions. They do not say who General Bernie Mittemeyer is or why the clinic was chosen for the name."
  },
  "hr-2550": {
   "model": "claude-haiku-5-5",
@@ -2085,6 +2097,12 @@
   "model": "claude-haiku-5-5",
   "one_sentence": "This House resolution sets the terms for floor consideration of three bills concerning congressional stock restrictions, worker classification for direct sellers and real estate agents, and the franchise business model.",
   "short": "This resolution provides for House floor consideration of three separate bills. The first, H.R. 11142, concerns restrictions on stocks held by Members of Congress and their spouses and dependents. The second, H.R. 3495, would amend the Fair Labor Standards Act to clarify how \"employee\" is defined for direct sellers and real estate agents. The third, H.R. 5267, concerns preserving the franchise business model. The official summary does not describe the specific provisions of the three bills themselves."
+ },
+ "hres-1684": {
+  "basis": "summary",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "This resolution would impeach President Donald Trump for high crimes and misdemeanors, citing three articles that allege he waged war in violation of the War Powers Resolution of 1973.",
+  "short": "The resolution sets out three articles of impeachment against President Donald Trump. Each article charges that he waged war in contravention of a different section of the War Powers Resolution of 1973: section 2(c), section 5(c), and section 5(b). The War Powers Resolution governs how the president may commit U.S. armed forces to hostilities and requires reporting to Congress."
  },
  "hres-177": {
   "model": "claude-haiku-5-5",

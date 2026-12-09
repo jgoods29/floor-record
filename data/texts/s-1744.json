@@ -1,0 +1,37 @@
+{
+ "checked": "2026-12-09",
+ "compare": {
+  "earlier": "is",
+  "from_earlier": 0.672,
+  "kept": 0.716,
+  "later": "es",
+  "verdict": "similar"
+ },
+ "review": false,
+ "versions": [
+  {
+   "chars": 6834,
+   "code": "is",
+   "full_text": true,
+   "parts": [],
+   "sections": 3,
+   "short_titles": [
+    "Providing Our Regional Companions Upgraded Protection in Nefarious Environments Act"
+   ],
+   "stage": "As introduced in the Senate",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119s1744is/html/BILLS-119s1744is.htm"
+  },
+  {
+   "chars": 7368,
+   "code": "es",
+   "full_text": true,
+   "parts": [],
+   "sections": 5,
+   "short_titles": [
+    "Providing Our Regional Companions Upgraded Protection in Nefarious Environments Act"
+   ],
+   "stage": "As passed by the Senate",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119s1744es/html/BILLS-119s1744es.htm"
+  }
+ ]
+}
