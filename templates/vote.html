@@ -35,7 +35,7 @@
 </div>
 {% if v.info.plain %}<p class="lede">{{ v.info.plain }}</p>{% endif %}
 {% set tg %}{{ m.tags(v) }}{% if v.info.source == 'ai' %}<span class="tag proc">Headline written by AI</span>{% endif %}{% endset %}{% if tg|trim %}<div class="tags">{{ tg }}</div>{% endif %}
-<p class="nl-fine">{% if bill %}<a href="{{ root }}{{ c }}bills/{{ v.slug }}/">{{ bill.label }}</a> · {% endif %}{{ v.question }} · <a href="{{ v.source }}">Official record: {{ ch.clerk }}, {{ ch.roll }} {{ v.roll }}{% if v.time %}, {{ v.time }} ET{% endif %}</a>{% if v.info.title and v.info.title != v.info.name %} · Official title: {{ v.info.title }}{% endif %}{% if sponsor %} · Sponsored by <a href="{{ root }}{{ c }}members/{{ sponsor.bioguide }}/">Rep. {{ sponsor.name }}</a>{% endif %}</p>
+<p class="nl-fine">{% if bill %}<a href="{{ root }}{{ c }}bills/{{ v.slug }}/">{{ bill.label }}</a> · {% endif %}{{ v.question }} · <a href="{{ v.source }}">Official record: {{ ch.clerk }}, {{ ch.roll }} {{ v.roll }}{% if v.time %}, {{ v.time }} ET{% endif %}</a>{% if v.info.title and v.info.title != v.info.name %} · Official title: {{ v.info.title }}{% endif %}{% if sponsor %} · Sponsored by <a href="{{ root }}{{ c }}members/{{ sponsor.bioguide }}/">{{ 'Sen.' if ch.name == 'Senate' else 'Rep.' }} {{ sponsor.name }}</a>{% endif %}</p>
 </div>
 </div>
 

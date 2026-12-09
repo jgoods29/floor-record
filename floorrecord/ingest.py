@@ -451,7 +451,7 @@ def ingest_bills(votes, congress, log=print, limit=400, also=()):
         if slug not in bills or is_recent:
             wanted[slug] = parsed
     for slug in also:  # bills on the posted schedule that have not had a vote yet
-        if slug and (slug not in bills or bills[slug].get("fetched", "") < date.fromordinal(recent_cutoff + 23).isoformat()):
+        if slug and (slug not in bills or bills[slug].get("fetched", "") < date.fromordinal(recent_cutoff + 28).isoformat()):
             kind, number = slug.rsplit("-", 1)
             wanted[slug] = (kind, int(number))
     done = 0

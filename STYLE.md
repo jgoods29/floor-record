@@ -214,3 +214,11 @@ From the owner's edits to the first one:
 - A label and colon reads better than a sentence: "On The Clock: The Epstein Files Bill".
 - On a date about a possible veto, say what a veto triggers ("A veto sends it back to Congress, where two-thirds of the House and Senate can pass it anyway") instead of the fine print about Congress being in session.
 - The Monday email leads with the bills on the House list (hand-picked in `data/week_ahead.json`), not a mirror of the post.
+
+## Senators Are "Sen.", Representatives Are "Rep." (December 9, 2026)
+
+Found by the morning check: Senate vote pages said "Sponsored by Rep. Jeff Merkley", and every senator's page description said "Rep." and "House record". The label now follows the chamber of the page. When a template names a member's title or chamber, take it from the chamber, never type it in.
+
+- A vote to take up a resolution is named for what was voted on ("Senate Vote To Take Up Resolution Against Saudi Nuclear Agreement"), not "Blocking Debate On", which can be read two ways.
+- A link in the Trending row (`data/pulse.json`) must point to a page that exists in the build. A bill page disappears when the bill drops off the schedule with no vote. The morning check looks for this.
+- Bill status for bills voted on in the Senate, and bills on the House schedule, is refreshed every 2 days (it was 7), so `watch.json` is not blind to them.

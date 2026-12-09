@@ -1,6 +1,6 @@
 {% extends "base.html" %}{% import "_m.html" as m with context %}
 {% block title %}{{ p.name }} ({{ p.party }}-{{ p.state }}) voting record · {{ site.site_name }}{% endblock %}
-{% block desc %}How Rep. {{ p.name }} votes: with or against the party, vote by vote, from the official House record.{% endblock %}
+{% block desc %}How {{ 'Sen.' if ch.name == 'Senate' else 'Rep.' }} {{ p.name }} votes: with or against the party, vote by vote, from the official {{ ch.name }} record.{% endblock %}
 {% macro mrow(r) %}
 <a class="vrow" href="{{ root }}{{ r.v.pre }}votes/{{ r.v.id }}/">
 <span class="when">{{ r.v.date|nicedate }}</span>

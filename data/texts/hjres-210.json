@@ -1,10 +1,10 @@
 {
- "checked": "2026-11-17",
+ "checked": "2026-12-09",
  "compare": {
-  "earlier": "ih",
-  "from_earlier": 0.758,
-  "kept": 0.645,
-  "later": "eh",
+  "earlier": "eh",
+  "from_earlier": 0.584,
+  "kept": 0.725,
+  "later": "enr",
   "verdict": "similar"
  },
  "review": false,
@@ -28,6 +28,16 @@
    "short_titles": [],
    "stage": "As passed by the House",
    "url": "https://www.govinfo.gov/content/pkg/BILLS-119hjres210eh/html/BILLS-119hjres210eh.htm"
+  },
+  {
+   "chars": 1470,
+   "code": "enr",
+   "full_text": true,
+   "parts": [],
+   "sections": 0,
+   "short_titles": [],
+   "stage": "As sent to the President",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119hjres210enr/html/BILLS-119hjres210enr.htm"
   }
  ]
 }
