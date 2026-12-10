@@ -1,0 +1,336 @@
+{
+ "checked": "2026-12-10",
+ "compare": null,
+ "review": false,
+ "versions": [
+  {
+   "chars": 1833108,
+   "code": "ih",
+   "full_text": true,
+   "parts": [
+    [
+     "Title I",
+     "COMMODITIES",
+     ""
+    ],
+    [
+     "Subtitle A",
+     "Commodity Policy",
+     ""
+    ],
+    [
+     "Subtitle B",
+     "Dairy",
+     ""
+    ],
+    [
+     "Subtitle C",
+     "Supplemental Agricultural Disaster Assistance",
+     ""
+    ],
+    [
+     "Subtitle D",
+     "Administration",
+     ""
+    ],
+    [
+     "Title II",
+     "CONSERVATION",
+     ""
+    ],
+    [
+     "Subtitle A",
+     "Definitions",
+     ""
+    ],
+    [
+     "Subtitle B",
+     "Conservation Reserve Program",
+     ""
+    ],
+    [
+     "Subtitle C",
+     "Environmental Quality Incentives Program",
+     ""
+    ],
+    [
+     "Subtitle D",
+     "Conservation Stewardship Program",
+     ""
+    ],
+    [
+     "Subtitle E",
+     "Other Conservation Programs",
+     ""
+    ],
+    [
+     "Subtitle F",
+     "Funding and Administration",
+     ""
+    ],
+    [
+     "Subtitle G",
+     "Conservation Easement Programs CHAPTER 1--AGRICULTURAL CONSERVATION EASEMENT PROGRAM",
+     ""
+    ],
+    [
+     "Subtitle H",
+     "Regional Conservation Partnership Program",
+     ""
+    ],
+    [
+     "Subtitle I",
+     "Repeals and Transitions",
+     ""
+    ],
+    [
+     "Title III",
+     "TRADE",
+     ""
+    ],
+    [
+     "Subtitle A",
+     "Food for Peace Act",
+     ""
+    ],
+    [
+     "Subtitle B",
+     "Agricultural Trade Act of 1978",
+     ""
+    ],
+    [
+     "Subtitle C",
+     "Other Agricultural Trade Laws",
+     ""
+    ],
+    [
+     "Subtitle D",
+     "Other Trade Matters",
+     ""
+    ],
+    [
+     "Title IV",
+     "NUTRITION",
+     ""
+    ],
+    [
+     "Subtitle A",
+     "Supplemental Nutrition Assistance Program",
+     ""
+    ],
+    [
+     "Subtitle B",
+     "Commodity Distribution Programs",
+     ""
+    ],
+    [
+     "Subtitle C",
+     "Miscellaneous",
+     ""
+    ],
+    [
+     "Title V",
+     "CREDIT",
+     ""
+    ],
+    [
+     "Subtitle A",
+     "Farm Credit System",
+     ""
+    ],
+    [
+     "Subtitle B",
+     "Farm Ownership and Operating Loans",
+     ""
+    ],
+    [
+     "Subtitle C",
+     "Administrative Provisions",
+     ""
+    ],
+    [
+     "Title VI",
+     "RURAL DEVELOPMENT",
+     ""
+    ],
+    [
+     "Subtitle A",
+     "Improving Health Outcomes in Rural America",
+     ""
+    ],
+    [
+     "Subtitle B",
+     "Connecting Rural Americans to High Speed Broadband",
+     ""
+    ],
+    [
+     "Subtitle C",
+     "Miscellaneous",
+     ""
+    ],
+    [
+     "Subtitle D",
+     "Additional Amendments to the Consolidated Farm and Rural",
+     ""
+    ],
+    [
+     "Subtitle E",
+     "Additional Amendments to the Rural Electrification Act of",
+     ""
+    ],
+    [
+     "Title VII",
+     "RESEARCH, EXTENSION, AND RELATED MATTERS",
+     ""
+    ],
+    [
+     "Subtitle A",
+     "National Agricultural Research, Extension, and Teaching",
+     ""
+    ],
+    [
+     "Subtitle B",
+     "Food, Agriculture, Conservation, and Trade Act of 1990",
+     ""
+    ],
+    [
+     "Subtitle C",
+     "Agricultural Research, Extension, and Education Reform Act",
+     ""
+    ],
+    [
+     "Subtitle D",
+     "Food, Conservation, and Energy Act of 2008",
+     ""
+    ],
+    [
+     "Subtitle E",
+     "Amendments to Other Laws",
+     ""
+    ],
+    [
+     "Subtitle F",
+     "Other Matters",
+     ""
+    ],
+    [
+     "Title VIII",
+     "FORESTRY",
+     ""
+    ],
+    [
+     "Subtitle A",
+     "Cooperative Forestry Assistance Act of 1978",
+     ""
+    ],
+    [
+     "Subtitle B",
+     "Healthy Forests Restoration Act of 2003",
+     ""
+    ],
+    [
+     "Subtitle C",
+     "Other Forestry Programs",
+     ""
+    ],
+    [
+     "Subtitle D",
+     "Forest Management PART I--NATIONAL FOREST SYSTEM MANAGEMENT",
+     ""
+    ],
+    [
+     "Subtitle E",
+     "Other Matters",
+     ""
+    ],
+    [
+     "Subtitle F",
+     "White Oak Resilience",
+     ""
+    ],
+    [
+     "Title IX",
+     "ENERGY",
+     ""
+    ],
+    [
+     "Title X",
+     "HORTICULTURE, MARKETING, AND REGULATORY REFORM",
+     ""
+    ],
+    [
+     "Subtitle A",
+     "Horticulture",
+     ""
+    ],
+    [
+     "Subtitle B",
+     "Marketing",
+     ""
+    ],
+    [
+     "Subtitle C",
+     "Regulatory Reform PART I--FEDERAL INSECTICIDE, FUNGICIDE, AND RODENTICIDE ACT",
+     ""
+    ],
+    [
+     "Title XI",
+     "CROP INSURANCE",
+     ""
+    ],
+    [
+     "Title XII",
+     "MISCELLANEOUS PROVISIONS",
+     ""
+    ],
+    [
+     "Subtitle A",
+     "Livestock and Other Animals PART I--ANIMAL HEALTH AND PRODUCTION",
+     ""
+    ],
+    [
+     "Subtitle B",
+     "Department of Agriculture Reorganization Act of 1994",
+     ""
+    ],
+    [
+     "Subtitle C",
+     "Office of Homeland Security",
+     ""
+    ],
+    [
+     "Subtitle D",
+     "National Security",
+     ""
+    ],
+    [
+     "Subtitle E",
+     "Fertilizer",
+     ""
+    ],
+    [
+     "Subtitle F",
+     "Other Miscellaneous Provisions",
+     ""
+    ],
+    [
+     "Subtitle G",
+     "United States Grain Standards Reauthorization",
+     ""
+    ],
+    [
+     "Subtitle H",
+     "Nationwide Consumer and Fuel Retailer Choice Act",
+     ""
+    ]
+   ],
+   "sections": 515,
+   "short_titles": [
+    "Farm, Food, and National Security Act of 2026",
+    "White Oak Resilience Act"
+   ],
+   "stage": "As introduced in the House",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11270ih/html/BILLS-119hr11270ih.htm"
+  }
+ ]
+}

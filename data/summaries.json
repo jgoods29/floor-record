@@ -2200,6 +2200,24 @@
   "one_sentence": "This resolution would impeach President Donald Trump for high crimes and misdemeanors, citing three articles that allege he waged war in violation of the War Powers Resolution of 1973.",
   "short": "The resolution sets out three articles of impeachment against President Donald Trump. Each article charges that he waged war in contravention of a different section of the War Powers Resolution of 1973: section 2(c), section 5(c), and section 5(b). The War Powers Resolution governs how the president may commit U.S. armed forces to hostilities and requires reporting to Congress."
  },
+ "hres-1691": {
+  "basis": "title",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "This resolution sets the House rules for debating two bills: one authorizing fiscal year 2027 defense spending and personnel levels, and one reauthorizing a foreign intelligence surveillance law.",
+  "short": "The measure is a procedural resolution that provides for House consideration of two separate bills. The first, H.R. 11244, would authorize appropriations for fiscal year 2027 for Department of Defense military activities, military construction, and Department of Energy defense activities, and would set military personnel strengths for that year. The second, H.R. 11245, would reauthorize Title VII of the Foreign Intelligence Surveillance Act of 1978. The official summary available for this resolution is empty, so the description above is based only on its title."
+ },
+ "hres-1692": {
+  "basis": "title",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "This House resolution sets the terms for floor debate on S. 4668, a bill about student athlete name, image, and likeness rights and fair competition in college sports.",
+  "short": "The measure is a procedural resolution that provides for House consideration of S. 4668, a bill described in its title as protecting the name, image, and likeness rights of student athletes and providing protections for them. The title also says the bill aims to promote fair competition among intercollegiate athletics and includes other purposes. The official summary is not available, so this description does not state the specific provisions of the underlying bill."
+ },
+ "hres-1693": {
+  "basis": "title",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "This is a procedural resolution that sets the terms for House floor debate on H.R. 11270, a bill to reform and continue Department of Agriculture programs through fiscal year 2031.",
+  "short": "The measure is a House procedural resolution providing for consideration of H.R. 11270, a bill concerning agricultural and other Department of Agriculture programs through fiscal year 2031. The official title describes the bill's general aim of reforming and continuing these programs, but no official summary of its specific provisions is available. Based on the available material, this document does not describe the bill's individual changes."
+ },
  "hres-177": {
   "model": "claude-haiku-5-5",
   "one_sentence": "This House resolution sets procedural rules for floor debate on three joint resolutions that would disapprove of federal agency rules on appliance energy standards, rubber tire manufacturing emissions, and marine archaeological resources.",

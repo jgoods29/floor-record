@@ -1,0 +1,110 @@
+{
+ "checked": "2026-12-10",
+ "compare": null,
+ "review": false,
+ "versions": [
+  {
+   "chars": 259619,
+   "code": "eh",
+   "full_text": true,
+   "parts": [
+    [
+     "Division A",
+     "FURTHER CONTINUING APPROPRIATIONS ACT, 2027",
+     "A"
+    ],
+    [
+     "Division B",
+     "LEGISLATIVE BRANCH APPROPRIATIONS ACT, 2027",
+     "B"
+    ],
+    [
+     "Division C",
+     "MILITARY CONSTRUCTION, VETERANS AFFAIRS, AND RELATED AGENCIES APPROPRIATIONS ACT, 2027",
+     "C"
+    ],
+    [
+     "Division D",
+     "HEALTH",
+     "D"
+    ],
+    [
+     "Division E",
+     "OTHER MATTERS",
+     "E"
+    ],
+    [
+     "Division F",
+     "FURTHER SURFACE TRANSPORTATION EXTENSION ACT",
+     "F"
+    ],
+    [
+     "Division G",
+     "CHARLOTTE WOODWARD ORGAN TRANSPLANT DISCRIMINATION PREVENTION ACT",
+     "G"
+    ],
+    [
+     "Division H",
+     "DEPARTMENT OF VETERANS AFFAIRS EXTENDERS",
+     "H"
+    ],
+    [
+     "Division I",
+     "MISCELLANEOUS",
+     "I"
+    ],
+    [
+     "Title I",
+     "LEGISLATIVE BRANCH SENATE",
+     "B"
+    ],
+    [
+     "Title I",
+     "PUBLIC HEALTH AND OTHER EXTENDERS",
+     "D"
+    ],
+    [
+     "Title II",
+     "HUMAN SERVICES",
+     "D"
+    ],
+    [
+     "Title III",
+     "MEDICARE",
+     "D"
+    ],
+    [
+     "Title I",
+     "HEALTH CARE MATTERS",
+     "H"
+    ],
+    [
+     "Title II",
+     "BENEFITS",
+     "H"
+    ],
+    [
+     "Title III",
+     "HOUSING",
+     "H"
+    ],
+    [
+     "Title IV",
+     "OTHER MATTERS",
+     "H"
+    ]
+   ],
+   "sections": 42,
+   "short_titles": [
+    "Further Continuing Appropriations, Legislative Branch, Military Construction and Veterans Affairs, and Extensions Act, 2027",
+    "Further Continuing Appropriations Act, 2027",
+    "Legislative Branch Appropriations Act, 2027",
+    "Military Construction, Veterans Affairs, and Related Agencies Appropriations Act, 2027",
+    "Further Surface Transportation Extension Act of 2026",
+    "Charlotte Woodward Organ Transplant Discrimination Prevention Act"
+   ],
+   "stage": "As passed by the House",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119hres1689eh/html/BILLS-119hres1689eh.htm"
+  }
+ ]
+}
