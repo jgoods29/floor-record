@@ -314,6 +314,12 @@
   "one_sentence": "The bill would let General Services Administration multiple award schedule contracts and orders be evaluated on best value instead of lowest overall cost, when the GSA finds that serves the government's interests.",
   "short": "The bill concerns the General Services Administration's multiple award schedule program, which gives federal agencies a simplified way to buy commercial supplies and services. Under the bill, contracts and orders could be judged on best value, meaning non-cost factors can be considered alongside price, rather than only on lowest overall cost. The GSA would make this choice when it determines that it is in the best interests of the federal government."
  },
+ "hr-11235": {
+  "basis": "summary",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "This bill would generally bar the President, Vice President, members of Congress, Supreme Court Justices, and certain family members from buying individual stocks, and would require advance public notice before they sell.",
+  "short": "Covered officials and their spouses and dependent children would be prohibited from buying securities issued by publicly traded companies, though some investments such as widely held funds and automatic dividend reinvestment are exempt. Before selling a covered investment, an official would have to file a notice of intent with a designated office, 7 to 14 days in advance, for online publication, and withdraw it if they decide not to sell. Violations would carry a fee of at least $2,000 or 10% of the transaction value, plus any net gain, and purchases would require selling the investment; the fee could not be paid with campaign funds or official funds."
+ },
  "hr-11236": {
   "basis": "summary",
   "model": "claude-haiku-5-5",
