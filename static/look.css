@@ -429,3 +429,6 @@ a.numlink.pc-R:hover, a.numlink.pc-D:hover, a.numlink.pc-I:hover, .nl-score a.nu
   .nl-vcard .split3 .muted { font-size: 14px !important; }
   .nl-vcard .lede { font-size: 17px; line-height: 1.45; }
 }
+
+/* Each party on its own line under a vote total (2026-12-10). */
+.nl-vcard .who-line span { display: block; }
