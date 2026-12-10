@@ -1,9 +1,9 @@
 {
   "_about": "Wording a person has approved. 'pins' puts votes at the top of the home page for 90 days. 'votes' sets the name, outcome and one-line explanation for a vote, and always wins over AI or automatic wording. 'carried' marks a bill the Senate is using to carry a different, larger package: Senate vote pages on or after 'since' show the note in place of the summary of the original bill, and the bill page shows the note at the top. 'bills' holds a one-sentence and a short summary a person wrote from the bill's text; it replaces the AI summary. 'reviewed' lists bills whose text changed a lot and whose summary a person has checked against the latest text, with the date and what was checked. A 'carried' entry may also hold 'upcoming': one line shown in the Week Ahead email when the House schedules a vote on the Senate's version. 'changes' holds hand-written lines for the 'How This Bill Changed' timeline on a bill page: per version code, 'what' (one plain sentence), 'added' and 'kept' (short labels). Write them only after reading that version's text. 'reviewed_votes' is a list of vote ids a person has taken off hold after reading the text voted on (see floorrecord/hold.py).",
   "pins": [
-    "2026-317",
-    "2026-320",
-    "2026-307"
+    "2026-343",
+    "2026-345",
+    "2026-344"
   ],
   "votes": {
     "2026-317": {
@@ -140,7 +140,10 @@
       "name": "National Defense Authorization Act For Fiscal Year 2026",
       "plain": "The House passed its version of the yearly defense policy bill, 231 to 196. It authorizes funding for the military, military construction, and the Energy Department's nuclear weapons programs for fiscal year 2026. Its full name starts with the Streamlining Procurement for Effective Execution and Delivery Act, a part that changes how the Pentagon buys weapons and equipment. The House version also carried the Coast Guard Authorization Act of 2025. It went to the Senate."
     },
-    "s2026-298": {"name": "Senate Vote To Take Up Resolution Against Saudi Nuclear Agreement", "plain": "The Senate voted 49 to 50 against taking up a resolution to disapprove of the civilian nuclear cooperation agreement between the United States and Saudi Arabia. The resolution, S.J.Res. 221, says Congress does not favor the agreement the President sent to Congress on September 14, 2026. Because the motion failed, the Senate did not debate or vote on the resolution itself."},
+    "s2026-298": {
+      "name": "Senate Vote To Take Up Resolution Against Saudi Nuclear Agreement",
+      "plain": "The Senate voted 49 to 50 against taking up a resolution to disapprove of the civilian nuclear cooperation agreement between the United States and Saudi Arabia. The resolution, S.J.Res. 221, says Congress does not favor the agreement the President sent to Congress on September 14, 2026. Because the motion failed, the Senate did not debate or vote on the resolution itself."
+    },
     "s2026-288": {
       "name": "Overturning EPA Approval Of California Ship Emissions Rules",
       "plain": "The Senate voted 51 to 46 to pass a resolution that cancels the EPA's approval of California's pollution limits for ships at berth. If enacted, the approval would no longer apply."
@@ -156,6 +159,14 @@
     "2026-344": {
       "name": "Motion To Table Impeachment Of President Trump",
       "plain": "The House voted 232 to 149 to set aside an effort to impeach President Donald J. Trump, which effectively ends it. Republicans voted yes, 213 to 0. Among Democrats, 149 voted no, 18 voted yes and 43 voted present."
+    },
+    "2026-343": {
+      "name": "Short-Term Government Funding Through March 19",
+      "plain": "The House voted 344 to 74 to pass a bill that keeps the government funded through March 19, 2027. It also funds Congress's own operations, military construction and the Department of Veterans Affairs for the 2027 budget year, and extends some health and transportation programs. It came up under a fast-track process that needs two-thirds support. As of December 10, the Senate had not voted on it."
+    },
+    "s2026-300": {
+      "name": "Senate Year-End Package: Vote To Move Ahead Fails",
+      "plain": "The Senate voted 45 to 50 against moving ahead on H.R. 2913, a House bill on Ukraine. Senate leaders had picked that bill to carry a larger year-end package that included short-term government funding. Moving ahead needed 60 votes."
     }
   },
   "carried": {
@@ -244,5 +255,10 @@
       }
     }
   },
-  "reviewed_votes": []
+  "reviewed_votes": [],
+  "senate_pins": [
+    "s2026-300",
+    "s2026-298",
+    "s2026-299"
+  ]
 }

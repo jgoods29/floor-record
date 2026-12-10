@@ -1,20 +1,32 @@
 [
   {
+    "vote": "2026-343",
+    "label": "Short-Term Government Funding: How Each House Member Voted",
+    "until": "2026-12-17",
+    "short": "Shutdown Deadline"
+  },
+  {
+    "vote": "2026-345",
+    "label": "Stock Trading Ban Fails In The House: How Each Member Voted",
+    "until": "2026-12-17",
+    "short": "Stock Trading Ban"
+  },
+  {
+    "vote": "s2026-298",
+    "label": "Saudi Nuclear Agreement: The Senate Vote On Taking Up A Resolution Against It",
+    "until": "2026-12-16",
+    "short": "Saudi Nuclear Deal"
+  },
+  {
+    "vote": "2026-344",
+    "label": "Motion To Table Impeachment Of President Trump: How Each House Member Voted",
+    "until": "2026-12-16",
+    "short": "Impeachment Vote"
+  },
+  {
     "vote": "2026-333",
     "label": "Epstein Files Transparency Act II: How Each House Member Voted",
     "until": "2026-12-16",
     "short": "Epstein Files"
-  },
-  {
-    "vote": "2026-280",
-    "label": "Stock Trading Limits And Voter Photo ID Bill: How Each House Member Voted",
-    "until": "2026-12-14",
-    "short": "Stock Trading Limits"
-  },
-  {
-    "vote": "s2026-253",
-    "label": "Stock Trading Limits And Voter Photo ID Bill: The Senate Vote To Take It Up",
-    "until": "2026-12-14",
-    "short": "Stock Trading Limits"
   }
 ]

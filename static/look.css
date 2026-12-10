@@ -402,3 +402,30 @@ a.numlink:hover { color: var(--purple); }
 .nl-score a.numlink.hv-R:hover, a.numlink.pc-R:hover { color: var(--rep); } .nl-score a.numlink.hv-D:hover, a.numlink.pc-D:hover { color: var(--dem); } .nl-score a.numlink.hv-I:hover, a.numlink.pc-I:hover { color: var(--ind); }
 a.numlink.pc-R:hover, a.numlink.pc-D:hover, a.numlink.pc-I:hover, .nl-score a.numlink[class*="hv-"]:hover { text-decoration: underline; text-decoration-thickness: 4px; text-underline-offset: 8px; }
 @media (min-width: 1100px) { .nl-flinks { gap: 8px 16px; flex-wrap: nowrap; white-space: nowrap; } .nl-ig { padding: 7px 12px; gap: 6px; } }
+
+/* ---- The vote card, sized to fit one screen (2026-12-10). On a computer the floor sits beside the numbers. */
+@media (min-width: 900px) {
+  .nl-vcard { padding: 34px 44px 30px; gap: 14px; }
+  .nl-vcard .h1 { font-size: clamp(32px, 3.4vw, 44px); line-height: 1.02; }
+  .nl-score { display: grid !important; grid-template-columns: minmax(240px, 330px) minmax(0, 1fr); gap: 12px 44px !important; align-items: center; }
+  .nl-score > * { grid-column: 1 / -1; }
+  .nl-score > .nl-floor { grid-column: 1; margin: 0; }
+  .nl-score > .score { grid-column: 2; margin-top: 0; }
+  .nl-vcard .big.xl { font-size: clamp(60px, 6.6vw, 88px); }
+  .nl-vcard .big.md { font-size: 38px; }
+  .nl-vcard .split3 { gap: 20px 32px; }
+  .nl-vcard .lede { font-size: 18px; line-height: 1.5; }
+}
+@media (max-width: 899px) {
+  .nl-vcard { padding: 20px; gap: 12px; }
+  .nl-vcard .h1 { font-size: 30px; line-height: 1.04; }
+  .nl-score { gap: 12px !important; }
+  .nl-floor { max-width: 250px; }
+  .nl-vcard .big.xl { font-size: 52px; }
+  .nl-vcard .big.md { font-size: 30px; }
+  .nl-vcard .split3 { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, .62fr); gap: 10px 12px; }
+  .nl-vcard .score { margin-top: 4px; }
+  .nl-vcard .who-line { font-size: 13px; }
+  .nl-vcard .split3 .muted { font-size: 14px !important; }
+  .nl-vcard .lede { font-size: 17px; line-height: 1.45; }
+}
