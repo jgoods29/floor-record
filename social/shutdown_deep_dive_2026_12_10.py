@@ -22,7 +22,7 @@ import epstein_vote_newlook as new
 from epstein_vote_newlook import INK, PURPLE, PT, LINE, GREEN, SOFT, DEEP
 from this_week_2026_12_07 import green_bar, item
 
-N = 7
+N = 8
 DAY = 'December 10'
 TAG = f'<span style="display:inline-flex;align-items:center;gap:14px"><span class="pill" style="background:{GREEN};color:#0A0F24;font-size:24px">Deep Dive</span>{DAY}</span>'
 STOP, WARN, GREY = '#C81E1E', '#EA580C', '#8A93A6'
@@ -127,6 +127,37 @@ LONGEST = ('Shutdown Deep Dive 3: The Longest Ever', TAG, head('In The Record Bo
     + '</div>' + foot(3, 'Source: Congressional Research Service, May 2026.'))
 
 
+RED_P, BLUE_P = old.RED, old.BLUE
+
+
+def party(c, t):
+    return f'<span style="display:inline-flex;align-items:center;gap:8px;white-space:nowrap"><i style="width:18px;height:18px;border-radius:50%;background:{c};display:block;flex:none"></i>{t}</span>'
+
+
+def cost_row(year, days, cost, sent, pres, pc, senate, house, hot=False):
+    cell = f'font-size:25px;line-height:1.24;color:{SOFT};font-weight:600;white-space:nowrap'
+    lab = f'flex:none;width:136px;font-weight:800;color:{DEEP};font-size:21px;letter-spacing:.08em;text-transform:uppercase;line-height:1.5'
+    return (f'<div style="flex:1;min-height:0;border-radius:30px;background:#fff;border:{"3px solid " + GREEN if hot else "2px solid " + LINE};padding:0 28px;display:flex;align-items:center;gap:22px">'
+            f'<div style="flex:none;width:232px;font-family:\'Inter Tight\';font-weight:900;font-size:62px;line-height:.9;letter-spacing:-.04em;color:{INK}">{cost}</div>'
+            f'<div style="flex:none;width:246px"><div style="{TIGHT};font-size:38px;line-height:1;white-space:nowrap">{year}</div><div style="{cell};margin-top:8px">{days} days</div><div style="{cell}">{sent} sent home</div></div>'
+            f'<div style="flex:1;min-width:0;display:flex;flex-direction:column;gap:5px;{cell}"><div style="display:flex;gap:10px"><span style="{lab}">President</span>{party(pc, pres)}</div>'
+            f'<div style="display:flex;gap:10px"><span style="{lab}">Senate</span>{senate}</div>'
+            f'<div style="display:flex;gap:10px"><span style="{lab}">House</span>{house}</div></div></div>')
+
+
+R, Dm = party(RED_P, 'Republican'), party(BLUE_P, 'Democrat')
+COSTLY = ('Shutdown Deep Dive 4: The Most Costly', TAG, head('The Bill', 'The Most Costly', 'And Who Was In Charge', size=80)
+    + '<div class="body" style="gap:16px">'
+    + f'<div class="k" style="font-size:26px;flex:none">Most Costly Shutdowns &middot; Estimated Cost</div>'
+    + cost_row('2025', 42, '$11B', '900,000', 'Trump', RED_P, R, R, hot=True)
+    + cost_row('2018 to 2019', 34, '$5B', '380,000', 'Trump', RED_P, R, f'{party(RED_P, "Rep.")}<span>&rarr;</span>{party(BLUE_P, "Dem.")}')
+    + cost_row('2013', 16, '$2.1B', '800,000', 'Obama', BLUE_P, Dm, R)
+    + cost_row('1995', 5, '$400M', '800,000', 'Clinton', BLUE_P, R, R)
+    + fine('&raquo; Cost and worker counts are the estimates on Wikipedia&rsquo;s shutdown list. They were not all measured the same way.')
+    + '</div>' + foot(4, 'Sources: Wikipedia. Congressional Research Service.'))
+
+
+
 def col(k, big, unit, sub, hot=False):
     return (f'<div style="flex:1;min-width:0;border-radius:30px;background:{"#fff" if not hot else "#F0FDF4"};border:{"3px solid " + GREEN if hot else "2px solid " + LINE};padding:30px 30px;display:flex;flex-direction:column;gap:10px">'
             f'<div class="k" style="font-size:24px">{k}</div><div style="font-family:\'Inter Tight\';font-weight:900;font-size:128px;line-height:.9;letter-spacing:-.04em;color:{INK}">{big}</div>'
@@ -152,7 +183,7 @@ RECENT = ('Shutdown Deep Dive 4: Three Times In 14 Months', TAG, head('This Cong
             + lapse('Feb. 14 to Apr. 30, 2026', 75, 'Homeland Security only')
             + '</div>',
             fine('&raquo; Counts every day that some part of the government had no funding. Friday would be the 4th time.'))
-    + '</div>' + foot(4, 'Source: Congressional Research Service, May 2026.'))
+    + '</div>' + foot(5, 'Source: Congressional Research Service, May 2026.'))
 
 
 WHY = ('Shutdown Deep Dive 5: The Rule Changed In 1980', TAG, head('Why It Happens', 'The Rule Changed', 'In 1980')
@@ -164,7 +195,7 @@ WHY = ('Shutdown Deep Dive 5: The Rule Changed In 1980', TAG, head('Why It Happe
     + '</div>'
     + f'<div style="flex:1;min-height:0;border-radius:36px;background:{PT};padding:0 40px;display:flex;flex-direction:column;justify-content:center;gap:10px"><div class="k" style="font-size:24px">What Changed</div>'
     + f'<div style="font-size:31px;line-height:1.28;color:{INK};font-weight:700">The Attorney General ruled that agencies cannot spend money Congress has not approved. The one exception: work that protects life or property.</div></div>'
-    + '</div>' + foot(5, 'Source: Congressional Research Service, May 2026.'))
+    + '</div>' + foot(6, 'Source: Congressional Research Service, May 2026.'))
 
 
 COST = ('Shutdown Deep Dive 6: What The Last One Cost', TAG, head('The Price', 'What The Last One', 'Cost For Good')
@@ -175,6 +206,6 @@ COST = ('Shutdown Deep Dive 6: What The Last One Cost', TAG, head('The Price', '
     + '<div class="tile w" style="flex:1"><div><div class="k" style="font-size:24px">What Came Back</div><p style="margin-top:8px;color:#0B1020;font-weight:700">Most of the lost activity returned once paychecks and spending restarted.</p></div></div>'
     + '<div class="tile w" style="flex:1"><div><div class="k" style="font-size:24px">What Did Not</div><p style="margin-top:8px;color:#0B1020;font-weight:700">The work that employees sent home never got to do.</p></div></div>'
     + fine('&raquo; An estimate from the Congressional Budget Office, the nonpartisan office that keeps score for Congress.')
-    + '</div>' + foot(6, 'Source: Congressional Budget Office estimate.'))
+    + '</div>' + foot(7, 'Source: Congressional Budget Office estimate.'))
 
-SLIDES = {'SdHook': HOOK, 'SdNow': NOW, 'SdLongest': LONGEST, 'SdRecent': RECENT, 'SdWhy': WHY, 'SdCost': COST}
+SLIDES = {'SdHook': HOOK, 'SdNow': NOW, 'SdLongest': LONGEST, 'SdCostly': COSTLY, 'SdRecent': RECENT, 'SdWhy': WHY, 'SdCost': COST}
