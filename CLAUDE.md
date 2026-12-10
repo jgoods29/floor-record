@@ -105,3 +105,9 @@ Two scheduled chats read it: the morning accuracy check (6:49 am Central) and an
 ## Learn From The Owner's Edits
 
 After every round of notes or hand edits from the owner (on a canvas, an email, a page), compare his version with yours, work out what each change says about his taste, and add the lesson to "The Owner's Taste" in STYLE.md in the same sitting. Read that section before starting any new post, email or page. This is a standing instruction from the owner (2026-12-09).
+
+## Daily News Reading
+
+Added 2026-12-10 at the owner's request. He reads two Congress news pages and wants them looked at every day: the Associated Press Congress page (https://apnews.com/hub/congress) and Politico's Congress page (https://www.politico.com/congress-news-updates-analysis). The morning check now ends with "In The News Today": up to five headlines with links, what each touches on the site or a recent post, and up to two post ideas.
+
+Both sites refuse to be fetched from a chat (tried 2026-12-10). Do not go around the block. Use a search limited to each site for the day's headlines, and use headlines and links only. News is a lead, never a source for the site: nothing goes on a page or a slide until a recorded vote or a dated official action backs it. When starting any post or email in a working chat, run the same two searches first so the day's news is in view.
