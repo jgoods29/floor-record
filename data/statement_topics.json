@@ -1,0 +1,14 @@
+[
+ {"key": "stock-trading", "name": "Stock Trading By Members Of Congress", "phrases": ["stock trading", "trading stocks", "trade stocks", "individual stocks", "insider trading", "STOCK Act"]},
+ {"key": "term-limits", "name": "Term Limits", "phrases": ["term limit"]},
+ {"key": "campaign-money", "name": "Money In Campaigns", "phrases": ["corporate PAC", "super PAC", "Citizens United", "campaign finance", "dark money"]},
+ {"key": "minimum-wage", "name": "Minimum Wage", "phrases": ["minimum wage"]},
+ {"key": "health-insurance", "name": "Health Insurance Costs", "phrases": ["premium tax credit", "Affordable Care Act", "Obamacare", "health insurance", "Medicare for All", "Medicaid"]},
+ {"key": "tariffs", "name": "Tariffs", "phrases": ["tariff"]},
+ {"key": "education-department", "name": "Department Of Education", "phrases": ["Department of Education"]},
+ {"key": "taxes", "name": "Taxes", "phrases": ["tax cut", "tax increase", "raise taxes", "lower taxes", "tax rate", "tax credit", "tax hike", "tax relief"]},
+ {"key": "abortion", "name": "Abortion", "phrases": ["abortion", "mifepristone", "Roe v. Wade", "unborn", "pro-life", "reproductive"]},
+ {"key": "voting-rules", "name": "Voting Rules", "phrases": ["SAVE Act", "SAVE America Act", "voter ID", "photo ID", "proof of citizenship", "Voting Rights Act"]},
+ {"key": "government-funding", "name": "Government Funding And Shutdowns", "phrases": ["shutdown", "continuing resolution", "appropriations", "government funding", "fund the government"]},
+ {"key": "immigration", "name": "Immigration And The Border", "phrases": ["immigration", "border wall", "secure the border", "southern border", "deport", "asylum"]}
+]

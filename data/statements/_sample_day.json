@@ -1,0 +1,199 @@
+{
+ "day": "2026-12-08",
+ "matched": [
+  {
+   "chamber": "Senate",
+   "date": "2026-12-08",
+   "id": "CREC-2026-12-08-pt1-PgS6035.0",
+   "name": "Richard J. Durbin",
+   "party": "D",
+   "source": "floor",
+   "state": "IL",
+   "text": "",
+   "title": "",
+   "topics": [
+    "abortion"
+   ],
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-08/html/CREC-2026-12-08-pt1-PgS6035.htm",
+   "why": {
+    "abortion": "I cannot support Judge Pemberton's nomination because of his blatant disregard for Tribal sovereignty and reproductive rights."
+   },
+   "words": 196
+  },
+  {
+   "chamber": "House",
+   "date": "2026-12-08",
+   "id": "CREC-2026-12-08-pt1-PgH6556-2.0",
+   "name": "Melanie A. Stansbury",
+   "party": "D",
+   "source": "floor",
+   "state": "NM",
+   "text": "",
+   "title": "ANTICORRUPTION AND STOCK TRADING",
+   "topics": [
+    "campaign-money"
+   ],
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-08/html/CREC-2026-12-08-pt1-PgH6556-2.htm",
+   "why": {
+    "campaign-money": "We have to end the influence of dark money in elections."
+   },
+   "words": 749
+  },
+  {
+   "chamber": "House",
+   "date": "2026-12-08",
+   "id": "CREC-2026-12-08-pt1-PgH6582.1",
+   "name": "Bruce Westerman",
+   "party": "R",
+   "source": "floor",
+   "state": "AR",
+   "text": "",
+   "title": "THEODORE ROOSEVELT PRESIDENTIAL LIBRARY ACT",
+   "topics": [
+    "government-funding"
+   ],
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-08/html/CREC-2026-12-08-pt1-PgH6582.htm",
+   "why": {
+    "government-funding": "S. 675 authorizes the Department of the Interior to provide up to $50 million in grants within existing appropriations to the Theodore Roosevelt Presidential Library Foundation, contingent upon the foundation raising at least $100 million in non-Federal funding."
+   },
+   "words": 340
+  },
+  {
+   "chamber": "Senate",
+   "date": "2026-12-08",
+   "id": "CREC-2026-12-08-pt1-PgS6041-3.0",
+   "name": "Chris Van Hollen",
+   "party": "D",
+   "source": "floor",
+   "state": "MD",
+   "text": "",
+   "title": "PROVIDING FOR CONGRESSIONAL DISAPPROVAL OF THE AGREEMENT FOR CIVILIAN",
+   "topics": [
+    "government-funding"
+   ],
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-08/html/CREC-2026-12-08-pt1-PgS6041-3.htm",
+   "why": {
+    "government-funding": "As far back in 2019, during the first Trump administration, I successfully added a provision to the annual appropriations bill that prohibited any U.S. export- import bank financing for Saudi nuclear projects unless they sign what is known as the gold standard 123 agreement, which is the longstanding--longstanding--bipartisan expectation that any country seeking U.S. civil nuclear technology forego a domestic enrichment and reprocessing path, which are the key pathways to building a nuclear bomb."
+   },
+   "words": 1508
+  },
+  {
+   "chamber": "Senate",
+   "date": "2026-12-08",
+   "id": "CREC-2026-12-08-pt1-PgS6032-2.0",
+   "name": "John Barrasso",
+   "party": "R",
+   "source": "floor",
+   "state": "WY",
+   "text": "",
+   "title": "",
+   "topics": [
+    "government-funding"
+   ],
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-08/html/CREC-2026-12-08-pt1-PgS6032-2.htm",
+   "why": {
+    "government-funding": "Mr. President, the deadline to fund the government is upon us, now measured in hours."
+   },
+   "words": 721
+  },
+  {
+   "chamber": "House",
+   "date": "2026-12-08",
+   "id": "CREC-2026-12-08-pt1-PgE1344-2.0",
+   "name": "Mario Diaz-Balart",
+   "party": "R",
+   "source": "written",
+   "state": "FL",
+   "text": "",
+   "title": "",
+   "topics": [
+    "government-funding"
+   ],
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-08/html/CREC-2026-12-08-pt1-PgE1344-2.htm",
+   "why": {
+    "government-funding": "I thank him for his dedicated service to our country and, in particular, for his invaluable contributions to the House Committee on Appropriations."
+   },
+   "words": 1024
+  },
+  {
+   "chamber": "Senate",
+   "date": "2026-12-08",
+   "id": "CREC-2026-12-08-pt1-PgS6036-2.0",
+   "name": "Amy Klobuchar",
+   "party": "D",
+   "source": "floor",
+   "state": "MN",
+   "text": "",
+   "title": "LEGISLATIVE SESSION",
+   "topics": [
+    "health-insurance",
+    "immigration"
+   ],
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-08/html/CREC-2026-12-08-pt1-PgS6036-2.htm",
+   "why": {
+    "health-insurance": "That was John McCain, walking in right there when he defiantly put his thumb down to save the Affordable Care Act.",
+    "immigration": "And then there were Senators Graham, Rounds, Durbin, Kaine, Murphy, Lankford, and so many others willing to come together on immigration reform."
+   },
+   "words": 4175
+  },
+  {
+   "chamber": "House",
+   "date": "2026-12-08",
+   "id": "CREC-2026-12-08-pt1-PgH6553-2.0",
+   "name": "Gabe Vasquez",
+   "party": "D",
+   "source": "floor",
+   "state": "NM",
+   "text": "",
+   "title": "THE GREAT AMERICAN HYPOCRISY",
+   "topics": [
+    "immigration"
+   ],
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-08/html/CREC-2026-12-08-pt1-PgH6553-2.htm",
+   "why": {
+    "immigration": "Yet, these same lawmakers come to this very Chamber and condemn those very immigrants, calling for their arrest, detention, and deportation."
+   },
+   "words": 878
+  },
+  {
+   "chamber": "Senate",
+   "date": "2026-12-08",
+   "id": "CREC-2026-12-08-pt1-PgS6057-3.0",
+   "name": "Jeff Merkley",
+   "party": "D",
+   "source": "floor",
+   "state": "OR",
+   "text": "",
+   "title": "U.S. SENATE COMMITTEE ON THE BUDGET ACCOMPLISHMENTS IN THE 119TH",
+   "topics": [
+    "immigration"
+   ],
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-08/html/CREC-2026-12-08-pt1-PgS6057-3.htm",
+   "why": {
+    "immigration": "From those bills, we stripped provisions that would have increased ACA premiums, restricted funding for gender-affirming care, removed safeguards for immigrant children apprehended by immigration officers, eliminated the Consumer Financial Protection Bureau, sold off of millions of acres of public lands, and gifted Trump $1 billion in taxpayer money for his gold-plated ballroom boondoggle."
+   },
+   "words": 423
+  },
+  {
+   "chamber": "Senate",
+   "date": "2026-12-08",
+   "id": "CREC-2026-12-08-pt1-PgS6033-2.0",
+   "name": "Richard J. Durbin",
+   "party": "D",
+   "source": "floor",
+   "state": "IL",
+   "text": "",
+   "title": "",
+   "topics": [
+    "immigration"
+   ],
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-08/html/CREC-2026-12-08-pt1-PgS6033-2.htm",
+   "why": {
+    "immigration": "Dreamers are American in every sense of the word except for their immigration status."
+   },
+   "words": 1796
+  }
+ ],
+ "members": 103,
+ "statements": 305
+}

@@ -1065,6 +1065,28 @@ def main():
             render(f"{pre}bills/index.html", "bills.html", 2 if pre else 1, section="bills", c=pre, ch=ch, act={"topic": "", "key": ""}, bills=mine,
                    facets={"topic": count("topic"), "status": count("status"), "party": count("party"), "origin": count("origin")})
     render("about/index.html", "about.html", 1, section="about")
+    # ---- "What New Members Have Said": a trial page, on the test site only until the owner approves it
+    if test_site:
+        stopics = read_json(DATA / "statement_topics.json", []) or []
+        tname = {t["key"]: title_case(t["name"]) for t in stopics}
+        from .statements import new_members
+        nice = lambda d: datetime.strptime(d, "%Y-%m-%d").strftime("%b. %-d, %Y") if d else ""   # noqa: E731
+        said = []
+        for bio, m in new_members().items():
+            rec = read_json(DATA / "statements" / f"{bio}.json", None) or {"items": []}
+            rec.update(name=m["name"], party=m["party"], state=m["state"], chamber=m["chamber"], since_nice=nice(m["since"]))
+            for i in rec["items"]:
+                i["short"] = " ".join(i["text"].split()[:70]) + (" ..." if i["words"] > 70 else "")
+                i["heading"] = title_case(i["title"].lower()) if i["title"] else ""
+                i["date_nice"] = nice(i["date"])
+            said.append(rec)
+        sample = read_json(DATA / "statements" / "_sample_day.json", None)
+        if sample:
+            sample["day_nice"] = nice(sample["day"])
+            for r in sample["matched"]:
+                r["heading"] = title_case(r["title"].lower()) if r["title"] else ""
+        render("said/index.html", "said.html", 1, section="said", said=sorted(said, key=lambda r: r["name"].split()[-1]), sample=sample, tname=tname,
+               through=nice((read_json(DATA / "statements" / "_state.json", {}) or {}).get("floor_through", "")), handles=len(read_json(DATA / "bluesky_handles.json", {}) or {}))
     write_json(SITE / "review.json", to_review(DATA, editorial), compact=False)   # bills a person should look at; the morning check reads this
     from . import watch   # what may have gone out of date with no new roll call; the twice-daily checks read this
     seen = [{"id": v["id"], "date": v["date"], "slug": v.get("slug"), "chamber": "house", "question": v.get("question", ""), "result": v.get("result", "")} for v in votes]

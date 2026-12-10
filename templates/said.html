@@ -1,0 +1,52 @@
+{% extends "base.html" %}
+{% block title %}What New Members Have Said · {{ site.site_name }}{% endblock %}
+{% block main %}
+{% set src = {"floor": "Spoken On The Floor", "written": "Written Into The Record", "bluesky": "Posted On Bluesky"} %}
+<div class="wrap page start">
+<div class="stack" style="max-width:780px">
+<span class="label purple">Trial Page</span>
+<h1 class="h1">What New Members Have Said</h1>
+<p class="lede">Their own words, from the public record, with a link to each one. Nothing is reworded.</p>
+<p class="muted">Floor record read through {{ through }}. Bluesky accounts checked and added so far: {{ handles }}.</p>
+</div>
+
+<section class="stack" style="gap:20px">
+<h2 class="h2">New Members</h2>
+{% for m in said %}
+<div class="card stack" style="gap:18px">
+<div class="row" style="gap:12px;align-items:center"><span class="party {{ m.party }}">{{ m.party }}</span><span class="h3">{{ m.name }}</span><span class="muted">{{ m.chamber }}, {{ m.state }} · sworn in {{ m.since_nice }}</span></div>
+{% for i in m["items"] %}
+<div class="stack" style="gap:8px;border-top:1px solid var(--line);padding-top:16px">
+<div class="row" style="gap:8px;flex-wrap:wrap"><span class="tag soft">{{ src[i.source] }}</span><span class="muted">{{ i.date_nice }}</span>{% for t in i.topics %}<span class="tag status">{{ tname[t] }}</span>{% endfor %}{% if not i.topics %}<span class="tag status">Not Sorted Under A Question</span>{% endif %}</div>
+{% if i.heading %}<span style="font-weight:600">{{ i.heading }}</span>{% endif %}
+<p class="plain" style="margin:0">&ldquo;{{ i.short }}&rdquo;</p>
+<a href="{{ i.url }}">Read all {{ i.words }} words in the official record</a>
+</div>
+{% else %}
+<p class="muted" style="margin:0;border-top:1px solid var(--line);padding-top:16px">Nothing on the record yet in the days read.</p>
+{% endfor %}
+</div>
+{% endfor %}
+<p class="muted" style="max-width:760px">Two new members are in office so far. The rest are sworn in on January 3, 2027, and this list fills as they speak.</p>
+</section>
+
+{% if sample %}
+<section class="stack" style="gap:20px">
+<div class="stack" style="max-width:780px;gap:10px">
+<h2 class="h2">The Same Collector On One Full Day</h2>
+<p class="plain">To show the sorting at full size, here is {{ sample.day_nice }} for every member of Congress: {{ sample.statements }} statements by {{ sample.members }} members. {{ sample.matched|length }} matched one of the questions. Each shows the sentence that caused the match.</p>
+<p class="note">The sorting matches phrases. It finds statements, and it gets some wrong. A person reads each one before anything is said about it.</p>
+</div>
+<div class="card stack" style="gap:0">
+{% for r in sample.matched %}
+<div class="stack" style="gap:8px;{% if not loop.first %}border-top:1px solid var(--line);padding-top:16px;margin-top:16px{% endif %}">
+<div class="row" style="gap:8px;flex-wrap:wrap;align-items:center"><span class="party sm {{ r.party }}">{{ r.party }}</span><span style="font-weight:600">{{ r.name }}</span><span class="muted">{{ r.chamber }}, {{ r.state }}</span>{% for t in r.topics %}<span class="tag status">{{ tname[t] }}</span>{% endfor %}</div>
+{% for k, s in r.why.items() %}<p class="plain" style="margin:0">&ldquo;{{ s }}&rdquo;</p>{% endfor %}
+<a href="{{ r.url }}">{{ src[r.source] }}{% if r.heading %}: {{ r.heading }}{% endif %}</a>
+</div>
+{% endfor %}
+</div>
+</section>
+{% endif %}
+</div>
+{% endblock %}
