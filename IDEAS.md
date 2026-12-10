@@ -150,3 +150,12 @@ Owner: the site was "missing flavor," lots of words and few pictures. No photos 
 - Instagram pill in the footer (@floortherecord_). Link preview picture and browser icon also added today.
 
 Not yet built from the same list: bill path track, member season charts, map of a vote by state, topic icons, photos of places, count-up motion, a designed logo.
+
+## Morning Check Fixes, December 10, 2026
+
+From the daily accuracy check. The owner approved the first two; the rest wait on him.
+
+- Live: hand-written summaries for House votes 346 (Stop Insider Trading Act, H.R. 11235, text read in full) and 344 (motion to table impeachment, now gives the 43 Democrats who voted present). Checked against text and roll call. No news source was found for either, and the owner approved on that basis.
+- Waiting: House vote 343 is the funding extension to March 19, 2027 (H.Res. 1689, carried in H.R. 1520). The whole text has been read. Draft name "Government Funding Extension To March 19". Held until the owner approves and a news source agrees.
+- Waiting: the Coming Up page still lists that funding bill, because the House schedule gave it no bill number ("H. Res. ___") so it cannot be matched to its vote. Needs a small fix.
+- Waiting: the December 9 midweek Instagram post says the stock trading ban had "No Vote Yet". It failed 242 to 177 that day. Fix is a caption line or comment.
