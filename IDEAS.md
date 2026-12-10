@@ -169,7 +169,7 @@ From the daily accuracy check. The owner approved the first two; the rest wait o
 - Known limits told to the owner: phrase matching gets some wrong (on December 8, 10 of 305 statements matched and about 6 were real positions); tributes to people are saved but not sorted; nothing is called a "promise" until a person has read it. "A new member" means service began after November 3, 2026.
 - X (Twitter): access is sold per post read, prepaid, through console.x.com. The owner would create the developer account and save the token as the GitHub secret `X_BEARER_TOKEN`. Not done. No scraping. Campaign money records (api.open.fec.gov) are blocked from a chat workspace unless the owner allows that site in settings.
 
-## Vote Card Resized, Trending And Big Votes Refreshed (December 10, 2026, on the test site, waiting for go)
+## Vote Card Resized, Trending And Big Votes Refreshed (December 10, 2026, live the same day on the owner's go)
 
 - The owner said the green outlined card on a vote page was so tall you had to scroll far to get through it. On a computer the floor drawing now sits beside the numbers and the title and numbers are smaller: about 1,430 pixels tall before, about 770 after. On a phone: about 1,520 before, about 1,120 after. Rules are at the end of `static/look.css`.
 - Trending is now: Shutdown Deadline, Stock Trading Ban, Saudi Nuclear Deal, Impeachment Vote, Epstein Files, Coming Up This Week. The July stock trading vote (2026-280) and its Senate twin were dropped because the House voted on a ban again on December 9.
