@@ -1,0 +1,37 @@
+{
+ "checked": "2026-12-10",
+ "compare": {
+  "earlier": "is",
+  "from_earlier": 0.826,
+  "kept": 0.861,
+  "later": "es",
+  "verdict": "similar"
+ },
+ "review": false,
+ "versions": [
+  {
+   "chars": 14118,
+   "code": "is",
+   "full_text": true,
+   "parts": [],
+   "sections": 2,
+   "short_titles": [
+    "Wastewater Infrastructure Pollution Prevention and Environmental Safety Act"
+   ],
+   "stage": "As introduced in the Senate",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119s1092is/html/BILLS-119s1092is.htm"
+  },
+  {
+   "chars": 14744,
+   "code": "es",
+   "full_text": true,
+   "parts": [],
+   "sections": 2,
+   "short_titles": [
+    "Wastewater Infrastructure Pollution Prevention and Environmental Safety Act"
+   ],
+   "stage": "As passed by the Senate",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119s1092es/html/BILLS-119s1092es.htm"
+  }
+ ]
+}

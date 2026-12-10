@@ -3761,6 +3761,24 @@
   "plain": "The House voted 344 to 74 to approve a resolution, using a fast-track process requiring two-thirds support, that agrees to a Senate change to the bill H.R. 1520. The official facts do not describe what the bill would do.",
   "v": 2
  },
+ "2026-344": {
+  "model": "claude-haiku-5-5",
+  "name": "Motion to Table Impeachment of President Trump",
+  "plain": "The House voted 232 to 149 to set aside a measure to impeach President Donald J. Trump for high crimes and misdemeanors, which effectively ends it. Republicans voted yes, 213 to 0, and Democrats voted no, 149 to 18.",
+  "v": 2
+ },
+ "2026-345": {
+  "model": "claude-haiku-5-5",
+  "name": "Banning Stock Trading by Congress, President and Judges",
+  "plain": "The House voted on a bill that would ban members of Congress, Supreme Court justices, federal judges, the President, the Vice President and senior federal officials from buying covered investments such as stocks and cryptocurrencies. The bill failed, with 242 voting yes and 177 voting no, short of the two-thirds needed under the fast-track process.",
+  "v": 2
+ },
+ "2026-346": {
+  "model": "claude-haiku-5-5",
+  "name": "Stop Insider Trading Act",
+  "plain": "The House voted 296 to 126 to pass the Stop Insider Trading Act, using a fast-track process that skips amendments and requires a two-thirds vote. Most Republicans and about two-fifths of Democrats voted yes.",
+  "v": 2
+ },
  "2026-35": {
   "model": "claude-haiku-5-5",
   "name": "House Debate Rules for Three Measures",
@@ -6849,6 +6867,12 @@
   "model": "claude-haiku-5-5",
   "name": "Senate Vote on Starting Work on FY2027 Budget Resolution",
   "plain": "The Senate voted 40 to 58 on whether to begin work on the congressional budget resolution setting federal spending and revenue targets for fiscal year 2027 and later years. The motion was rejected, so the Senate did not take up the resolution.",
+  "v": 1
+ },
+ "s2026-300": {
+  "model": "claude-haiku-5-5",
+  "name": "Ukraine Support Act: vote to move ahead fails",
+  "plain": "The Senate voted 45 to 50 on whether to end debate and begin work on the Ukraine Support Act, which would provide aid to Ukraine and some European countries and penalize Russia. The 60 votes needed were not reached, so the Senate stayed on debate and the bill was blocked for now.",
   "v": 1
  },
  "s2026-35": {

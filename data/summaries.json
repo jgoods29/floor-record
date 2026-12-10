@@ -9,6 +9,12 @@
   "one_sentence": "This concurrent resolution would set the federal government's budget framework for fiscal year 2027 and projected spending, revenue, and debt levels for fiscal years 2028 through 2036.",
   "short": "The resolution sets recommended levels for federal revenues, spending, deficits, and debt for fiscal years 2027 through 2036, along with major spending categories. It directs four House committees (Agriculture, Armed Services, Intelligence, and Administration) to submit recommendations for legislation that would increase the deficit by specified amounts, with reports due to the House Budget Committee by September 11, 2026. The resolution also creates a reserve fund to adjust committee allocations for that reconciliation legislation and sets out budget enforcement rules, including treatment of certain agency administrative expenses and additional adjustments for items such as disaster relief and wildfire suppression."
  },
+ "hconres-126": {
+  "basis": "title",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "This measure would direct the President, under the War Powers Resolution, to remove United States Armed Forces from hostilities with Iran.",
+  "short": "The measure's official title says it directs the President, under section 5(c) of the War Powers Resolution, to remove United States Armed Forces from hostilities with Iran. No official summary is available, so the specific steps, timeline, or exceptions it contains cannot be described from the material provided. The text of the measure would be needed to explain its full provisions."
+ },
  "hconres-14": {
   "model": "claude-haiku-5-5",
   "one_sentence": "This concurrent resolution would set the federal government's congressional budget for fiscal year 2025 and budget levels through 2034, and instruct House committees to draft reconciliation legislation changing deficits and the debt limit.",
@@ -771,6 +777,12 @@
   "one_sentence": "This bill would bar federally funded schools and colleges from letting people whose sex at birth was male take part in athletic programs designated for women or girls.",
   "short": "The bill treats allowing male-sex individuals to participate in women's or girls' school athletic programs as a violation of Title IX, the federal law banning sex discrimination in federally funded education. Under the bill, sex means reproductive biology and genetics at birth. Male individuals may still train or practice with these programs as long as this does not deprive any female of corresponding opportunities or benefits. The bill also directs the Government Accountability Office to report on benefits to women and girls in single-sex sports that could be lost through male participation."
  },
+ "hr-2805": {
+  "basis": "summary",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "The bill would require the National Telecommunications and Information Administration to create and carry out a national strategy to better coordinate federal broadband programs and expand affordable high-speed internet access.",
+  "short": "The bill directs the National Telecommunications and Information Administration (NTIA) to develop a national strategy for coordinating and managing federal broadband programs, with the goal of providing affordable high-speed internet to everyone in the United States. The strategy must also address barriers, costs, and administrative burdens faced by state, local, and tribal governments that take part in these programs. The NTIA must publish an implementation plan for public comment that describes agency roles and includes ways to hold agencies accountable, and it must submit both documents to Congress and brief Congress periodically on progress. The Government Accountability Office would then assess the strategy and plan and recommend improvements."
+ },
  "hr-2853": {
   "model": "claude-haiku-5-5",
   "one_sentence": "The bill would expand federal criminal enforcement against organized retail and supply chain crime, including theft and resale of stolen goods, and create a temporary Homeland Security center to coordinate these efforts.",
@@ -1297,6 +1309,12 @@
   "one_sentence": "The bill would bar three federal land agencies from banning or regulating lead ammunition and fishing tackle on federal lands and waters, with some exceptions.",
   "short": "The bill prohibits the Fish and Wildlife Service, the Bureau of Land Management, and the Forest Service from prohibiting or regulating the use of lead ammunition or tackle on federal land or water. It makes exceptions for specified existing regulations. It also allows such restrictions where the agency determines, based on field data from a specific unit, that a wildlife population decline is primarily caused by lead, and the state approves the regulations."
  },
+ "hr-5584": {
+  "basis": "summary",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "The LIFT AI Act would let the National Science Foundation award merit-based grants to support artificial intelligence literacy for K-12 students and educators.",
+  "short": "The bill authorizes the National Science Foundation to make merit-based grants to colleges and universities, nonprofit organizations, and groups of such entities. The grants would support artificial intelligence literacy at the K-12 level. Funds could be used for developing educational curricula and instructional materials, providing professional development for teachers, and creating methods to evaluate AI literacy."
+ },
  "hr-5587": {
   "model": "claude-haiku-5-5",
   "one_sentence": "The HEATS Act would exempt certain geothermal energy activities on non-federal land from federal drilling permit, environmental review, and historic preservation requirements.",
@@ -1343,6 +1361,12 @@
   "model": "claude-haiku-5-5",
   "one_sentence": "This bill would name the U.S. Postal Service facility at 2200 South Salina Street in Syracuse, New York, the \"Wallie Howard Jr. Post Office Building.\"",
   "short": "The bill designates a U.S. Postal Service facility located at 2200 South Salina Street in Syracuse, New York, as the \"Wallie Howard Jr. Post Office Building.\" The provision changes only the official name of the building. The available material does not describe any other provisions or effects."
+ },
+ "hr-6207": {
+  "basis": "summary",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "The Chip EQUIP Act would bar companies receiving certain federal semiconductor funds from buying specified manufacturing equipment made by foreign entities of concern for the funded project.",
+  "short": "The bill covers companies that receive federal CHIPS Act funding, which supports domestic semiconductor manufacturing and research. Under the bill, the Department of Commerce must include in each funding agreement a 10-year ban on procuring, installing, or using specified chip-making equipment made by foreign entities of concern, such as companies owned or controlled by China, Iran, North Korea, or Russia, or their subsidiaries. Commerce may waive the ban in certain circumstances, such as when the equipment is not produced in the United States or in allied or partner countries in sufficient quantities or of satisfactory quality."
  },
  "hr-6260": {
   "model": "claude-haiku-5-5",
@@ -2352,6 +2376,12 @@
   "one_sentence": "The bill would set policies and authorize funding and personnel levels for Department of Defense, Department of Energy national security, State Department, Coast Guard, and Intelligence Community programs for fiscal year 2026.",
   "short": "The National Defense Authorization Act for Fiscal Year 2026 sets policies and authorities for defense and national security programs for fiscal year 2026. It authorizes procurement of items such as aircraft, ships, and missiles, sets active duty and reserve personnel levels, and covers military health care and compensation. It also includes provisions on defense acquisitions, relations with countries including Israel, Ukraine, and in the Indo-Pacific, cyber operations and artificial intelligence, military construction, and Coast Guard and State Department matters."
  },
+ "s-1092": {
+  "basis": "summary",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "The WIPPES Act would require makers of certain premoistened wipes to label them \"Do Not Flush\" with a specified symbol, enforced by the Federal Trade Commission.",
+  "short": "The bill covers premoistened, nonwoven wipes such as baby, cleaning, and personal care wipes. Entities responsible for labeling or retail packaging of these products would have to mark them clearly and conspicuously with the phrase \"Do Not Flush\" and an accompanying symbol, as shown in specified industry guidelines. The Federal Trade Commission would enforce the requirements and could issue regulations to carry out the bill."
+ },
  "s-1112": {
   "basis": "summary",
   "model": "claude-haiku-5-5",
@@ -2412,6 +2442,12 @@
   "one_sentence": "The bill would extend the NOAA Digital Coast program through fiscal year 2030 and change how its coastal data and tools are acquired, shared, and used.",
   "short": "The bill reauthorizes the Digital Coast program, which NOAA runs as a digital platform offering data, tools, training, and other information for coastal management, through fiscal year 2030. It requires NOAA to make the data and integrated products developed under the program fully and freely available on the program website and through other sources. The bill also directs NOAA to support existing efforts to acquire and integrate data on underground infrastructure and subsurface utilities. Finally, it limits program trainings to technical instruction on using the program's data and tools."
  },
+ "s-2273": {
+  "basis": "summary",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "The bill would let Wyoming invest the principal of its permanent school fund and use investment earnings, not just interest, to support public schools.",
+  "short": "The bill gives Wyoming more flexibility in how it invests the principal of its permanent school fund. Under the bill, the state could use earnings from investments in the fund, rather than only interest. The fund was created when Congress granted certain federal lands to Wyoming to be held in trust, and proceeds from sales, exchanges, or other disposals of those school trust lands are deposited into it to support public schools."
+ },
  "s-2296": {
   "basis": "summary",
   "model": "claude-haiku-5-5",
@@ -2455,6 +2491,12 @@
   "model": "claude-haiku-5-5",
   "one_sentence": "The bill directs a Commerce Department office to monitor, assess, and respond to disruptions and weaknesses in supply chains for critical industries.",
   "short": "The bill requires the Industry and Analysis office of the Department of Commerce's International Trade Administration to monitor and respond to disruptions in critical industries and their supply chains. The office would set up a Supply Chain Resilience Working Group, map and model critical supply chains, and identify gaps, vulnerabilities, and the possible effects of disruptions on market stability. It would also work with other government bodies and international partners to reduce these gaps, and, with the working group and certain nongovernmental entities, make recommendations and carry out a strategy to strengthen manufacturing capacity and supply chains, including for emerging technologies. The bill also includes various reporting requirements."
+ },
+ "s-2666": {
+  "basis": "summary",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "The bill would create a federal task force to advise on combating robocalls placed from outside the United States and change how often the FCC selects an industry group to trace suspected illegal robocalls.",
+  "short": "The bill establishes an interagency task force to advise federal agencies and Congress on stopping robocalls made from outside the United States. It also changes how often the Federal Communications Commission must seek applications for the industry-led consortium that traces the origin of suspected unlawful robocalls. Under current law the FCC seeks applications every year; under the bill, it would do so once every three years."
  },
  "s-2682": {
   "basis": "summary",
@@ -2518,6 +2560,12 @@
   "model": "claude-haiku-5-5",
   "one_sentence": "The Local Access to Courts Act would add College Station, Texas, and El Centro, California, to the places where federal court must be held in their respective districts.",
   "short": "The bill adds College Station to the list of locations where federal court must be held in the Galveston Division of the Southern District of Texas. It also adds El Centro to the list of locations where federal court must be held in the Southern District of California."
+ },
+ "s-3219": {
+  "basis": "summary",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "This bill would place about 9.89 acres of former Albuquerque Indian School federal land in Albuquerque, New Mexico, into trust for the 19 Pueblos of New Mexico.",
+  "short": "The bill takes three federal tracts in Albuquerque, totaling about 9.89 acres and once part of the Albuquerque Indian School, into trust for the 19 Pueblos of New Mexico. Within 90 days after enactment and the relocation of federal tenants, the General Services Administration would transfer control of the land to the Department of the Interior, which would then take it into trust. A right-of-way easement on one tract would let the government retrieve or move federal property, and the land must be used for education, health, cultural, business, and economic development. Existing private and municipal encumbrances remain, and gaming is prohibited on the land."
  },
  "s-3257": {
   "basis": "summary",

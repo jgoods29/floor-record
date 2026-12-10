@@ -1,0 +1,37 @@
+{
+ "checked": "2026-12-10",
+ "compare": {
+  "earlier": "is",
+  "from_earlier": 0.552,
+  "kept": 0.837,
+  "later": "es",
+  "verdict": "similar"
+ },
+ "review": false,
+ "versions": [
+  {
+   "chars": 14000,
+   "code": "is",
+   "full_text": true,
+   "parts": [],
+   "sections": 3,
+   "short_titles": [
+    "Foreign Robocall Elimination Act"
+   ],
+   "stage": "As introduced in the Senate",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119s2666is/html/BILLS-119s2666is.htm"
+  },
+  {
+   "chars": 21898,
+   "code": "es",
+   "full_text": true,
+   "parts": [],
+   "sections": 5,
+   "short_titles": [
+    "Foreign Robocall Elimination Act"
+   ],
+   "stage": "As passed by the Senate",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119s2666es/html/BILLS-119s2666es.htm"
+  }
+ ]
+}

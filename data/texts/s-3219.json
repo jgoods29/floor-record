@@ -1,0 +1,37 @@
+{
+ "checked": "2026-12-10",
+ "compare": {
+  "earlier": "is",
+  "from_earlier": 0.433,
+  "kept": 0.557,
+  "later": "es",
+  "verdict": "similar"
+ },
+ "review": false,
+ "versions": [
+  {
+   "chars": 6192,
+   "code": "is",
+   "full_text": true,
+   "parts": [],
+   "sections": 2,
+   "short_titles": [
+    "Albuquerque Indian School Act of 2025"
+   ],
+   "stage": "As introduced in the Senate",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119s3219is/html/BILLS-119s3219is.htm"
+  },
+  {
+   "chars": 8496,
+   "code": "es",
+   "full_text": true,
+   "parts": [],
+   "sections": 2,
+   "short_titles": [
+    "Albuquerque Indian School Act of 2026"
+   ],
+   "stage": "As passed by the Senate",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119s3219es/html/BILLS-119s3219es.htm"
+  }
+ ]
+}
