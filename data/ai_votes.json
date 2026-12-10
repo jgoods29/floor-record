@@ -3779,10 +3779,46 @@
   "plain": "The House voted 296 to 126 to pass the Stop Insider Trading Act, using a fast-track process that skips amendments and requires a two-thirds vote. Most Republicans and about two-fifths of Democrats voted yes.",
   "v": 2
  },
+ "2026-348": {
+  "model": "claude-haiku-5-5",
+  "name": "Student Athlete Name and Likeness Rights Bill Procedure",
+  "plain": "The House voted 212 to 211 to end debate on a rule for considering a bill that would protect student athletes' rights to their name, image, and likeness and promote fair competition in college sports. This was a procedural step, not the final vote on the bill itself.",
+  "v": 2
+ },
+ "2026-349": {
+  "model": "claude-haiku-5-5",
+  "name": "Debate Rules for College Athlete Pay Bill",
+  "plain": "The House voted on the rules for debating a bill to protect college athletes' name, image, and likeness rights and promote fair competition. The rules were rejected, 205 in favor to 220 against, so the House did not move ahead with that debate.",
+  "v": 2
+ },
  "2026-35": {
   "model": "claude-haiku-5-5",
   "name": "House Debate Rules for Three Measures",
   "plain": "The House voted 213 to 210 to approve the rules for debating three separate measures, including ones on pregnancy centers, pregnant students' rights, and a federal land withdrawal in Minnesota. This was a procedural step that sets debate time and allowed amendments, not a vote on the measures themselves.",
+  "v": 2
+ },
+ "2026-350": {
+  "model": "claude-haiku-5-5",
+  "name": "Rules for Defense and Intelligence Bills",
+  "plain": "The House voted 212 to 210 to end debate and move toward a final vote on procedures for two bills: one authorizing military and defense spending and military personnel levels for 2027, and one renewing a federal surveillance law. This was a procedural vote, not a vote on the bills themselves.",
+  "v": 2
+ },
+ "2026-351": {
+  "model": "claude-haiku-5-5",
+  "name": "Debate Rules for Defense and Surveillance Bills",
+  "plain": "The House voted on the rules for debating two measures: a yearly defense authorization bill and a bill to renew a foreign intelligence surveillance law. The rules failed, 197 to 224, so the debate rules were not approved. This was a procedural step, not a vote on the measures themselves.",
+  "v": 2
+ },
+ "2026-352": {
+  "model": "claude-haiku-5-5",
+  "name": "Procedural Vote on Farm Programs Bill",
+  "plain": "The House voted 409 to 8 to end debate and move to a final vote on a bill to reform and continue Department of Agriculture programs through fiscal year 2031. This vote was procedural, not the final vote on the bill itself.",
+  "v": 2
+ },
+ "2026-353": {
+  "model": "claude-haiku-5-5",
+  "name": "Debate Rules for Farm Bill",
+  "plain": "The House voted 404 to 17 to approve the rules for debating a bill that would reform and continue Department of Agriculture programs through fiscal year 2031. This was a procedural step that sets how the debate will run, not a vote on the bill itself.",
   "v": 2
  },
  "2026-36": {
