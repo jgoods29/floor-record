@@ -123,16 +123,25 @@ HOOK = ('Hemp History 1: Four Votes, Eight Years', 'DARK', '\n'.join([
     f'<div style="display: flex; align-items: center; gap: 14px; {old.CAP}; color: {old.LILAC}; flex: none">Swipe For The Votes<span style="font-size: 30px; line-height: 0.8">&rarr;</span></div>',
 ]))
 
-WHAT = ('Hemp History 2: What Changes', TAG, head('What Changes December 11', 'The Federal Limit', 'On THC In Hemp')
+def mg_row(label, sub, mg, hot=False):
+    return (f'<div style="display:flex;align-items:center;gap:22px"><div style="flex:none;width:330px"><div style="{TIGHT};font-size:33px;line-height:1.08">{label}</div>'
+            f'<div style="font-size:24px;line-height:1.25;color:{SOFT};font-weight:600;margin-top:4px">{sub}</div></div>'
+            f'<div style="flex:1;min-width:0;display:flex;align-items:center;gap:16px"><div style="height:50px;border-radius:0 10px 10px 0;width:{mg / 10 * 78:.1f}%;min-width:14px;background:{GREEN if hot else INK}"></div>'
+            f'<div style="font-family:\'Inter Tight\';font-weight:900;font-size:60px;line-height:1;letter-spacing:-.03em;color:{INK};white-space:nowrap">{mg:g}<span style="font-size:26px;font-weight:700;letter-spacing:0;color:{SOFT}"> mg</span></div></div></div>')
+
+
+WHAT = ('Hemp History 2: What Changes', TAG, head('What Changes December 11', 'A Cap On THC', 'In Each Package')
     + '<div class="body" style="gap:22px">'
-    + note('Hemp and marijuana are the same plant. Federal law calls it hemp when it has very little THC.')
-    + '<div style="flex:1;min-height:0;display:flex;gap:16px">'
-    + rule('Since 2018', '0.3%', 'Of One Kind Of THC', 'Measured by weight. No cap on how much is in a package.')
-    + rule('From December 11', '0.4', 'Milligrams Per Container', 'Every kind of THC counts toward the limit.', hot=True)
-    + '</div>'
+    + note('The old rule limited how strong hemp could be. The new rule limits how much THC one package can hold.')
+    + board('How Much THC, In Milligrams',
+            '<div style="flex:1;min-height:0;display:flex;flex-direction:column;justify-content:center;gap:26px">'
+            + mg_row('The New Limit', 'For a whole container', 0.4, hot=True)
+            + mg_row('A Common Drink', 'Sold today', 5)
+            + mg_row('A Common Gummy', 'Sold today', 10)
+            + '</div>')
     + strip('What It Covers', 'Gummies, drinks and other products made from hemp. Hemp grown for fiber or grain is not affected.')
-    + fine('&raquo; The law does not say &ldquo;ban.&rdquo; Products over the limit stop counting as hemp under federal law.')
-    + '</div>' + foot(2, 'Sources: Public Law 119-37, section 781. Public Law 119-103, section 2019.'))
+    + fine('&raquo; The law does not say &ldquo;ban.&rdquo; Products over the limit stop counting as hemp. Amounts vary by product.')
+    + '</div>' + foot(2, 'Sources: Public Law 119-37. Bloomberg. Colorado DOT.'))
 
 LEGAL = ('Hemp History 3: 2018, How It Became Legal', TAG, head('Vote 1 &middot; December 2018', 'How Hemp', 'Became Legal')
     + '<div class="body" style="gap:22px">'
