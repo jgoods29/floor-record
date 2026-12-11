@@ -1,0 +1,50 @@
+{
+ "checked": "2026-12-11",
+ "compare": {
+  "earlier": "eh",
+  "from_earlier": 0.239,
+  "kept": 0.185,
+  "later": "eas",
+  "verdict": "replaced"
+ },
+ "review": true,
+ "versions": [
+  {
+   "chars": 14296,
+   "code": "ih",
+   "full_text": true,
+   "parts": [],
+   "sections": 6,
+   "short_titles": [
+    "Charlotte Woodward Organ Transplant Discrimination Prevention Act"
+   ],
+   "stage": "As introduced in the House",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr1520ih/html/BILLS-119hr1520ih.htm"
+  },
+  {
+   "chars": 14309,
+   "code": "eh",
+   "full_text": true,
+   "parts": [],
+   "sections": 6,
+   "short_titles": [
+    "Charlotte Woodward Organ Transplant Discrimination Prevention Act"
+   ],
+   "stage": "As passed by the House",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr1520eh/html/BILLS-119hr1520eh.htm"
+  },
+  {
+   "chars": 12369,
+   "code": "eas",
+   "full_text": true,
+   "parts": [],
+   "sections": 5,
+   "short_titles": [
+    "Charlotte Woodward Organ Transplant Discrimination Prevention Act"
+   ],
+   "stage": "As changed and passed by the Senate",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr1520eas/html/BILLS-119hr1520eas.htm",
+   "whole": true
+  }
+ ]
+}
