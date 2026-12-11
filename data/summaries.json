@@ -10,10 +10,10 @@
   "short": "The resolution sets recommended levels for federal revenues, spending, deficits, and debt for fiscal years 2027 through 2036, along with major spending categories. It directs four House committees (Agriculture, Armed Services, Intelligence, and Administration) to submit recommendations for legislation that would increase the deficit by specified amounts, with reports due to the House Budget Committee by September 11, 2026. The resolution also creates a reserve fund to adjust committee allocations for that reconciliation legislation and sets out budget enforcement rules, including treatment of certain agency administrative expenses and additional adjustments for items such as disaster relief and wildfire suppression."
  },
  "hconres-126": {
-  "basis": "title",
+  "basis": "summary",
   "model": "claude-haiku-5-5",
-  "one_sentence": "This measure would direct the President, under the War Powers Resolution, to remove United States Armed Forces from hostilities with Iran.",
-  "short": "The measure's official title says it directs the President, under section 5(c) of the War Powers Resolution, to remove United States Armed Forces from hostilities with Iran. No official summary is available, so the specific steps, timeline, or exceptions it contains cannot be described from the material provided. The text of the measure would be needed to explain its full provisions."
+  "one_sentence": "A concurrent resolution that would direct the President to remove U.S. Armed Forces from hostilities against Iran unless Congress has authorized them.",
+  "short": "The measure directs the President, under section 5(c) of the War Powers Resolution, to remove U.S. Armed Forces from hostilities with Iran unless a declaration of war or a congressional authorization for use of military force against Iran is in place. Forces needed to defend the United States, an ally, or a partner from imminent attack are not covered, provided the President complies with a specified provision of the War Powers Resolution. That provision generally requires removal of forces within 60 days after the President notifies or is required to notify Congress of such involvement, unless Congress authorizes the use."
  },
  "hconres-14": {
   "model": "claude-haiku-5-5",
@@ -331,6 +331,12 @@
   "model": "claude-haiku-5-5",
   "one_sentence": "This measure would authorize funding and set personnel levels for U.S. military activities, military construction, and Department of Energy defense programs for fiscal year 2027.",
   "short": "The bill is a National Defense Authorization-type measure covering fiscal year 2027. Its official title says it would authorize appropriations for Department of Defense military activities, military construction, and Department of Energy defense activities. It would also prescribe military personnel strengths for that year. The provided material does not include a detailed summary, so specific provisions and dollar amounts cannot be described here."
+ },
+ "hr-11321": {
+  "basis": "title",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "The bill would extend certain health care provisions, but the official materials provided do not specify which provisions or how.",
+  "short": "The measure's official title says it would extend certain health care provisions and address other purposes. No official summary was available, so the specific provisions, dates, and effects cannot be described from the material provided."
  },
  "hr-1144": {
   "basis": "summary",
@@ -2562,6 +2568,12 @@
   "model": "claude-haiku-5-5",
   "one_sentence": "The bill would ban consumer products containing sodium nitrite at a concentration of 10% or greater, with exceptions for certain drugs, medical devices, cosmetics, and food.",
   "short": "The Youth Poisoning Protection Act would classify consumer products with a sodium nitrite concentration of 10% or greater as banned hazardous products. The restriction does not apply to specified drugs, medical devices, cosmetics, or food products. The official summary does not describe enforcement details or the reasons for the measure."
+ },
+ "s-2933": {
+  "basis": "title",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "This bill would rename a playground in New River Gorge National Park and Preserve in West Virginia as the \"Hearts of Gold Playground,\" honoring West Virginia children and families affected by childhood cancer.",
+  "short": "The bill would redesignate a playground within New River Gorge National Park and Preserve in West Virginia under a new name, the \"Hearts of Gold Playground: In Honor of West Virginia Children and Families Impacted by Childhood Cancer.\" The official title is the only available description of the measure. No summary of further provisions is provided in the source material."
  },
  "s-2934": {
   "basis": "summary",

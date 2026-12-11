@@ -1,0 +1,81 @@
+{
+ "checked": "2026-12-11",
+ "compare": null,
+ "review": false,
+ "versions": [
+  {
+   "chars": 520454,
+   "code": "ih",
+   "full_text": true,
+   "parts": [
+    [
+     "Title I",
+     "MEDICAID",
+     ""
+    ],
+    [
+     "Title II",
+     "MEDICARE",
+     ""
+    ],
+    [
+     "Title III",
+     "HUMAN SERVICES",
+     ""
+    ],
+    [
+     "Title IV",
+     "PUBLIC HEALTH",
+     ""
+    ],
+    [
+     "Title V",
+     "PANDEMIC AND ALL-HAZARDS PREPAREDNESS AND RESPONSE ACT OF 2026",
+     ""
+    ],
+    [
+     "Subtitle A",
+     "State and Local Readiness and Response",
+     ""
+    ],
+    [
+     "Subtitle B",
+     "Federal Planning and Coordination",
+     ""
+    ],
+    [
+     "Subtitle C",
+     "Addressing the Needs of All Individuals",
+     ""
+    ],
+    [
+     "Subtitle D",
+     "Additional Reauthorizations",
+     ""
+    ],
+    [
+     "Title VI",
+     "FOOD AND DRUG ADMINISTRATION",
+     ""
+    ],
+    [
+     "Title VII",
+     "TRANSPARENCY",
+     ""
+    ],
+    [
+     "Title VIII",
+     "MISCELLANEOUS MATTERS",
+     ""
+    ]
+   ],
+   "sections": 104,
+   "short_titles": [
+    "Health Care Extenders and Improvement Act",
+    "Pandemic and All-Hazards Preparedness and Response Act of 2026"
+   ],
+   "stage": "As introduced in the House",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11321ih/html/BILLS-119hr11321ih.htm"
+  }
+ ]
+}

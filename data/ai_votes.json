@@ -3821,6 +3821,12 @@
   "plain": "The House voted 404 to 17 to approve the rules for debating a bill that would reform and continue Department of Agriculture programs through fiscal year 2031. This was a procedural step that sets how the debate will run, not a vote on the bill itself.",
   "v": 2
  },
+ "2026-354": {
+  "model": "claude-haiku-5-5",
+  "name": "Directing Removal of U.S. Forces from Iran Hostilities",
+  "plain": "The House approved a resolution directing the President to remove U.S. armed forces from hostilities against Iran, unless Congress has authorized the action or a declaration of war exists. Forces needed to defend the U.S., an ally, or a partner from imminent attack are exempt. The vote was 213 in favor and 208 against.",
+  "v": 2
+ },
  "2026-36": {
   "model": "claude-haiku-5-5",
   "name": "Funding for Pregnancy Centers Bill",
@@ -6909,6 +6915,12 @@
   "model": "claude-haiku-5-5",
   "name": "Ukraine Support Act: vote to move ahead fails",
   "plain": "The Senate voted 45 to 50 on whether to end debate and begin work on the Ukraine Support Act, which would provide aid to Ukraine and some European countries and penalize Russia. The 60 votes needed were not reached, so the Senate stayed on debate and the bill was blocked for now.",
+  "v": 1
+ },
+ "s2026-302": {
+  "model": "claude-haiku-5-5",
+  "name": "Request for Information on Venezuela's Human Rights Practices",
+  "plain": "The Senate voted on whether to take a resolution asking for information on Venezuela's human rights practices out of committee so the full Senate could consider it. The motion was rejected, 46 in favor and 50 against, so the resolution stays in committee.",
   "v": 1
  },
  "s2026-35": {

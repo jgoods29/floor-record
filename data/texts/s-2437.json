@@ -1,0 +1,37 @@
+{
+ "checked": "2026-12-11",
+ "compare": {
+  "earlier": "is",
+  "from_earlier": 0.659,
+  "kept": 0.741,
+  "later": "es",
+  "verdict": "similar"
+ },
+ "review": false,
+ "versions": [
+  {
+   "chars": 6277,
+   "code": "is",
+   "full_text": true,
+   "parts": [],
+   "sections": 2,
+   "short_titles": [
+    "Snow Water Supply Forecasting Program Reauthorization Act of 2025"
+   ],
+   "stage": "As introduced in the Senate",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119s2437is/html/BILLS-119s2437is.htm"
+  },
+  {
+   "chars": 7570,
+   "code": "es",
+   "full_text": true,
+   "parts": [],
+   "sections": 2,
+   "short_titles": [
+    "Snow Water Supply Forecasting Program Reauthorization Act of 2026"
+   ],
+   "stage": "As passed by the Senate",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119s2437es/html/BILLS-119s2437es.htm"
+  }
+ ]
+}
