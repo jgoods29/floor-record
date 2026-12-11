@@ -3827,6 +3827,12 @@
   "plain": "The House approved a resolution directing the President to remove U.S. armed forces from hostilities against Iran, unless Congress has authorized the action or a declaration of war exists. Forces needed to defend the U.S., an ally, or a partner from imminent attack are exempt. The vote was 213 in favor and 208 against.",
   "v": 2
  },
+ "2026-355": {
+  "model": "claude-haiku-5-5",
+  "name": "Farm Bill",
+  "plain": "The House passed the Farm, Food, and National Security Act of 2026, 376 to 43, a bill that renews and changes Department of Agriculture programs through 2031, including farm support, conservation, nutrition assistance, and rules for E15 fuel and beef labeling.",
+  "v": 2
+ },
  "2026-36": {
   "model": "claude-haiku-5-5",
   "name": "Funding for Pregnancy Centers Bill",
