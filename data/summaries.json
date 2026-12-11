@@ -332,6 +332,12 @@
   "one_sentence": "This measure would authorize funding and set personnel levels for U.S. military activities, military construction, and Department of Energy defense programs for fiscal year 2027.",
   "short": "The bill is a National Defense Authorization-type measure covering fiscal year 2027. Its official title says it would authorize appropriations for Department of Defense military activities, military construction, and Department of Energy defense activities. It would also prescribe military personnel strengths for that year. The provided material does not include a detailed summary, so specific provisions and dollar amounts cannot be described here."
  },
+ "hr-11321": {
+  "basis": "title",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "The bill would extend certain health care provisions, but the official materials provided do not specify which provisions or how.",
+  "short": "The measure's official title says it would extend certain health care provisions and address other purposes. No official summary was available, so the specific provisions, dates, and effects cannot be described from the material provided."
+ },
  "hr-1144": {
   "basis": "summary",
   "model": "claude-haiku-5-5",
