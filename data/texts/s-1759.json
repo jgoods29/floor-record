@@ -1,0 +1,37 @@
+{
+ "checked": "2026-12-12",
+ "compare": {
+  "earlier": "is",
+  "from_earlier": 0.253,
+  "kept": 0.338,
+  "later": "es",
+  "verdict": "similar"
+ },
+ "review": false,
+ "versions": [
+  {
+   "chars": 1882,
+   "code": "is",
+   "full_text": true,
+   "parts": [],
+   "sections": 2,
+   "short_titles": [
+    "Supersonic Aviation Modernization Act"
+   ],
+   "stage": "As introduced in the Senate",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119s1759is/html/BILLS-119s1759is.htm"
+  },
+  {
+   "chars": 2917,
+   "code": "es",
+   "full_text": true,
+   "parts": [],
+   "sections": 2,
+   "short_titles": [
+    "Supersonic Aviation Modernization Act"
+   ],
+   "stage": "As passed by the Senate",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119s1759es/html/BILLS-119s1759es.htm"
+  }
+ ]
+}

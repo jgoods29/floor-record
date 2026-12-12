@@ -1,0 +1,37 @@
+{
+ "checked": "2026-12-12",
+ "compare": {
+  "earlier": "is",
+  "from_earlier": 0.76,
+  "kept": 0.62,
+  "later": "es",
+  "verdict": "similar"
+ },
+ "review": false,
+ "versions": [
+  {
+   "chars": 1436,
+   "code": "is",
+   "full_text": true,
+   "parts": [],
+   "sections": 2,
+   "short_titles": [
+    "FAIR Leave Act"
+   ],
+   "stage": "As introduced in the Senate",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119s3321is/html/BILLS-119s3321is.htm"
+  },
+  {
+   "chars": 1429,
+   "code": "es",
+   "full_text": true,
+   "parts": [],
+   "sections": 2,
+   "short_titles": [
+    "FAIR Leave Act"
+   ],
+   "stage": "As passed by the Senate",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119s3321es/html/BILLS-119s3321es.htm"
+  }
+ ]
+}

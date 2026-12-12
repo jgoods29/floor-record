@@ -1,0 +1,37 @@
+{
+ "checked": "2026-12-12",
+ "compare": {
+  "earlier": "is",
+  "from_earlier": 0.547,
+  "kept": 0.668,
+  "later": "es",
+  "verdict": "similar"
+ },
+ "review": false,
+ "versions": [
+  {
+   "chars": 6974,
+   "code": "is",
+   "full_text": true,
+   "parts": [],
+   "sections": 3,
+   "short_titles": [
+    "Guidance Out Of Darkness Act"
+   ],
+   "stage": "As introduced in the Senate",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119s252is/html/BILLS-119s252is.htm"
+  },
+  {
+   "chars": 8421,
+   "code": "es",
+   "full_text": true,
+   "parts": [],
+   "sections": 8,
+   "short_titles": [
+    "Guidance Out Of Darkness Act"
+   ],
+   "stage": "As passed by the Senate",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119s252es/html/BILLS-119s252es.htm"
+  }
+ ]
+}

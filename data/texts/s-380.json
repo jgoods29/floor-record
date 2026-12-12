@@ -1,0 +1,37 @@
+{
+ "checked": "2026-12-12",
+ "compare": {
+  "earlier": "is",
+  "from_earlier": 0.116,
+  "kept": 0.062,
+  "later": "es",
+  "verdict": "replaced"
+ },
+ "review": true,
+ "versions": [
+  {
+   "chars": 11646,
+   "code": "is",
+   "full_text": true,
+   "parts": [],
+   "sections": 5,
+   "short_titles": [
+    "Rural Obstetrics Readiness Act"
+   ],
+   "stage": "As introduced in the Senate",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119s380is/html/BILLS-119s380is.htm"
+  },
+  {
+   "chars": 7711,
+   "code": "es",
+   "full_text": true,
+   "parts": [],
+   "sections": 4,
+   "short_titles": [
+    "Rural Obstetrics Readiness Act"
+   ],
+   "stage": "As passed by the Senate",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119s380es/html/BILLS-119s380es.htm"
+  }
+ ]
+}
