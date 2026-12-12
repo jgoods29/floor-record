@@ -1,6 +1,12 @@
 {
- "checked": "2026-12-09",
- "compare": null,
+ "checked": "2026-12-12",
+ "compare": {
+  "earlier": "ih",
+  "from_earlier": 0.674,
+  "kept": 0.698,
+  "later": "eh",
+  "verdict": "similar"
+ },
  "review": false,
  "versions": [
   {
@@ -14,6 +20,18 @@
    ],
    "stage": "As introduced in the House",
    "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr8597ih/html/BILLS-119hr8597ih.htm"
+  },
+  {
+   "chars": 5757,
+   "code": "eh",
+   "full_text": true,
+   "parts": [],
+   "sections": 2,
+   "short_titles": [
+    "Air Traffic Situational Awareness Enhancement Act"
+   ],
+   "stage": "As passed by the House",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr8597eh/html/BILLS-119hr8597eh.htm"
   }
  ]
 }

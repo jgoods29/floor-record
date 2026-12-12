@@ -1,7 +1,13 @@
 {
- "checked": "2026-12-03",
- "compare": null,
- "review": false,
+ "checked": "2026-12-12",
+ "compare": {
+  "earlier": "ih",
+  "from_earlier": 0.203,
+  "kept": 0.439,
+  "later": "eh",
+  "verdict": "replaced"
+ },
+ "review": true,
  "versions": [
   {
    "chars": 35269,
@@ -14,6 +20,18 @@
    ],
    "stage": "As introduced in the House",
    "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr8730ih/html/BILLS-119hr8730ih.htm"
+  },
+  {
+   "chars": 80554,
+   "code": "eh",
+   "full_text": true,
+   "parts": [],
+   "sections": 12,
+   "short_titles": [
+    "Connected Vehicle Security Act of 2026"
+   ],
+   "stage": "As passed by the House",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr8730eh/html/BILLS-119hr8730eh.htm"
   }
  ]
 }

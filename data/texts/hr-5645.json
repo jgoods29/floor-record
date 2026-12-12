@@ -1,6 +1,12 @@
 {
- "checked": "2026-12-09",
- "compare": null,
+ "checked": "2026-12-12",
+ "compare": {
+  "earlier": "ih",
+  "from_earlier": 0.926,
+  "kept": 0.907,
+  "later": "eh",
+  "verdict": "similar"
+ },
  "review": false,
  "versions": [
   {
@@ -14,6 +20,18 @@
    ],
    "stage": "As introduced in the House",
    "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr5645ih/html/BILLS-119hr5645ih.htm"
+  },
+  {
+   "chars": 25431,
+   "code": "eh",
+   "full_text": true,
+   "parts": [],
+   "sections": 4,
+   "short_titles": [
+    "Pray Safe Act of 2025"
+   ],
+   "stage": "As passed by the House",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr5645eh/html/BILLS-119hr5645eh.htm"
   }
  ]
 }

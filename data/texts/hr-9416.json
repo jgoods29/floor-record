@@ -1,6 +1,12 @@
 {
- "checked": "2026-12-09",
- "compare": null,
+ "checked": "2026-12-12",
+ "compare": {
+  "earlier": "ih",
+  "from_earlier": 0.955,
+  "kept": 0.912,
+  "later": "eh",
+  "verdict": "similar"
+ },
  "review": false,
  "versions": [
   {
@@ -14,6 +20,18 @@
    ],
    "stage": "As introduced in the House",
    "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr9416ih/html/BILLS-119hr9416ih.htm"
+  },
+  {
+   "chars": 7533,
+   "code": "eh",
+   "full_text": true,
+   "parts": [],
+   "sections": 6,
+   "short_titles": [
+    "Ocmulgee Mounds National Park Redesignation Act"
+   ],
+   "stage": "As passed by the House",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr9416eh/html/BILLS-119hr9416eh.htm"
   }
  ]
 }

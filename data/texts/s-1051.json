@@ -1,10 +1,10 @@
 {
- "checked": "2026-12-09",
+ "checked": "2026-12-12",
  "compare": {
-  "earlier": "is",
-  "from_earlier": 0.971,
-  "kept": 0.945,
-  "later": "es",
+  "earlier": "es",
+  "from_earlier": 0.839,
+  "kept": 0.808,
+  "later": "enr",
   "verdict": "similar"
  },
  "review": false,
@@ -32,6 +32,31 @@
    ],
    "stage": "As passed by the Senate",
    "url": "https://www.govinfo.gov/content/pkg/BILLS-119s1051es/html/BILLS-119s1051es.htm"
+  },
+  {
+   "chars": 8056,
+   "code": "eah",
+   "full_text": true,
+   "parts": [],
+   "sections": 5,
+   "short_titles": [
+    "Historic Greenwood District--Black Wall Street National Monument Establishment Act"
+   ],
+   "stage": "As changed and passed by the House",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119s1051eah/html/BILLS-119s1051eah.htm",
+   "whole": true
+  },
+  {
+   "chars": 7607,
+   "code": "enr",
+   "full_text": true,
+   "parts": [],
+   "sections": 5,
+   "short_titles": [
+    "Historic Greenwood District--Black Wall Street National Monument Establishment Act"
+   ],
+   "stage": "As sent to the President",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119s1051enr/html/BILLS-119s1051enr.htm"
   }
  ]
 }
