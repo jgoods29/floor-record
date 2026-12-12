@@ -64,7 +64,7 @@ def top_votes(week, n=6):
     return order[:n]
 
 
-GOOD = ("Passed", "Confirmed", "Adopted", "Taken Up", "Debate Ended", "Agreed To", "Vote Forced", "Veto Overridden")
+GOOD = ("Passed", "Approved", "Confirmed", "Adopted", "Taken Up", "Debate Ended", "Agreed To", "Vote Forced", "Veto Overridden")
 
 
 def section(title, inner):
@@ -79,8 +79,10 @@ def label_section(title, inner):
             f'<div style="margin-top:6px">{inner}</div></td></tr>')
 
 
-def pill(text, bg, fg="#fff"):
-    return f'<span style="display:inline-block;background:{bg};color:{fg};border-radius:99px;padding:3px 11px;font-size:12px;font-weight:700">{e(text)}</span>'
+def pill(text, bg, fg="#fff", line=None):
+    """A small rounded tag. Colour is held back in the email (owner, 2026-12-11: "too much color going on"): red and blue
+    mean party and nothing else, so results and Yes or No are dark ink or an outline, never red or green."""
+    return f'<span style="display:inline-block;background:{bg};color:{fg};border:1px solid {line or bg};border-radius:99px;padding:2px 10px;font-size:12px;font-weight:700">{e(text)}</span>'
 
 
 def party_bar(label, counts, total):
@@ -98,11 +100,11 @@ def party_bar(label, counts, total):
 
 def vote_block(v, site):
     ok = v["outcome"] in GOOD
-    tags = pill(v["outcome"], GREEN if ok else NO) + (" " + pill("Close vote", PURPLE) if v["close"] else "") + (" " + pill("In the news", "#127A3E") if v.get("news") else "")
+    tags = pill(v["outcome"], INK) + (" " + pill("Close vote", "#fff", INK, LINE) if v["close"] else "") + (" " + pill("In the news", "#E8F3EC", GREEN) if v.get("news") else "")
     by, total = v.get("by") or {}, max(1, v["yea"] + v["nay"])
     bars = (f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-top:10px">{party_bar("Yes", by.get("yea", [0, 0, 0]), total)}'
             f'{party_bar("No", by.get("nay", [0, 0, 0]), total)}</table>') if by else f'<div style="font-size:14px;font-weight:700;color:{INK};margin-top:6px">{v["yea"]} to {v["nay"]}</div>'
-    return (f'<div style="border:1px solid {LINE};border-top:4px solid {GREEN if ok else NO};border-radius:12px;padding:16px 18px;margin-bottom:12px">'
+    return (f'<div style="border:1px solid {LINE};border-radius:12px;padding:16px 18px;margin-bottom:12px">'
             f'<div style="font-size:12px;color:{MUTED};margin-bottom:6px">{e(v["chamber"])} · {nice(v["date"])} &nbsp;{tags}</div>'
             f'<a href="{site}{v["pre"]}votes/{v["id"]}/" style="color:{INK};font-size:18px;font-weight:700;text-decoration:none;line-height:1.3">{e(v["name"])}</a>'
             + (f'<div style="font-size:14px;color:{T2};margin-top:6px;line-height:1.5">{e(v["plain"])}</div>' if v["plain"] else "")
@@ -120,7 +122,7 @@ def person_block(p, week, site, friday):
         mine = [v for v in week if p["id"] in v["pos"]][:6]
         for v in mine:
             pos = v["pos"][p["id"]]
-            chip = pill({"yea": "Yes", "nay": "No"}.get(pos, "Missed"), {"yea": GREEN, "nay": NO}.get(pos, IND))
+            chip = pill("Yes", INK) if pos == "yea" else pill("No", "#fff", INK, INK) if pos == "nay" else pill("Missed", "#fff", MUTED, LINE)
             rows += (f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-top:8px"><tr><td width="66" valign="top">{chip}</td>'
                      f'<td style="font-size:14px;color:{T2};line-height:1.4"><a href="{site}{v["pre"]}votes/{v["id"]}/" style="color:{INK};text-decoration:none">{e(v["name"])}</a>'
                      f' <span style="color:{MUTED}">({e(v["outcome"].lower().replace("senate", "Senate").replace("house", "House"))})</span></td></tr></table>')
@@ -129,7 +131,7 @@ def person_block(p, week, site, friday):
     elif p["phone"]:
         rows = (f'<div style="margin-top:10px"><a href="tel:{e(p["phone"])}" style="display:inline-block;background:{PURPLE};color:#fff;font-weight:700;font-size:14px;'
                 f'text-decoration:none;border-radius:99px;padding:8px 16px">Call {e(p["phone"])}</a></div>')
-    return (f'<div style="background:{TINT};border-left:4px solid {col};border-radius:12px;padding:14px 16px;margin-bottom:10px">'
+    return (f'<div style="background:{TINT};border-radius:12px;padding:14px 16px;margin-bottom:10px">'
             f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>{badge}<td>{head}{rows}</td></tr></table></div>')
 
 
@@ -155,7 +157,7 @@ def build_email(edition, data, people, site, acct, unsub="{{unsub}}"):
                 kicker, when = "Last week in Congress, in plain English.", f"Week Of {monday.strftime('%B')} {monday.day}"
         passed = sum(1 for v in week if v["outcome"] in GOOD)
         parts.append(f'<tr><td style="padding:22px 27px 0 27px"><table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>'
-                     f'{stat(len(week), "Real Votes", PTINT, PURPLE)}{stat(passed, "Went Through", "#E8F3EC", GREEN)}{stat(sum(1 for v in week if v["close"]), "Close Calls", "#FBEAEA", NO)}</tr></table></td></tr>')
+                     f'{stat(len(week), "Real Votes", TINT, INK)}{stat(passed, "Went Through", TINT, INK)}{stat(sum(1 for v in week if v["close"]), "Close Calls", TINT, INK)}</tr></table></td></tr>')
         parts.append(section("Across The Country", "".join(vote_block(v, site) for v in top)
                              + f'<div style="font-size:12px;color:{MUTED}">Bars show who voted each way: <span style="color:{REP};font-weight:700">red is Republican</span>, <span style="color:{DEM};font-weight:700">blue is Democrat</span>.</div>' if top else
                              f'<div style="font-size:15px;color:{T2}">Congress held no votes on real questions this week. It was likely out of session.</div>'))

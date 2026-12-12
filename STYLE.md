@@ -257,3 +257,8 @@ The owner asked that every note and fix he gives be studied and turned into a ru
 - When wording is stuck, give the full numbered list of options, including ones already tried, and let him pick a number.
 - Show colour and layout choices as pictures side by side rather than describing them.
 - He will ask "is that accurate" about anything new. Check each line before showing it and say which lines are confirmed and against what.
+
+- Email (2026-12-11): "too much color going on." In the email, red and blue are for party and nothing else. Results, Yes and No, and tiles stay navy, grey or an outline, with at most one soft accent. A colour that already means something is never reused for a second meaning on the same page.
+- A reader's first question gets its own box and its own colour (the hemp post's "Not Affected" box, 2026-12-11), not a clause tucked into another sentence.
+- A headline says what Congress did in a verb anyone knows ("Congress Passes The Limit", "Congress Delays The Start"). Procedure goes in small print or nowhere.
+- Two numbers shown side by side must be the same kind of number. A percentage next to a weight cannot be compared; show both in one unit against something familiar.

@@ -6,6 +6,12 @@
     "short": "Shutdown Deadline"
   },
   {
+    "vote": "s2026-303",
+    "label": "Short-Term Government Funding: How Each Senator Voted On Ending Debate",
+    "until": "2026-12-17",
+    "short": "Senate Funding Vote"
+  },
+  {
     "vote": "2026-345",
     "label": "Stock Trading Ban Fails In The House: How Each Member Voted",
     "until": "2026-12-17",
@@ -22,11 +28,5 @@
     "label": "Motion To Table Impeachment Of President Trump: How Each House Member Voted",
     "until": "2026-12-16",
     "short": "Impeachment Vote"
-  },
-  {
-    "vote": "2026-333",
-    "label": "Epstein Files Transparency Act II: How Each House Member Voted",
-    "until": "2026-12-16",
-    "short": "Epstein Files"
   }
 ]
