@@ -162,7 +162,7 @@
     },
     "2026-343": {
       "name": "Short-Term Government Funding Through March 19",
-      "plain": "The House voted 344 to 74 to pass a bill that keeps the government funded through March 19, 2027. It also funds Congress's own operations, military construction and the Department of Veterans Affairs for the 2027 budget year, and extends some health and transportation programs. It came up under a fast-track process that needs two-thirds support. On December 11 the Senate voted 85 to 14 to end debate on it. A final Senate vote was still to come."
+      "plain": "The House voted 344 to 74 to pass a bill that keeps the government funded through March 19, 2027. It also funds Congress's own operations, military construction and the Department of Veterans Affairs for the 2027 budget year, and extends some health and transportation programs. It came up under a fast-track process that needs two-thirds support. On December 11 the Senate voted 85 to 14 to end debate on it. The Senate agreed to the bill later that day, December 11, 82 to 14."
     },
     "s2026-300": {
       "name": "Senate Year-End Package: Vote To Move Ahead Fails",
@@ -170,7 +170,11 @@
     },
     "s2026-303": {
       "name": "Short-Term Government Funding: Senate Votes To End Debate",
-      "plain": "The Senate voted 85 to 14 to end debate on the House-passed bill that keeps the government funded through March 19, 2027. Ending debate needed 60 votes. A final Senate vote on the bill itself was still to come."
+      "plain": "The Senate voted 85 to 14 to end debate on the House-passed bill that keeps the government funded through March 19, 2027. Ending debate needed 60 votes. The Senate agreed to the bill later that day, December 11, 82 to 14."
+    },
+    "s2026-305": {
+      "name": "Short-Term Government Funding: Senate Agrees, 82 To 14",
+      "plain": "The Senate voted 82 to 14 to agree to the House version of the bill that keeps the government funded through March 19, 2027. It was the last vote in Congress on the bill."
     }
   },
   "carried": {
