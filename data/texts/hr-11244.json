@@ -1,6 +1,1146 @@
 {
- "checked": "2026-12-09",
+ "checked": "2026-12-15",
  "compare": null,
  "review": false,
- "versions": []
+ "versions": [
+  {
+   "chars": 5906723,
+   "code": "ih",
+   "full_text": false,
+   "parts": [
+    [
+     "Division A",
+     "DEPARTMENT OF DEFENSE AUTHORIZATIONS",
+     "A"
+    ],
+    [
+     "Title I",
+     "PROCUREMENT",
+     "A"
+    ],
+    [
+     "Subtitle A",
+     "Authorization of Appropriations",
+     "A"
+    ],
+    [
+     "Subtitle B",
+     "Army Programs",
+     "A"
+    ],
+    [
+     "Subtitle C",
+     "Navy Programs",
+     "A"
+    ],
+    [
+     "Subtitle D",
+     "Air Force Programs",
+     "A"
+    ],
+    [
+     "Subtitle E",
+     "Defense-wide, Joint, and Multiservice Matters",
+     "A"
+    ],
+    [
+     "Title II",
+     "RESEARCH, DEVELOPMENT, TEST, AND EVALUATION",
+     "A"
+    ],
+    [
+     "Subtitle A",
+     "Authorization of Appropriations",
+     "A"
+    ],
+    [
+     "Subtitle B",
+     "Program Requirements, Restrictions, and Limitations",
+     "A"
+    ],
+    [
+     "Subtitle C",
+     "Plans, Reports, and Other Matters",
+     "A"
+    ],
+    [
+     "Title III",
+     "OPERATION AND MAINTENANCE",
+     "A"
+    ],
+    [
+     "Subtitle A",
+     "Authorization of Appropriations",
+     "A"
+    ],
+    [
+     "Subtitle B",
+     "Energy and Environment",
+     "A"
+    ],
+    [
+     "Subtitle C",
+     "Logistics and Sustainment",
+     "A"
+    ],
+    [
+     "Subtitle D",
+     "Organic Industrial Base Reform",
+     "A"
+    ],
+    [
+     "Subtitle E",
+     "Other Matters",
+     "A"
+    ],
+    [
+     "Title IV",
+     "MILITARY PERSONNEL AUTHORIZATIONS",
+     "A"
+    ],
+    [
+     "Subtitle A",
+     "Active Forces",
+     "A"
+    ],
+    [
+     "Subtitle B",
+     "Reserve Forces",
+     "A"
+    ],
+    [
+     "Subtitle C",
+     "Authorization of Appropriations",
+     "A"
+    ],
+    [
+     "Title V",
+     "MILITARY PERSONNEL POLICY",
+     "A"
+    ],
+    [
+     "Subtitle A",
+     "Officer Policy and Reserve Component Management",
+     "A"
+    ],
+    [
+     "Subtitle B",
+     "Recruitment, General Service Authorities and Prohibitions,",
+     "A"
+    ],
+    [
+     "Subtitle C",
+     "Member Training",
+     "A"
+    ],
+    [
+     "Subtitle D",
+     "Member Education",
+     "A"
+    ],
+    [
+     "Subtitle E",
+     "Military Justice",
+     "A"
+    ],
+    [
+     "Subtitle F",
+     "Investigations and Other Legal Matters",
+     "A"
+    ],
+    [
+     "Subtitle G",
+     "Career Transition",
+     "A"
+    ],
+    [
+     "Subtitle H",
+     "Family Programs, Child Care, and Dependent Education",
+     "A"
+    ],
+    [
+     "Subtitle I",
+     "Decorations and Awards",
+     "A"
+    ],
+    [
+     "Subtitle J",
+     "Other Matters and Miscellaneous Reports",
+     "A"
+    ],
+    [
+     "Title VI",
+     "COMPENSATION AND OTHER PERSONNEL BENEFITS",
+     "A"
+    ],
+    [
+     "Subtitle A",
+     "Basic, Bonus, and Incentive Pays",
+     "A"
+    ],
+    [
+     "Subtitle B",
+     "Allowances",
+     "A"
+    ],
+    [
+     "Subtitle C",
+     "Leave",
+     "A"
+    ],
+    [
+     "Subtitle D",
+     "Family and Survivor Benefits",
+     "A"
+    ],
+    [
+     "Subtitle E",
+     "Defense Resale Matters",
+     "A"
+    ],
+    [
+     "Subtitle F",
+     "Other Benefits, Reports, and Briefings",
+     "A"
+    ],
+    [
+     "Title VII",
+     "HEALTH CARE PROVISIONS",
+     "A"
+    ],
+    [
+     "Subtitle A",
+     "TRICARE and Other Health Benefits",
+     "A"
+    ],
+    [
+     "Subtitle B",
+     "Health Care Administration",
+     "A"
+    ],
+    [
+     "Subtitle C",
+     "Studies, Reports, and Other Matters",
+     "A"
+    ],
+    [
+     "Title VIII",
+     "ACQUISITION POLICY, ACQUISITION MANAGEMENT, AND RELATED MATTERS",
+     "A"
+    ],
+    [
+     "Subtitle A",
+     "Acquisition Policy and Management",
+     "A"
+    ],
+    [
+     "Subtitle B",
+     "Amendments to General Contracting Authorities, Procedures,",
+     "A"
+    ],
+    [
+     "Subtitle C",
+     "Provisions Relating to Workforce Development",
+     "A"
+    ],
+    [
+     "Subtitle D",
+     "Intellectual Property Matters",
+     "A"
+    ],
+    [
+     "Subtitle E",
+     "Provisions Relating to Supply Chains and Domestic Sourcing",
+     "A"
+    ],
+    [
+     "Subtitle F",
+     "Prohibitions and Limitations on Procurement",
+     "A"
+    ],
+    [
+     "Subtitle G",
+     "Industrial Base Matters",
+     "A"
+    ],
+    [
+     "Subtitle H",
+     "Other Matters",
+     "A"
+    ],
+    [
+     "Title IX",
+     "DEPARTMENT OF DEFENSE ORGANIZATION AND MANAGEMENT",
+     "A"
+    ],
+    [
+     "Title X",
+     "GENERAL PROVISIONS",
+     "A"
+    ],
+    [
+     "Subtitle A",
+     "Financial Matters",
+     "A"
+    ],
+    [
+     "Subtitle B",
+     "Naval Vessels and Shipyards",
+     "A"
+    ],
+    [
+     "Subtitle C",
+     "Counterterrorism",
+     "A"
+    ],
+    [
+     "Subtitle D",
+     "Miscellaneous Authorities and Limitations",
+     "A"
+    ],
+    [
+     "Subtitle E",
+     "Studies and Reports",
+     "A"
+    ],
+    [
+     "Subtitle F",
+     "Other Matters",
+     "A"
+    ],
+    [
+     "Title XI",
+     "CIVILIAN PERSONNEL",
+     "A"
+    ],
+    [
+     "Title XII",
+     "MATTERS RELATING TO FOREIGN NATIONS",
+     "A"
+    ],
+    [
+     "Subtitle A",
+     "Assistance and Training",
+     "A"
+    ],
+    [
+     "Subtitle B",
+     "Matters Relating to the Near and Middle East",
+     "A"
+    ],
+    [
+     "Subtitle C",
+     "Matters Relating to Europe and NATO",
+     "A"
+    ],
+    [
+     "Subtitle D",
+     "Matters Relating to the Indo-Pacific Region",
+     "A"
+    ],
+    [
+     "Subtitle E",
+     "Matters Relating to Asia and AUKUS",
+     "A"
+    ],
+    [
+     "Subtitle F",
+     "Reports and Other Matters",
+     "A"
+    ],
+    [
+     "Title XIV",
+     "OTHER AUTHORIZATIONS",
+     "A"
+    ],
+    [
+     "Subtitle A",
+     "Military Programs",
+     "A"
+    ],
+    [
+     "Subtitle B",
+     "Other Matters",
+     "A"
+    ],
+    [
+     "Title XV",
+     "CYBERSPACE-RELATED MATTERS",
+     "A"
+    ],
+    [
+     "Subtitle A",
+     "Cyber Operations",
+     "A"
+    ],
+    [
+     "Subtitle B",
+     "Cybersecurity",
+     "A"
+    ],
+    [
+     "Subtitle C",
+     "Information Technology and Data Management",
+     "A"
+    ],
+    [
+     "Subtitle D",
+     "Artificial Intelligence",
+     "A"
+    ],
+    [
+     "Subtitle E",
+     "Reports and Other Matters",
+     "A"
+    ],
+    [
+     "Title XVI",
+     "SPACE ACTIVITIES, STRATEGIC PROGRAMS, AND INTELLIGENCE MATTERS",
+     "A"
+    ],
+    [
+     "Subtitle A",
+     "Space Activities",
+     "A"
+    ],
+    [
+     "Subtitle B",
+     "Defense Intelligence and Intelligence-Related Activities",
+     "A"
+    ],
+    [
+     "Subtitle C",
+     "Nuclear Forces",
+     "A"
+    ],
+    [
+     "Subtitle D",
+     "Missile Defense Programs",
+     "A"
+    ],
+    [
+     "Subtitle E",
+     "Other Matters",
+     "A"
+    ],
+    [
+     "Title XVII",
+     "OTHER DEFENSE MATTERS",
+     "A"
+    ],
+    [
+     "Title XVIII",
+     "ROTORCRAFT OPERATIONS TRANSPARENCY AND OVERSIGHT REFORM",
+     "A"
+    ],
+    [
+     "Subtitle A",
+     "Civil Aviation Matters",
+     "A"
+    ],
+    [
+     "Subtitle B",
+     "Department of Defense Matters",
+     "A"
+    ],
+    [
+     "Division B",
+     "MILITARY CONSTRUCTION AUTHORIZATIONS",
+     "B"
+    ],
+    [
+     "Title XXI",
+     "ARMY MILITARY CONSTRUCTION",
+     "B"
+    ],
+    [
+     "Title XXII",
+     "NAVY MILITARY CONSTRUCTION",
+     "B"
+    ],
+    [
+     "Title XXIII",
+     "AIR FORCE MILITARY CONSTRUCTION",
+     "B"
+    ],
+    [
+     "Title XXIV",
+     "DEFENSE AGENCIES MILITARY CONSTRUCTION",
+     "B"
+    ],
+    [
+     "Title XXV",
+     "INTERNATIONAL PROGRAMS",
+     "B"
+    ],
+    [
+     "Subtitle A",
+     "North Atlantic Treaty Organization Security Investment",
+     "B"
+    ],
+    [
+     "Subtitle B",
+     "Host Country In-Kind Contributions",
+     "B"
+    ],
+    [
+     "Title XXVI",
+     "GUARD AND RESERVE FORCES FACILITIES",
+     "B"
+    ],
+    [
+     "Title XXVII",
+     "BASE REALIGNMENT AND CLOSURE ACTIVITIES",
+     "B"
+    ],
+    [
+     "Title XXVIII",
+     "MILITARY CONSTRUCTION GENERAL PROVISIONS",
+     "B"
+    ],
+    [
+     "Subtitle A",
+     "Military Construction Programs",
+     "B"
+    ],
+    [
+     "Subtitle B",
+     "Military Housing Reforms",
+     "B"
+    ],
+    [
+     "Subtitle C",
+     "Real Property and Facilities Administration",
+     "B"
+    ],
+    [
+     "Subtitle D",
+     "Land Conveyances and Withdrawals",
+     "B"
+    ],
+    [
+     "Subtitle E",
+     "Land Conveyances, Hawaii",
+     "B"
+    ],
+    [
+     "Subtitle F",
+     "Pilot Programs",
+     "B"
+    ],
+    [
+     "Subtitle G",
+     "Miscellaneous Authorities",
+     "B"
+    ],
+    [
+     "Subtitle H",
+     "Reports and Other Matters",
+     "B"
+    ],
+    [
+     "Division C",
+     "DEPARTMENT OF ENERGY NATIONAL SECURITY AUTHORIZATIONS AND OTHER AUTHORIZATIONS",
+     "C"
+    ],
+    [
+     "Title XXXI",
+     "DEPARTMENT OF ENERGY NATIONAL SECURITY PROGRAMS",
+     "C"
+    ],
+    [
+     "Subtitle A",
+     "National Security Programs and Authorizations",
+     "C"
+    ],
+    [
+     "Subtitle B",
+     "Program Authorizations, Restrictions, and Limitations",
+     "C"
+    ],
+    [
+     "Subtitle C",
+     "Reports and Other Matters",
+     "C"
+    ],
+    [
+     "Title XXXII",
+     "DEFENSE NUCLEAR FACILITIES SAFETY BOARD",
+     "C"
+    ],
+    [
+     "Title XXXIV",
+     "NAVAL PETROLEUM RESERVES",
+     "C"
+    ],
+    [
+     "Title XXXV",
+     "MARITIME ADMINISTRATION",
+     "C"
+    ],
+    [
+     "Subtitle A",
+     "Merchant Marine Academy",
+     "C"
+    ],
+    [
+     "Subtitle B",
+     "Other Matters",
+     "C"
+    ],
+    [
+     "Division D",
+     "FUNDING TABLES",
+     "D"
+    ],
+    [
+     "Title XLI",
+     "PROCUREMENT",
+     "D"
+    ],
+    [
+     "Title XLII",
+     "RESEARCH, DEVELOPMENT, TEST, AND EVALUATION",
+     "D"
+    ],
+    [
+     "Title XLIII",
+     "OPERATION AND MAINTENANCE",
+     "D"
+    ],
+    [
+     "Title XLIV",
+     "MILITARY PERSONNEL",
+     "D"
+    ],
+    [
+     "Title XLV",
+     "OTHER AUTHORIZATIONS",
+     "D"
+    ],
+    [
+     "Title XLVI",
+     "MILITARY CONSTRUCTION",
+     "D"
+    ],
+    [
+     "Title XLVII",
+     "DEPARTMENT OF ENERGY NATIONAL SECURITY PROGRAMS",
+     "D"
+    ],
+    [
+     "Division E",
+     "JEANNE SHAHEEN DEPARTMENT OF STATE AUTHORIZATION ACT FOR FISCAL YEAR 2027",
+     "E"
+    ],
+    [
+     "Title LI",
+     "FOREIGN SERVICE",
+     "E"
+    ],
+    [
+     "Subtitle A",
+     "References and General Provisions",
+     "E"
+    ],
+    [
+     "Subtitle B",
+     "Management of Service",
+     "E"
+    ],
+    [
+     "Subtitle C",
+     "Appointments",
+     "E"
+    ],
+    [
+     "Subtitle D",
+     "Classification of Positions and Assignments",
+     "E"
+    ],
+    [
+     "Subtitle E",
+     "Promotion and Retention",
+     "E"
+    ],
+    [
+     "Subtitle F",
+     "Career Development, Training, and Orientation",
+     "E"
+    ],
+    [
+     "Subtitle G",
+     "Other Matters",
+     "E"
+    ],
+    [
+     "Title LII",
+     "ECONOMIC GROWTH, ENERGY, AND THE ENVIRONMENT",
+     "E"
+    ],
+    [
+     "Title LIII",
+     "MANAGEMENT",
+     "E"
+    ],
+    [
+     "Title LIV",
+     "ARMS CONTROL AND INTERNATIONAL SECURITY",
+     "E"
+    ],
+    [
+     "Title LV",
+     "GENERAL ORGANIZATION",
+     "E"
+    ],
+    [
+     "Title LVI",
+     "FOREIGN POLICY PROVISIONS",
+     "E"
+    ],
+    [
+     "Subtitle A",
+     "General Matters",
+     "E"
+    ],
+    [
+     "Subtitle B",
+     "Matters Relating to Syria",
+     "E"
+    ],
+    [
+     "Subtitle C",
+     "Secretary of State",
+     "E"
+    ],
+    [
+     "Subtitle D",
+     "Political Affairs",
+     "E"
+    ],
+    [
+     "Subtitle E",
+     "Other Matters",
+     "E"
+    ],
+    [
+     "Title LVII",
+     "SANCTIONS",
+     "E"
+    ],
+    [
+     "Subtitle A",
+     "Strategic Subsea Cables Act of 2026",
+     "E"
+    ],
+    [
+     "Subtitle B",
+     "Deter PRC Aggression Against Taiwan Act",
+     "E"
+    ],
+    [
+     "Subtitle C",
+     "Dismantle SCAMS Act",
+     "E"
+    ],
+    [
+     "Subtitle D",
+     "SHADOW Fleet Sanctions Act of 2026",
+     "E"
+    ],
+    [
+     "Subtitle E",
+     "PEACE in Sudan",
+     "E"
+    ],
+    [
+     "Division F",
+     "INTELLIGENCE AUTHORIZATION ACT FOR FISCAL YEAR 2027",
+     "F"
+    ],
+    [
+     "Title LXI",
+     "INTELLIGENCE ACTIVITIES",
+     "F"
+    ],
+    [
+     "Title LXII",
+     "CENTRAL INTELLIGENCE AGENCY RETIREMENT AND DISABILITY SYSTEM",
+     "F"
+    ],
+    [
+     "Title LXIII",
+     "OFFICE OF THE DIRECTOR OF NATIONAL INTELLIGENCE MATTERS",
+     "F"
+    ],
+    [
+     "Title LXIV",
+     "CENTRAL INTELLIGENCE AGENCY MATTERS",
+     "F"
+    ],
+    [
+     "Title LXV",
+     "OTHER INTELLIGENCE COMMUNITY ELEMENTS MATTERS",
+     "F"
+    ],
+    [
+     "Subtitle A",
+     "Intelligence Community Elements of Department of Defense",
+     "F"
+    ],
+    [
+     "Subtitle B",
+     "Federal Bureau of Investigation",
+     "F"
+    ],
+    [
+     "Subtitle C",
+     "Other Intelligence Community Elements",
+     "F"
+    ],
+    [
+     "Title LXVI",
+     "GENERAL INTELLIGENCE COMMUNITY MATTERS",
+     "F"
+    ],
+    [
+     "Subtitle A",
+     "Intelligence Community Generally",
+     "F"
+    ],
+    [
+     "Subtitle B",
+     "Intelligence Community Budget Matters",
+     "F"
+    ],
+    [
+     "Subtitle C",
+     "Inspectors General Matters",
+     "F"
+    ],
+    [
+     "Subtitle D",
+     "Other Intelligence Community Matters",
+     "F"
+    ],
+    [
+     "Title LXVII",
+     "ARTIFICIAL INTELLIGENCE MATTERS RELATING TO THE INTELLIGENCE COMMUNITY",
+     "F"
+    ],
+    [
+     "Title LXVIII",
+     "REPORTS AND OTHER MATTERS",
+     "F"
+    ],
+    [
+     "Division G",
+     "SAM GRAVES WATER RESOURCES DEVELOPMENT ACT OF 2026",
+     "G"
+    ],
+    [
+     "Title LXXI",
+     "WATER RESOURCES DEVELOPMENT",
+     "G"
+    ],
+    [
+     "Subtitle A",
+     "General Provisions",
+     "G"
+    ],
+    [
+     "Subtitle B",
+     "Studies and Reports",
+     "G"
+    ],
+    [
+     "Subtitle C",
+     "Deauthorizations and Modifications",
+     "G"
+    ],
+    [
+     "Subtitle D",
+     "Water Resources Infrastructure",
+     "G"
+    ],
+    [
+     "Subtitle E",
+     "Dam Safety",
+     "G"
+    ],
+    [
+     "Title LXXII",
+     "DRINKING WATER AND WASTEWATER INFRASTRUCTURE",
+     "G"
+    ],
+    [
+     "Subtitle A",
+     "Clean Water Act Provisions",
+     "G"
+    ],
+    [
+     "Subtitle B",
+     "Safe Drinking Water Act Provisions",
+     "G"
+    ],
+    [
+     "Subtitle C",
+     "General Provisions",
+     "G"
+    ],
+    [
+     "Subtitle D",
+     "Clean Water Geographic Programs",
+     "G"
+    ],
+    [
+     "Title LXXIII",
+     "RECYCLING",
+     "G"
+    ],
+    [
+     "Title LXXIV",
+     "STRENGTHENING OVERSIGHT OF PUBLIC BUILDINGS",
+     "G"
+    ],
+    [
+     "Division H",
+     "FIX OUR FORESTS",
+     "H"
+    ],
+    [
+     "Title XCI",
+     "LANDSCAPE-SCALE RESTORATION",
+     "H"
+    ],
+    [
+     "Subtitle A",
+     "Addressing Emergency Wildfire Risks in High-priority",
+     "H"
+    ],
+    [
+     "Subtitle B",
+     "Expanding Collaborative Tools to Reduce Wildfire Risk and",
+     "H"
+    ],
+    [
+     "Subtitle C",
+     "Litigation Reform",
+     "H"
+    ],
+    [
+     "Subtitle D",
+     "Prescribed Fire",
+     "H"
+    ],
+    [
+     "Title XCII",
+     "PROTECTING COMMUNITIES AT RISK",
+     "H"
+    ],
+    [
+     "Subtitle A",
+     "Community Wildfire Risk Reduction",
+     "H"
+    ],
+    [
+     "Subtitle B",
+     "Vegetation Management and Local Fire Risk Mitigation",
+     "H"
+    ],
+    [
+     "Subtitle C",
+     "Reforestation",
+     "H"
+    ],
+    [
+     "Title XCIII",
+     "TRANSPARENCY, TECHNOLOGY, AND PARTNERSHIPS",
+     "H"
+    ],
+    [
+     "Subtitle A",
+     "Transparency and Technology",
+     "H"
+    ],
+    [
+     "Subtitle B",
+     "White Oak Resilience",
+     "H"
+    ],
+    [
+     "Title XCIV",
+     "ENSURING CASUALTY ASSISTANCE FOR FIREFIGHTERS",
+     "H"
+    ],
+    [
+     "Division I",
+     "OTHER MATTERS",
+     "I"
+    ],
+    [
+     "Title C",
+     "JUDICIARY MATTERS",
+     "I"
+    ],
+    [
+     "Subtitle A",
+     "James T. Woods Act",
+     "I"
+    ],
+    [
+     "Subtitle B",
+     "Combating Organized Retail Crime",
+     "I"
+    ],
+    [
+     "Subtitle C",
+     "Lieutenant Osvaldo Albarati Stopping Prison Contraband Act",
+     "I"
+    ],
+    [
+     "Subtitle D",
+     "Other Judiciary Matters",
+     "I"
+    ],
+    [
+     "Title CI",
+     "NATURAL RESOURCES MATTERS",
+     "I"
+    ],
+    [
+     "Subtitle A",
+     "IUU Fishing",
+     "I"
+    ],
+    [
+     "Subtitle B",
+     "Exchange, Withdrawal, and Other Authorities Relating to",
+     "I"
+    ],
+    [
+     "Subtitle C",
+     "Other Natural Resources Matters",
+     "I"
+    ],
+    [
+     "Title CII",
+     "FINANCIAL SERVICES MATTERS",
+     "I"
+    ],
+    [
+     "Subtitle A",
+     "Community Development Banking and Financial Institutions",
+     "I"
+    ],
+    [
+     "Subtitle B",
+     "Terrorism Risk Insurance",
+     "I"
+    ],
+    [
+     "Subtitle C",
+     "America's Olympic and Paralympic Games Commemorative Coins",
+     "I"
+    ],
+    [
+     "Subtitle D",
+     "Other Financial Services Matters",
+     "I"
+    ],
+    [
+     "Title CIII",
+     "FOREIGN AFFAIRS MATTERS",
+     "I"
+    ],
+    [
+     "Subtitle A",
+     "Chip Security Act",
+     "I"
+    ],
+    [
+     "Subtitle B",
+     "Blocking Large-Scale Adversarial Distillation Efforts Act",
+     "I"
+    ],
+    [
+     "Subtitle C",
+     "Other Foreign Affairs Matters",
+     "I"
+    ],
+    [
+     "Title CIV",
+     "EXTENSION OF EXPORT-IMPORT BANK ACT OF 1945",
+     "I"
+    ],
+    [
+     "Subtitle A",
+     "Extension",
+     "I"
+    ],
+    [
+     "Subtitle B",
+     "Modifications of Programs and Authorities",
+     "I"
+    ],
+    [
+     "Subtitle C",
+     "Administrative Matters",
+     "I"
+    ],
+    [
+     "Title CV",
+     "CONNECTED VEHICLE SECURITY ACT OF 2026",
+     "I"
+    ],
+    [
+     "Title CVI",
+     "DETERRENT ACT",
+     "I"
+    ],
+    [
+     "Title CVII",
+     "MATTERS RELATING TO CERTAIN CONTROLLED SUBSTANCES",
+     "I"
+    ],
+    [
+     "Title CVIII",
+     "SCIENCE, SPACE, AND TECHNOLOGY MATTERS",
+     "I"
+    ],
+    [
+     "Subtitle A",
+     "Space Ready Act",
+     "I"
+    ],
+    [
+     "Subtitle B",
+     "United States Space Academy",
+     "I"
+    ],
+    [
+     "Title CIX",
+     "OTHER MATTERS",
+     "I"
+    ]
+   ],
+   "sections": 1469,
+   "short_titles": [
+    "Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027",
+    "Preservation of Rights and Ownership of Traditional Emblems, Crests, and Tributes Act",
+    "Rotorcraft Operations Transparency and Oversight Reform Act",
+    "Military Construction Authorization Act for Fiscal Year 2027",
+    "Jeanne Shaheen Department of State Authorization Act for Fiscal Year 2027",
+    "Saving Lives and Taxpayer Dollars Act",
+    "Strategic Subsea Cables Act of 2026",
+    "Deter PRC Aggression Against Taiwan Act",
+    "Dismantle Scam Compounds through Accountability and Mobilization against crime Syndicates Act",
+    "Sanctioning Harborers And Dodgers Of Western Sanctions Act of 2026",
+    "Preventing External Aggression and Conflict Escalation in Sudan Act of 2026",
+    "Intelligence Authorization Act for Fiscal Year 2027"
+   ],
+   "stage": "As introduced in the House",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11244ih/html/BILLS-119hr11244ih.htm"
+  }
+ ]
 }
