@@ -130,6 +130,12 @@
   "one_sentence": "This joint resolution would overturn a District of Columbia law and realign D.C. tax rules with recent federal tax changes from the 2025 reconciliation act.",
   "short": "Under D.C.'s usual practice, federal tax changes automatically apply locally, but the District Council later passed a law separating some of these provisions from federal rules. This resolution would nullify that D.C. legislation, bringing D.C. tax law back in line with the federal provisions. The provisions it would reinstate include a higher standard deduction, a $6,000 deduction for taxpayers 65 and older, deductions for qualified tips, overtime pay, and car loan interest, and expanded business depreciation and research cost deductions. The resolution would also negate other D.C. changes, including restoring the D.C. child tax credit."
  },
+ "hjres-152": {
+  "basis": "summary",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "This proposed constitutional amendment would limit voting in federal elections, including presidential, Senate, and House elections, to U.S. citizens.",
+  "short": "The joint resolution proposes an amendment to the U.S. Constitution. It would specify that only U.S. citizens may vote in any primary or other election for President or Vice President, for presidential electors, or for Senator or Representative in Congress. The official summary does not describe any additional provisions."
+ },
  "hjres-20": {
   "model": "claude-haiku-5-5",
   "one_sentence": "This joint resolution would cancel a December 2024 Department of Energy rule that set amended energy efficiency standards for gas-fired instantaneous water heaters.",
@@ -303,11 +309,23 @@
   "one_sentence": "The bill would bar federal education funding for elementary and secondary schools that receive support from the Chinese government, with limited waivers available.",
   "short": "The bill prohibits federal education funding for any elementary or secondary school that has a partnership with a Chinese government-funded cultural or language institute, such as a Confucius Institute. It also covers schools that operate a Chinese government-supported learning center, known as a Confucius Classroom, or that receive support from individuals or entities acting for the Chinese government, including teaching materials, personnel, funds, or other resources. The Department of Education may waive the prohibition for a school with an existing contract if the school shows the contract benefits it and promotes U.S. security, stability, and economy. The bill also requires the department to notify schools of these requirements and provide guidance on compliance."
  },
+ "hr-11115": {
+  "basis": "summary",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "The bill would end the Renewable Fuel Standard requirement that transportation fuel sold in the United States contain minimum volumes of total renewable fuel, such as corn ethanol.",
+  "short": "Under the Renewable Fuel Standard program, the Environmental Protection Agency sets yearly targets for several categories of renewable fuel that must be blended into transportation fuel. This bill would eliminate the requirement for total renewable fuel, which includes corn ethanol. The bill applies only to that total renewable fuel standard; the yearly targets for advanced biofuel, cellulosic biofuel, and biomass-based diesel would not be affected."
+ },
  "hr-11142": {
   "basis": "summary",
   "model": "claude-haiku-5-5",
   "one_sentence": "The bill would bar members of Congress and their spouses and dependent children from buying most company stocks and require public notice before members or covered family members sell them.",
   "short": "Members of Congress and their spouses and dependent children would be prohibited from purchasing covered investments, which generally means securities issued by publicly traded companies. Before a member or a covered family member sells such an investment, the member would have to file a public notice of the intended sale 7 to 14 days in advance, and the House Clerk or Senate Secretary would publish it online. Violations would carry a fee of at least $2,000 or 10% of the transaction value, plus any net gain, and purchases would also require selling the investment, with the fee barred from being paid using campaign funds or official allowances. Certain investments, such as widely held funds, some trust holdings, and specified transactions like dividend reinvestment, are exempt."
+ },
+ "hr-11158": {
+  "basis": "summary",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "The bill would change how the U.S. detains, transfers, and returns non-citizen children, including those who arrive without a parent or guardian.",
+  "short": "The bill would remove the presumption against detaining accompanied children and let detention follow specified sections of the Immigration and Nationality Act, even where other laws or the 1997 Flores agreement set limits on detaining minors. It would require a parent and child to be detained together when the adult faces only a misdemeanor unlawful-entry charge. It would expand expedited return procedures for certain unaccompanied children to cover children from countries other than Canada and Mexico, drop the requirement that a child be able to decide to return independently, and extend the deadline for transferring children to the Department of Health and Human Services from 72 hours to 30 days. The bill would also require representation for unaccompanied children at no cost to the government and restrict special immigrant juvenile status."
  },
  "hr-1118": {
   "model": "claude-haiku-5-5",
@@ -327,10 +345,16 @@
   "short": "The bill generally bars covered officials, including members of Congress, Supreme Court justices and federal judges, the President and Vice President, senior federal officials, and their spouses and dependent children, from purchasing covered investments such as stocks and cryptocurrencies. Certain investments, such as widely held investment funds, are exempt. Officials may sell a covered investment only after requesting a waiver due to a qualifying life event and publicly filing notice of the intended sale 7 to 14 days beforehand. Violators would face a fine of 10% of the investment's value and must turn over any profits from the prohibited transaction to the federal government."
  },
  "hr-11244": {
-  "basis": "title",
+  "basis": "summary",
   "model": "claude-haiku-5-5",
-  "one_sentence": "This measure would authorize funding and set personnel levels for U.S. military activities, military construction, and Department of Energy defense programs for fiscal year 2027.",
-  "short": "The bill is a National Defense Authorization-type measure covering fiscal year 2027. Its official title says it would authorize appropriations for Department of Defense military activities, military construction, and Department of Energy defense activities. It would also prescribe military personnel strengths for that year. The provided material does not include a detailed summary, so specific provisions and dollar amounts cannot be described here."
+  "one_sentence": "This bill sets defense policy and authorizes funding and programs for fiscal year 2027, covering military operations, weapons purchases, personnel, and several related federal agencies.",
+  "short": "The bill sets policies and authorities for fiscal year 2027 for Department of Defense programs, military construction, Department of Energy national security programs, intelligence activities, and parts of the Department of State and other agencies. It authorizes purchases of aircraft, ships, and armored vehicles, sets military personnel levels, and addresses military health care, compensation, acquisitions, cybersecurity, and artificial intelligence. It also authorizes certain construction projects, sanctions on specified foreign individuals and entities, aviation tracking requirements, certain water infrastructure projects, and forest management rules aimed at reducing wildfire threats."
+ },
+ "hr-11245": {
+  "basis": "summary",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "The bill extends the government's authority to conduct certain foreign intelligence surveillance of non-U.S. persons abroad until December 31, 2029, and adds privacy protections.",
+  "short": "The bill reauthorizes Title VII of the Foreign Intelligence Surveillance Act until December 31, 2029. Title VII allows programmatic surveillance targeting non-U.S. persons believed to be outside the United States, including under Section 702, which can incidentally collect information about U.S. persons. The bill requires monthly review of U.S. person searches by the Office of the Director of National Intelligence and the Foreign Intelligence Surveillance Court, and requires the FBI to keep records of sensitive queries, such as those identifying U.S. elected officials. It also bans U.S. person searches designed solely to extract information on legally protected activities, including First Amendment activities, or to interfere with the U.S. political process."
  },
  "hr-11270": {
   "basis": "summary",
@@ -339,10 +363,28 @@
   "short": "The Farm, Food, and National Security Act of 2026, commonly called the farm bill, reauthorizes through fiscal year 2031 and changes Department of Agriculture programs covering commodity support, conservation, trade, nutrition assistance, farm credit, rural development, research, forestry, energy, crop insurance, and foreign investment in U.S. farmland. It delays by two years a requirement that states pay a share of Supplemental Nutrition Assistance Program benefit costs based on their payment error rates. The bill also allows year-round sale of E15, an ethanol and gasoline blend, modifies the Renewable Fuel Standard, and reinstates mandatory country-of-origin labeling for certain beef sold in U.S. retail stores."
  },
  "hr-11321": {
+  "basis": "summary",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "The bill extends many health care programs through 2027 and 2028, and adds new rules on Medicare Advantage approvals, infant formula, health cost disclosure, and the drug xylazine.",
+  "short": "The bill extends a range of Medicaid, Medicare, and public health programs, including an increased Medicaid federal matching rate for Puerto Rico, Medicare physician fee schedule payments, and funding for community health centers and the National Health Service Corps, mostly through December 31, 2027. Other programs addressing public health threats and emergencies, such as the National Disaster Medical System, would be extended through December 31, 2028. The bill also creates new requirements, including standards for prior authorization under Medicare Advantage plans, rules for infant formula manufacturers and the Food and Drug Administration after contaminated formula is found, and public disclosure of certain health care cost information by hospitals and insurers. It would also add the drug xylazine to schedule III of the Controlled Substances Act."
+ },
+ "hr-11333": {
+  "basis": "summary",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "This bill would require the EPA to finish its pesticide registration review of the herbicide glyphosate by December 31, 2027.",
+  "short": "The bill directs the Environmental Protection Agency to complete the registration review of glyphosate, a weed-killing herbicide, no later than December 31, 2027. Under the Federal Insecticide, Fungicide, and Rodenticide Act, the EPA periodically reviews pesticide registrations to confirm they perform their intended functions without causing unreasonable adverse effects on human health or the environment. Glyphosate is a broad-spectrum herbicide that targets a plant growth enzyme and is generally used to control weeds in a range of agricultural crops."
+ },
+ "hr-11346": {
   "basis": "title",
   "model": "claude-haiku-5-5",
-  "one_sentence": "The bill would extend certain health care provisions, but the official materials provided do not specify which provisions or how.",
-  "short": "The measure's official title says it would extend certain health care provisions and address other purposes. No official summary was available, so the specific provisions, dates, and effects cannot be described from the material provided."
+  "one_sentence": "This bill would amend the legal definition of \"youth offender\" in the District of Columbia, along with other unspecified provisions.",
+  "short": "The official title states that this measure amends the definition of \"youth offender\" under District of Columbia law and includes other purposes. No Congressional Research Service summary is available, so the specific changes to the definition and the other provisions cannot be described from the material provided."
+ },
+ "hr-11373": {
+  "basis": "summary",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "This bill would make technical corrections to the SECURE 2.0 Act of 2022 and change several federal tax administration rules, including electronic filing, IRS services, and pandemic unemployment fraud deadlines.",
+  "short": "The bill would expand electronic filing of federal tax returns and require the IRS to set up a dashboard of call wait times, expand access to tax information, and send quarterly tax delinquency reminders. It would also expand the authority of the Tax Court, the National Taxpayer Advocate, and the IRS Office of Appeals, and set a framework for who may obtain, use, and retain a tax return preparer identification number. It would extend to 10 years the time limit for certain fraud actions related to pandemic unemployment programs. Finally, it would make technical corrections to retirement plan rules in the SECURE 2.0 Act of 2022, including automatic enrollment, required minimum distribution age, and catch-up contributions."
  },
  "hr-1144": {
   "basis": "summary",
@@ -444,6 +486,12 @@
   "model": "claude-haiku-5-5",
   "one_sentence": "The bill would direct FEMA to make disaster aid information collection less burdensome, study ways to consolidate damage assessments, and report its findings to Congress.",
   "short": "The bill requires FEMA to study and plan ways to make collecting information from disaster aid applicants and grantees less burdensome, duplicative, and time-consuming, and to plan regular reporting on federal disaster aid awarded. Within two years of enactment, FEMA would convene a working group to identify duplication in preliminary damage assessments, consider whether one federal agency should conduct them for all agencies, and explore new technologies such as drones. FEMA must submit a comprehensive report and recommendations to Congress, make it public, and post it on its website."
+ },
+ "hr-1520": {
+  "basis": "summary",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "This bill would fund the legislative branch, military construction, and veterans affairs for the rest of fiscal year 2027, keep other federal agencies running at current levels through March 19, 2027, and extend several expiring programs.",
+  "short": "The bill provides full-year fiscal 2027 funding for the legislative branch, military construction, and Department of Veterans Affairs, along with related agencies. For most other federal agencies, it provides continuing funding at fiscal 2026 levels, with some exceptions, through the earlier of March 19, 2027, or enactment of their regular appropriations bills, which prevents a partial government shutdown when the current stopgap expires on December 11, 2026. It also extends several expiring authorities, including those related to public health, Medicare, surface transportation, agriculture, cybersecurity, and veterans benefits. In addition, it bars organ transplant providers that receive federal funds, and state and local government programs, from denying or limiting access to transplants based on an individual's disability, except in limited circumstances."
  },
  "hr-1526": {
   "model": "claude-haiku-5-5",
@@ -696,6 +744,12 @@
   "one_sentence": "The bill would let people exclude from federal taxable income certain damages received for sexual acts or sexual contact, whether or not there are observable injuries.",
   "short": "Under current law, damages for personal physical injury or sickness can be excluded from gross income, and the IRS generally requires observable bodily harm to qualify. This bill would allow damages from a judgment, award, or settlement tied to any sexual act or sexual contact to be excluded from gross income, even without medical records or observable injuries. If the judgment, award, or settlement states that the damages are due to such conduct, the IRS would have the burden of proving otherwise in related court proceedings. The bill also requires the IRS to promote public awareness of this exclusion."
  },
+ "hr-2385": {
+  "basis": "summary",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "The bill would authorize the National Science Foundation to make permanent a pilot program that gives U.S. researchers and educators shared access to artificial intelligence resources.",
+  "short": "The CREATE AI Act of 2026 would formally authorize the National Science Foundation to make the existing National Artificial Intelligence Research Resource (NAIRR) pilot permanent if the agency finds the pilot successful. The program would connect eligible U.S. researchers, educators, and students to computational, educational, data, and software resources provided by federal agencies, state governments, or nonprofit entities. The National Science Foundation could set a fee schedule that includes a free tier and could select a nongovernment organization to operate the program. The bill also lets certain federal agencies take part in the program and contribute resources."
+ },
  "hr-2400": {
   "basis": "summary",
   "model": "claude-haiku-5-5",
@@ -912,6 +966,18 @@
   "model": "claude-haiku-5-5",
   "one_sentence": "The bill would let the National Park Service expand the boundary of Mammoth Cave National Park in Kentucky by acquiring about 551 acres of land and land interests.",
   "short": "The measure authorizes the National Park Service to expand the boundary of Mammoth Cave National Park in Kentucky. It would allow the agency to acquire approximately 551.14 acres of land and land interests for the park. Under the bill, the land could be obtained only from a willing seller, through donation, or through exchange."
+ },
+ "hr-3307": {
+  "basis": "summary",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "The bill would direct the State Department to prioritize the Eastern Mediterranean in U.S. foreign policy, focusing on energy security and defense cooperation with countries in that region.",
+  "short": "The bill requires the State Department to make the Eastern Mediterranean a priority in foreign policy, with attention to energy security and defense cooperation. It authorizes the department to set up or expand multilateral strategic dialogues with India-Middle East-Europe Economic Corridor countries that already have a U.S. bilateral strategic dialogue, including formats for Cyprus, Egypt, Greece, and Israel. The State Department must also report on expanding bilateral science and technology programs modeled on U.S.-Israel programs, analyze lessons from U.S.-Cyprus activities at the CYCLOPS center, and brief Congress on each multilateral initiative. The Department of Energy must report on the bill's implementation and effects."
+ },
+ "hr-3334": {
+  "basis": "summary",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "The bill would authorize the U.S. Capitol Police to detect, track, and respond to drones that pose credible threats to the Capitol, the Supreme Court, and members of Congress.",
+  "short": "The bill lets the U.S. Capitol Police take steps against drones that pose a credible threat to the U.S. Capitol and Supreme Court buildings and grounds, and to Members of Congress, congressional officers, and their immediate family members. Permitted actions include detecting, identifying, monitoring, and tracking drones, warning operators, taking control of or confiscating drones, and using reasonable force to disable, damage, or destroy them. The Capitol Police Board must consult the Federal Aviation Administration, the Federal Communications Commission, and the Marshal of the Supreme Court to avoid harming aviation safety or Supreme Court operations. The bill also limits when intercepted drone communications may be shared outside the agency and allows testing and training on mitigation equipment."
  },
  "hr-3351": {
   "model": "claude-haiku-5-5",
@@ -1525,6 +1591,12 @@
   "model": "claude-haiku-5-5",
   "one_sentence": "The bill would direct the Department of the Interior to study whether the Bay Area Ridge Trail, a roughly 550-mile trail in California's San Francisco Bay Area, could be designated a national scenic trail.",
   "short": "The bill amends the National Trails System Act to require the Department of the Interior to study whether the Bay Area Ridge Trail should be designated a national scenic trail. The trail runs approximately 550 miles through the San Francisco Bay Area of California. The study must be completed no later than three years after the bill is enacted."
+ },
+ "hr-7273": {
+  "basis": "summary",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "The bill would reauthorize NASA's programs through fiscal year 2026, including planning for the International Space Station's eventual retirement and continued lunar and Mars exploration.",
+  "short": "The bill extends NASA's programs and activities through fiscal year 2026. It requires NASA to submit a strategy for research and operations in low-Earth orbit and to keep the International Space Station in productive use through its operational lifetime, while authorizing the agency to acquire deorbit capabilities from a commercial company. It also directs NASA to continue Moon and Mars efforts, including the Artemis and Moon to Mars programs, and to keep researching advanced air mobility, drones, and hypersonic technologies."
  },
  "hr-736": {
   "model": "claude-haiku-5-5",
@@ -2236,6 +2308,30 @@
   "one_sentence": "This is a procedural resolution that sets the terms for House floor debate on H.R. 11270, a bill to reform and continue Department of Agriculture programs through fiscal year 2031.",
   "short": "The measure is a House procedural resolution providing for consideration of H.R. 11270, a bill concerning agricultural and other Department of Agriculture programs through fiscal year 2031. The official title describes the bill's general aim of reforming and continuing these programs, but no official summary of its specific provisions is available. Based on the available material, this document does not describe the bill's individual changes."
  },
+ "hres-1696": {
+  "basis": "summary",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "Would require certain House employees to undergo criminal background checks and report specified foreign ties, starting January 1, 2028.",
+  "short": "The measure would require employees in Members' offices and in House committee offices to undergo a criminal background check conducted by the Capitol Police within 90 days of starting work. Covered employees would also have to report to the Clerk of the House certain foreign ties, such as acting as an agent of a foreign government or political party, receiving payments from or holding contracts with foreign governments, or being a citizen or national of another country. Results would be shared only with the head of the employing office and kept confidential, except to obtain legal advice. The requirements would take effect January 1, 2028."
+ },
+ "hres-1698": {
+  "basis": "title",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "This House resolution sets the rules for floor debate on S. 4668, a bill about college athletes' name, image, and likeness rights and fair competition in intercollegiate sports.",
+  "short": "The measure is a procedural resolution that provides for the House to consider S. 4668, a bill to protect the name, image, and likeness rights of student athletes and to promote fair competition in intercollegiate athletics. The official title does not describe the bill's specific provisions, and no official summary is available in the material provided. Based on this material, the details of what S. 4668 would require cannot be determined."
+ },
+ "hres-1699": {
+  "basis": "title",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "This House resolution sets the terms for floor debate on the fiscal year 2027 defense authorization bill (H.R. 11244) and decides what happens to a Senate change to a separate bill (H.R. 2306).",
+  "short": "The measure is a procedural resolution that provides for the House to consider H.R. 11244, a bill to authorize fiscal year 2027 funding for Department of Defense military activities, military construction, and Department of Energy defense activities, and to set military personnel strengths for that year. It also provides for disposition of a Senate amendment to H.R. 2306, which concerns reauthorizing the Adams Memorial Commission. The official summary provided does not describe the specific provisions of either underlying bill, so the details of those authorizations cannot be stated from this material."
+ },
+ "hres-1700": {
+  "basis": "title",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "This is a procedural resolution setting the terms for House floor debate on H.R. 11245, a bill to reauthorize Title VII of the Foreign Intelligence Surveillance Act of 1978.",
+  "short": "The official title says this measure provides for consideration of H.R. 11245, which would reauthorize Title VII of the Foreign Intelligence Surveillance Act of 1978. The official title describes the measure as a procedural step for debating that bill rather than as the bill's substance. No official summary is available, so the specific provisions of H.R. 11245 cannot be described from the material provided."
+ },
  "hres-177": {
   "model": "claude-haiku-5-5",
   "one_sentence": "This House resolution sets procedural rules for floor debate on three joint resolutions that would disapprove of federal agency rules on appliance energy standards, rubber tire manufacturing emissions, and marine archaeological resources.",
@@ -2424,6 +2520,12 @@
   "one_sentence": "The bill would let the Interior Department acquire about 6,100 acres of land near Big Bend National Park through donation or exchange and add it to the park.",
   "short": "The bill authorizes the Department of the Interior to acquire, by donation or exchange, roughly 6,100 acres of land or interests in land identified on a map dated November 2022. Once land is acquired, Interior must revise the park boundary to include it and manage it as part of Big Bend National Park. The Department may not use eminent domain or condemnation to obtain the land."
  },
+ "s-1135": {
+  "basis": "summary",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "This bill would direct the Secretary of Agriculture to study whether the Bonneville Shoreline Trail in Idaho and Utah could be designated a national scenic trail.",
+  "short": "The bill amends the National Trails System Act and requires the Forest Service to conduct a feasibility study on designating the Bonneville Shoreline Trail as a national scenic trail. According to the official summary, the trail runs about 280 miles along the shoreline of Lake Bonneville, from the Idaho-Utah border to Nephi, Utah. The bill directs a study only; it does not itself designate the trail."
+ },
  "s-1157": {
   "basis": "summary",
   "model": "claude-haiku-5-5",
@@ -2451,6 +2553,12 @@
   "one_sentence": "The TAKE IT DOWN Act would make it a crime to publish nonconsensual intimate images, real or computer-generated, and require online platforms to remove them within 48 hours of notice.",
   "short": "The act prohibits publishing intimate visual depictions of adults without consent, or of minors with intent to abuse, harass, or sexually gratify, and also bans threats to publish such depictions. Violators face mandatory restitution and criminal penalties, including prison, fines, or both. Covered platforms, meaning public websites or apps that mainly host user-generated content, must set up a process for victims to request removal. Platforms must remove reported depictions within 48 hours of notification."
  },
+ "s-1510": {
+  "basis": "summary",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "The bill extends for four years the authority of a board that reviews and releases government records on unsolved civil rights cases from 1940 to 1979.",
+  "short": "The bill extends the Civil Rights Cold Case Records Review Board's authority by four years; the board's authority is currently set to expire in January 2027. It requires state and local governments to send certain cold case records to the National Archives and Records Administration for inclusion in the Civil Rights Cold Case Records Collection. The review board may reimburse state and local governments, upon request, for certain costs of transmitting these records."
+ },
  "s-1582": {
   "model": "claude-haiku-5-5",
   "one_sentence": "The GENIUS Act would create a federal and state framework for payment stablecoins, digital assets that issuers must redeem for a fixed value, setting rules for who may issue them and how they must be backed.",
@@ -2466,6 +2574,24 @@
   "model": "claude-haiku-5-5",
   "one_sentence": "The bill would require states to create family partnership plans to improve foster care stability and kinship placements, and would require federal reporting on foster and adoptive families.",
   "short": "The bill requires state child welfare plans to include a family partnership plan aimed at making foster care placements more stable, increasing the number of children placed with kin, and matching the makeup of foster and adoptive families to the needs of children in or entering foster care. It also requires the Children's Bureau of the Administration for Children and Families to include in its annual report state information on the number, demographics, and characteristics of foster and adoptive families. The report must also summarize challenges in recruiting foster and adoptive parents and in serving as one."
+ },
+ "s-1744": {
+  "basis": "summary",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "The PORCUPINE Act would shorten certain congressional review and certification periods for defense transfers, purchases, and licenses involving Taiwan, and would expire after seven years.",
+  "short": "The bill amends the Arms Export Control Act so that Taiwan is included among countries with shorter certification and reporting periods for certain defense sales, transfers, and export licenses, including 15-day certification for some items. It also allows reduced charges for certain nonrecurring costs of major defense equipment that advance standardization with Taiwan's armed forces, and extends free reciprocal quality assurance, inspection, and related contract services to Taiwan. The Department of State must assess the feasibility of an expedited process for third-party transfers to Taiwan from listed countries, and the bill's policies end after seven years."
+ },
+ "s-1759": {
+  "basis": "summary",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "This bill would direct the FAA to allow civil aircraft to fly faster than the speed of sound under set conditions, by creating a noise-based certification standard for such aircraft.",
+  "short": "The bill requires the Federal Aviation Administration to issue a final rule setting a noise-based certification standard for civil supersonic aircraft. Under that standard, takeoff and landing noise may not exceed the limits that currently apply to subsonic aircraft in operation, and the FAA must consult with NASA while developing it. The FAA would also have to set up a process for regularly reviewing and updating the standard to reflect new noise-reduction technology and research on sonic booms."
+ },
+ "s-1939": {
+  "basis": "summary",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "The BARK Act of 2025 would limit legal liability for people and groups that donate pet food and supplies in good faith to shelters, governments, and similar recipients.",
+  "short": "The bill provides civil and criminal liability protections for donors of pet food and pet supplies to nonprofits, states, or local governments, provided the items meet quality and labeling standards. It also limits liability for recipients who receive donated items in good faith for distribution to pets, service animals, or emotional support animals. Protections do not apply to gross negligence or intentional misconduct that causes injury or death. Donors of items that do not meet all standards may also have limited liability if the recipient is informed of the defect and agrees to recondition the items."
  },
  "s-2": {
   "model": "claude-haiku-5-5",
@@ -2506,10 +2632,22 @@
   "one_sentence": "The Retire through Ownership Act would let the fiduciary of an Employee Stock Ownership Plan rely on an independent expert's valuation of plan assets that lack a recognized market, if the expert follows specified methods.",
   "short": "The act addresses how Employee Stock Ownership Plans, which are retirement plans where employees hold shares of their employer's stock, determine the value of plan assets. Under the act, a plan fiduciary may rely on a valuation from an independent valuation expert or business appraiser when the assets are not securities with a generally recognized market. The expert or appraiser must follow the methodology in IRS Revenue Ruling 59-60, which lists factors to consider when valuing stock of a closely held business."
  },
+ "s-2437": {
+  "basis": "summary",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "The bill would extend through fiscal year 2031 and update a Bureau of Reclamation program that improves snowpack measurements used to forecast water supply in western states.",
+  "short": "The bill reauthorizes the Snow Water Supply Forecasting Program of the Bureau of Reclamation through fiscal year 2031 and modifies it. It directs the Bureau to use, to the greatest extent practicable, technologies that integrate accurate, timely, and spatially complete snowpack measurements and models when setting water supply forecasts or allocations for federal water contractors. The program's framework would emphasize deploying such technologies, along with improving forecasts, linking measurements and modeling to forecasts in real time, and building partners' capacity to use them."
+ },
  "s-2503": {
   "model": "claude-haiku-5-5",
   "one_sentence": "The ROTOR Act would require most aircraft to carry ADS-B In equipment, limit the military sensitive-mission exception to ADS-B Out tracking, and expand federal audits and aviation safety oversight.",
   "short": "The bill requires most aircraft to operate with ADS-B In equipment, which shows pilots the location of nearby aircraft and provides traffic advisories. It narrows which flights can qualify as sensitive government missions exempt from ADS-B Out broadcasting, such as excluding training flights, and adds reporting requirements for that exception. It also repeals a 2025 law exempting certain military helicopters near Washington, DC from ADS-B Out requirements, and directs audits and reviews by the GAO, Transportation Department inspector general, and Army inspector general, along with new FAA coordination for military airspace use."
+ },
+ "s-252": {
+  "basis": "summary",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "The GOOD Act would require federal agencies to post their guidance documents online in one designated, organized place and to mark any that have been rescinded.",
+  "short": "Agencies would have to publish guidance documents online on the day they are issued and keep all guidance currently in effect in a single location on a designated website. Each agency would also post a hyperlink to that collection on its own website, and the documents would be sorted into categories and subcategories. The Government Accountability Office would be required to report on how well agencies comply with these requirements."
  },
  "s-254": {
   "model": "claude-haiku-5-5",
@@ -2576,10 +2714,10 @@
   "short": "The Youth Poisoning Protection Act would classify consumer products with a sodium nitrite concentration of 10% or greater as banned hazardous products. The restriction does not apply to specified drugs, medical devices, cosmetics, or food products. The official summary does not describe enforcement details or the reasons for the measure."
  },
  "s-2933": {
-  "basis": "title",
+  "basis": "summary",
   "model": "claude-haiku-5-5",
-  "one_sentence": "This bill would rename a playground in New River Gorge National Park and Preserve in West Virginia as the \"Hearts of Gold Playground,\" honoring West Virginia children and families affected by childhood cancer.",
-  "short": "The bill would redesignate a playground within New River Gorge National Park and Preserve in West Virginia under a new name, the \"Hearts of Gold Playground: In Honor of West Virginia Children and Families Impacted by Childhood Cancer.\" The official title is the only available description of the measure. No summary of further provisions is provided in the source material."
+  "one_sentence": "This bill would rename a playground in New River Gorge National Park and Preserve in West Virginia as the \"Hearts of Gold Playground,\" honoring children and families affected by childhood cancer.",
+  "short": "The bill redesignates a playground within New River Gorge National Park and Preserve in West Virginia. Under the bill, the playground would be called the \"Hearts of Gold Playground: In Honor of West Virginia Children and Families Impacted by Childhood Cancer.\" The bill's official summary describes only this renaming and does not list any other provisions."
  },
  "s-2934": {
   "basis": "summary",
@@ -2597,6 +2735,12 @@
   "model": "claude-haiku-5-5",
   "one_sentence": "The Prison Staff Safety Enhancement Act would require the Department of Justice to set national standards addressing sexual harassment and assault of federal prison staff by incarcerated people.",
   "short": "The act directs the Department of Justice to adopt national standards for preventing, reducing, and punishing sexual harassment and sexual assault committed by incarcerated individuals against Bureau of Prisons staff, including correctional officers. It also requires the Bureau of Prisons to fully implement the recommendations in a Justice Department Inspector General report evaluating how the Bureau addresses such incidents."
+ },
+ "s-3175": {
+  "basis": "summary",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "The bill would require the Postal Service to create a public process for local, state, and tribal governments to request ZIP code changes, and to pilot a way for those governments to cover the costs.",
+  "short": "The bill requires the U.S. Postal Service to set up and publish a process for state, local, and tribal governments to request new ZIP codes or changes to existing ZIP code boundaries. If a request is denied, the Postal Service must give a written explanation, including whether cost was a factor and, if so, an estimate of those costs. The bill also creates a pilot program allowing these governments to pay to offset the costs of boundary changes, and if cost is the only reason for denial and the government agrees to cover it, the Postal Service must accept the agreement and approve the change."
  },
  "s-32": {
   "model": "claude-haiku-5-5",
@@ -2632,6 +2776,12 @@
   "one_sentence": "The HALT Fentanyl Act would permanently place fentanyl-related substances as a class into Schedule I of the Controlled Substances Act and apply the same penalties used for fentanyl analogues.",
   "short": "The act permanently places fentanyl-related substances as a group into Schedule I, the category for drugs with a high potential for abuse and no currently accepted medical use. Offenses involving these substances would face the same quantity thresholds and penalties as those for fentanyl analogues, such as a 10-year mandatory minimum prison term for 100 grams or more. The act also creates a new alternative registration process for certain Schedule I research and changes several research registration rules, including allowing a single registration for related sites in some cases. It further expresses the sense that Congress agrees with a 2018 federal court decision treating butyryl fentanyl as a fentanyl analogue."
  },
+ "s-3321": {
+  "basis": "summary",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "The FAIR Leave Act would let spouses who work for the same employer each take the full amount of family and medical leave under federal law, rather than sharing one allotment.",
+  "short": "Under current law, spouses who work for the same employer must share 12 weeks of Family and Medical Leave Act leave per year for the birth or adoption of a child or for caring for a parent with a serious health condition. The bill would make each spouse eligible for up to 12 weeks of leave per year in these situations. It would also remove the requirement that spouses share 26 weeks of leave per year for caring for a covered servicemember, so each spouse could take up to 26 weeks."
+ },
  "s-3385": {
   "basis": "summary",
   "model": "claude-haiku-5-5",
@@ -2655,6 +2805,18 @@
   "one_sentence": "The bill would require colleges that receive federal student aid to inform students about rights and resources for pregnant students who choose to carry a pregnancy to term.",
   "short": "Colleges and universities that take part in federal student aid programs would have to give prospective and enrolled students information on rights and resources for pregnant students who choose to carry a baby to term. The required information would include a list of campus and community resources for carrying the pregnancy and caring for the baby after birth. It would also cover available accommodations for pregnant students who are parenting, and how to file a discrimination complaint related to the decision to carry a baby to term."
  },
+ "s-3798": {
+  "basis": "summary",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "The bill would create new federal crimes for robbing or tampering with automated teller machines (ATMs), with penalties of fines and prison terms up to 20 years, rising higher in cases involving violence.",
+  "short": "The bill makes it a federal crime to rob or attempt to rob a person using or servicing an ATM, punishable by a fine, up to 20 years in prison, or both. It also prohibits tampering with, damaging, or stealing an ATM and removing money from it, as well as receiving, possessing, or selling money or property stolen from an ATM, with penalties up to 10 years in prison depending on the value involved. The prohibitions cover ATMs owned, operated, or sponsored by banks, credit unions, or savings and loan associations, whether or not they are on the institution's premises. Enhanced penalties apply when these offenses involve assault or a dangerous weapon (up to 25 years), forced accompaniment of another person (up to 30 years), or killing someone (any term of years or life)."
+ },
+ "s-380": {
+  "basis": "summary",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "The bill would create and expand federal grants through HRSA to help rural and underserved areas provide emergency obstetric care, including training, staffing, equipment, and telehealth.",
+  "short": "The bill directs the Health Resources and Services Administration (HRSA) to set up grants for hospitals or hospital consortiums in rural areas or areas short on maternal health professionals, to fund training, workforce development, and equipment for obstetric emergencies. It also requires HRSA's Alliance for Innovation on Maternal Health Capacity program to provide grants for emergency obstetric training for practitioners at rural facilities without dedicated obstetric units. Finally, it requires HRSA to run a pilot program giving grants to government entities to develop or improve telehealth programs that support urgent maternal care in those facilities."
+ },
  "s-388": {
   "basis": "summary",
   "model": "claude-haiku-5-5",
@@ -2671,6 +2833,12 @@
   "model": "claude-haiku-5-5",
   "one_sentence": "The bill would extend and modify federal programs that give competitive research and development awards to small businesses, adding security risk reviews and other changes.",
   "short": "The act reauthorizes the Small Business Innovation Research and Small Business Technology Transfer programs through fiscal year 2031, which fund research projects by domestic small businesses that could be commercialized. It requires federal agencies to evaluate the security risks of applicants, and to explain the basis if an application is denied for security reasons. It also caps how many proposals a small business may submit per fiscal year and expands training for contracting staff on commercialization awards, and it creates additional Phase II awards for critical technology areas for businesses that show effective technology and receive matching funds."
+ },
+ "s-4009": {
+  "basis": "summary",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "The bill would require the President to impose visa and property sanctions on foreign persons who knowingly engage in or facilitate forced organ harvesting in China.",
+  "short": "The bill requires the President to impose visa and property-blocking sanctions on foreign persons who knowingly and directly engage in or facilitate forced organ harvesting in China. Forced organ harvesting is defined as removing organs from a person through coercion, abduction, deception, fraud, or abuse of power or a position of vulnerability. The bill allows exceptions to the sanctions in certain circumstances related to national security or humanitarian assistance. The State Department must also report on China's organ transplant policies and practices, and the sanctions requirement ends five years after enactment."
  },
  "s-432": {
   "basis": "summary",

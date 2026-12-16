@@ -3833,10 +3833,64 @@
   "plain": "The House passed the Farm, Food, and National Security Act of 2026, 376 to 43, a bill that renews and changes Department of Agriculture programs through 2031, including farm support, conservation, nutrition assistance, and rules for E15 fuel and beef labeling.",
   "v": 2
  },
+ "2026-356": {
+  "model": "claude-haiku-5-5",
+  "name": "Procedural Resolution on Senate Amendments to H.R. 2290",
+  "plain": "The House voted 358 to 6 to approve a resolution that accepts changes the Senate made to a bill and sends the revised version forward. The vote used a fast-track process requiring two-thirds of those voting.",
+  "v": 2
+ },
+ "2026-357": {
+  "model": "claude-haiku-5-5",
+  "name": "Tax Law Corrections and Clarifications Bill",
+  "plain": "The House passed a bill, 355 to 9, that makes technical fixes to recent tax and retirement rules, expands electronic tax filing, requires the IRS to post call wait times, and extends the time to bring fraud charges over certain pandemic unemployment programs to 10 years.",
+  "v": 2
+ },
+ "2026-358": {
+  "model": "claude-haiku-5-5",
+  "name": "Procedural Vote on Defense Authorization and Adams Commission Bills",
+  "plain": "The House voted 213 to 210 to end debate and move to a final vote on a rule that sets the terms for considering two bills. The rule covers a defense authorization bill and a Senate change to a bill reauthorizing the Adams Memorial Commission. This was not a vote on either bill itself.",
+  "v": 2
+ },
+ "2026-359": {
+  "model": "claude-haiku-5-5",
+  "name": "Debate Rules for Defense Authorization Bill",
+  "plain": "The House voted on the rules for debating a bill that would authorize military activities, military construction, and defense energy programs for fiscal year 2027, plus a Senate change to a bill reauthorizing the Adams Memorial Commission. The rules failed, 212 in favor and 216 opposed.",
+  "v": 2
+ },
  "2026-36": {
   "model": "claude-haiku-5-5",
   "name": "Funding for Pregnancy Centers Bill",
   "plain": "The House voted 209 to 213 on whether to send the bill back to committee, and the motion failed, so the bill moved toward a final vote. The bill would let states use Temporary Assistance for Needy Families funds for pregnancy centers that support protecting the life of the mother and unborn child and offer services such as counseling, pregnancy testing, diapers, and baby clothes.",
+  "v": 2
+ },
+ "2026-360": {
+  "model": "claude-haiku-5-5",
+  "name": "Rule Vote on College Athlete Pay Bill",
+  "plain": "The House voted 212 to 211 to end debate and move toward a final vote on a bill protecting college athletes' name, image, and likeness rights. This was a procedural vote, not a vote on the bill itself.",
+  "v": 2
+ },
+ "2026-361": {
+  "model": "claude-haiku-5-5",
+  "name": "Debate Rules for College Athlete Pay Bill",
+  "plain": "The House approved the rules for debating a bill on student athletes' name, image, and likeness rights and fair competition in college sports, by 213 to 211. The vote set debate time and allowed amendments; it did not vote on the bill itself.",
+  "v": 2
+ },
+ "2026-362": {
+  "model": "claude-haiku-5-5",
+  "name": "Criminal Background Checks for House Employees",
+  "plain": "The House voted on a resolution requiring background checks and foreign-ties disclosure for certain House employees, starting in 2028. It failed, 220 to 202, because it did not reach the two-thirds majority required under the fast-track process used.",
+  "v": 2
+ },
+ "2026-363": {
+  "model": "claude-haiku-5-5",
+  "name": "Motion to Send College Sports Bill Back to Committee",
+  "plain": "The House voted 208 to 209 on whether to send the Protect College Sports Act of 2026 back to committee, a step that could have delayed or changed it before a final vote. The motion failed, so the bill moved on toward a final vote. The bill would set rules for college athletes earning money from their name, image, and likeness, and allow some schools and conferences to jointly sell media rights.",
+  "v": 2
+ },
+ "2026-364": {
+  "model": "claude-haiku-5-5",
+  "name": "Protect College Sports Act of 2026",
+  "plain": "The House passed the bill 218 to 205. It sets rules for college athletes earning money from their name, image, and likeness, and lets schools and conferences jointly sell their sports TV rights, with limits on mergers between big conferences.",
   "v": 2
  },
  "2026-37": {
@@ -6927,6 +6981,30 @@
   "model": "claude-haiku-5-5",
   "name": "Request for Information on Venezuela's Human Rights Practices",
   "plain": "The Senate voted on whether to take a resolution asking for information on Venezuela's human rights practices out of committee so the full Senate could consider it. The motion was rejected, 46 in favor and 50 against, so the resolution stays in committee.",
+  "v": 1
+ },
+ "s2026-303": {
+  "model": "claude-haiku-5-5",
+  "name": "Ending debate on a funding and extensions bill",
+  "plain": "The Senate voted 85 to 14 to end debate and move ahead on a bill that provides full-year 2027 funding for the legislative branch, military construction and veterans affairs, and temporary funding for other agencies through March 19, 2027. The bill also bars organ transplant providers that receive federal funds from denying transplants based on disability.",
+  "v": 1
+ },
+ "s2026-304": {
+  "model": "claude-haiku-5-5",
+  "name": "Setting aside a budget rule for a funding and extensions bill",
+  "plain": "The Senate voted 70 to 25 to set aside a budget rule that a senator said the bill broke, so the bill could go ahead. The vote needed 60 votes, and it reached that number. The bill would provide full-year funding for the legislative branch, military construction and veterans affairs, and temporary funding for other agencies through March 19, 2027.",
+  "v": 1
+ },
+ "s2026-305": {
+  "model": "claude-haiku-5-5",
+  "name": "Funding bill for veterans, Congress, and military construction",
+  "plain": "The Senate voted 82 to 14 to agree to a motion on a bill that would provide full-year funding for the legislative branch, military construction, and veterans affairs. It would also keep other federal agencies funded at current levels through March 19, 2027, and bar organ transplant programs from denying access based on disability.",
+  "v": 1
+ },
+ "s2026-307": {
+  "model": "claude-haiku-5-5",
+  "name": "Senate vote to advance the farm bill",
+  "plain": "The Senate voted 83 to 6 to end debate and move ahead on the Farm, Food, and National Security Act of 2026, which covers farm programs, food aid, nutrition assistance, and fuel and beef labeling rules. The 60 votes needed were reached, but this was a step toward considering the bill, not its final passage.",
   "v": 1
  },
  "s2026-35": {
