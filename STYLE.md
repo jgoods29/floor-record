@@ -262,3 +262,13 @@ The owner asked that every note and fix he gives be studied and turned into a ru
 - A reader's first question gets its own box and its own colour (the hemp post's "Not Affected" box, 2026-12-11), not a clause tucked into another sentence.
 - A headline says what Congress did in a verb anyone knows ("Congress Passes The Limit", "Congress Delays The Start"). Procedure goes in small print or nowhere.
 - Two numbers shown side by side must be the same kind of number. A percentage next to a weight cannot be compared; show both in one unit against something familiar.
+- College sports post (2026-12-16), nine lessons from one round of notes:
+  - A vote count never appears as "X to Y" under one caption. Each number gets its own plain label (Yes, No), and the winning side is the dark box.
+  - A vote on starting debate has to be taught before it is counted: show the three steps (Set The Rules, Debate, Vote On The Bill) and mark which one this was.
+  - The hook is the question a regular person would ask ("What Is Congress Doing To College Sports?"), not a summary of the news.
+  - A "what the bill does" slide states the actual rules a fan would repeat to a friend ("First Transfer: Play Right Away"), never a category ("one set of rules"). Ask first what the bill is for, not what is simplest to say.
+  - When two slides describe the same thing from different angles, the second says how it relates to the first, and both use the same names.
+  - When he likes a layout but something is off, keep the layout and change one thing. The answer is always bigger than its label.
+  - A tag with no key is a question the slide does not answer. Do not fix a confusing label by adding an explainer: cut sentences and turn what is left into a number, an arrow or a label.
+  - Every row in a list follows one pattern. Never invent a new kind of label mid-slide ("New."). When the point is a change, show before and after (grey box, arrow, green box).
+  - Detail that complicates a slide (who then voted against the bill, why nobody knows the reasons) goes in the caption.

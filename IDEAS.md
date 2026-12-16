@@ -183,3 +183,9 @@ From the daily accuracy check. The owner approved the first two; the rest wait o
 - "Went Through" was undercounting: votes marked "Approved" were not counted, and were showing in red. Fixed in `floorrecord/newsletter.py` (`GOOD`). A motion to set something aside that passes is still not counted; the owner was told.
 - Senate roll call 303 (ending debate on the funding bill, 85 to 14) was showing under the old title of the bill it rides on, "To Prohibit Discrimination On The Basis Of Mental Or Physical...". It has hand-written wording now. Both it and the House funding vote say "A final Senate vote was still to come", which must be updated when the Senate votes.
 - Votes on a rule (bringing a bill up for debate) are treated as routine and left out of the email's counts. Two of them failed and made news this week: the college sports bill (roll call 349, 205 to 220) and the defense bill (roll call 351, 197 to 224). The owner knows; nothing was changed.
+
+## College Sports Post (2026-12-16)
+- Exported and delivered: ten slides, `social/college_sports_2026_12_16.py`. Hook chosen by the owner: "What Is Congress Doing To College Sports? Explained".
+- Reusable pieces in that file: the three-step graphic (`stage`), labelled Yes/No tally (`tally`), before-and-after rows (`change`), who-switched box (`flip`).
+- The Monday "This Week" post (`social/this_week_2026_12_14.py`) was drafted but never approved or posted. The Monday email for December 14 was not sent.
+- How the buyout rule's scope was confirmed: the House amendment is page-and-line edits, so match them to the page-numbered Senate print (PDF on govinfo), not the plain text.
