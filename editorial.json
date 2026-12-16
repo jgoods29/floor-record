@@ -1,9 +1,9 @@
 {
   "_about": "Wording a person has approved. 'pins' puts votes at the top of the home page for 90 days. 'votes' sets the name, outcome and one-line explanation for a vote, and always wins over AI or automatic wording. 'carried' marks a bill the Senate is using to carry a different, larger package: Senate vote pages on or after 'since' show the note in place of the summary of the original bill, and the bill page shows the note at the top. 'bills' holds a one-sentence and a short summary a person wrote from the bill's text; it replaces the AI summary. 'reviewed' lists bills whose text changed a lot and whose summary a person has checked against the latest text, with the date and what was checked. A 'carried' entry may also hold 'upcoming': one line shown in the Week Ahead email when the House schedules a vote on the Senate's version. 'changes' holds hand-written lines for the 'How This Bill Changed' timeline on a bill page: per version code, 'what' (one plain sentence), 'added' and 'kept' (short labels). Write them only after reading that version's text. 'reviewed_votes' is a list of vote ids a person has taken off hold after reading the text voted on (see floorrecord/hold.py).",
   "pins": [
-    "2026-343",
-    "2026-345",
-    "2026-344"
+    "2026-364",
+    "2026-359",
+    "2026-355"
   ],
   "votes": {
     "2026-317": {
@@ -265,8 +265,8 @@
   },
   "reviewed_votes": [],
   "senate_pins": [
-    "s2026-300",
-    "s2026-298",
-    "s2026-299"
+    "s2026-307",
+    "s2026-305",
+    "s2026-308"
   ]
 }

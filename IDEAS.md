@@ -189,3 +189,8 @@ From the daily accuracy check. The owner approved the first two; the rest wait o
 - Reusable pieces in that file: the three-step graphic (`stage`), labelled Yes/No tally (`tally`), before-and-after rows (`change`), who-switched box (`flip`).
 - The Monday "This Week" post (`social/this_week_2026_12_14.py`) was drafted but never approved or posted. The Monday email for December 14 was not sent.
 - How the buyout rule's scope was confirmed: the House amendment is page-and-line edits, so match them to the page-numbered Senate print (PDF on govinfo), not the plain text.
+
+## Home Page Refresh (2026-12-16)
+- Trending: College Sports Bill (2026-364), Defense Bill Blocked (2026-359), Farm Bill (s2026-307), Iran Vote (2026-354), Government Funding (s2026-305). "Shutdown Deadline" retired.
+- Big votes: House 2026-364, 2026-359, 2026-355. Senate s2026-307, s2026-305, s2026-308.
+- The Anthropic key expired December 11 and summaries failed silently until the owner made a new one on December 16 (no expiry). The update run reports "success" even when every summary request is refused; read the log lines "AI summary for ... failed".
