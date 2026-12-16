@@ -134,7 +134,7 @@ STORY = ('College Sports 4: The Whole Story', TAG, head('The Whole Story', 'Six 
     + '<div class="body" style="gap:14px">'
     + when('Sept. 28', 'The Senate Passes It', '77 to 22', 'pass')
     + when('Dec. 10', 'The House Blocks Debate', '205 to 220', 'fail')
-    + when('Dec. 14', 'The Bill Is Changed', '')
+    + when('Dec. 14', 'Changes Are Proposed', '')
     + when('Dec. 15', 'The House Starts Debate', '213 to 211', 'pass')
     + when('Dec. 15', 'The House Passes It', '218 to 205', 'pass')
     + when('Next', 'Back To The Senate', '')
@@ -162,7 +162,7 @@ def change(k, was, now):
             f'<div style="flex:1;min-width:0;border-radius:18px;background:#F0FDF4;border:3px solid {GREEN};padding:14px 18px;{TIGHT};font-size:28px;line-height:1.1">{now}</div></div>')
 
 
-CHANGED = ('College Sports 6: What Changed In Between', TAG, head('Monday, December 14', 'Four Things', 'The House Changed')
+CHANGED = ('College Sports 6: What Changed In Between', TAG, head('Proposed Monday, Adopted Tuesday', 'Four Things', 'The House Changed')
     + '<div class="body" style="gap:14px">'
     + note('<span style="font-size:31px">Most of the bill stayed the same, including the transfer rules.</span>')
     + f'<div style="flex:none;display:flex;align-items:center;gap:16px;padding:0 28px"><div style="flex:none;width:236px"></div>'
