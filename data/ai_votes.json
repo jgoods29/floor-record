@@ -7103,6 +7103,12 @@
   "plain": "The Senate voted 83 to 6 to end debate and move ahead on the Farm, Food, and National Security Act of 2026, which covers farm programs, food aid, nutrition assistance, and fuel and beef labeling rules. The 60 votes needed were reached, but this was a step toward considering the bill, not its final passage.",
   "v": 1
  },
+ "s2026-315": {
+  "model": "claude-haiku-5-5",
+  "name": "Vote to advance the farm bill",
+  "plain": "The Senate voted 92 to 7 to end debate and move ahead on the Farm, Food, and National Security Act of 2026, a bill that covers farm programs, food aid, nutrition assistance, and fuel rules. The vote needed 60 votes, and it received 92.",
+  "v": 1
+ },
  "s2026-35": {
   "model": "claude-haiku-5-5",
   "name": "Senate vote on IRS corporate minimum tax rule for partnerships",
