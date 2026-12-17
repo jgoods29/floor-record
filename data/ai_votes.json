@@ -3983,10 +3983,22 @@
   "plain": "The House voted 372 to 51 to accept the Senate's version of this bill, which covers veterans' benefits, health care, counseling, VA staffing and facilities, and the Veterans Community Care Program.",
   "v": 2
  },
+ "2026-379": {
+  "model": "claude-haiku-5-5",
+  "name": "Epstein Files Transparency Act II Veto Override",
+  "plain": "The House voted 415 to 5 to override the President's veto of the Epstein Files Transparency Act II, which strengthens disclosure requirements for Jeffrey Epstein-related records and lets victims, state prosecutors, and Members of Congress sue the Justice Department for noncompliance.",
+  "v": 2
+ },
  "2026-38": {
   "model": "claude-haiku-5-5",
   "name": "Lifting Mining Protections in Minnesota's Boundary Waters Region",
   "plain": "The House voted 214 to 208 to pass the measure, which would end a 20-year ban on mineral and geothermal leasing across about 225,504 acres of national forest land in Cook, Lake, and Saint Louis Counties, Minnesota.",
+  "v": 2
+ },
+ "2026-380": {
+  "model": "claude-haiku-5-5",
+  "name": "Connected Vehicle Security Act",
+  "plain": "The House voted 405 to 7 to accept the Senate's version of the Connected Vehicle Security Act. The measure would ban cars, related software, and vehicle connectivity hardware linked to China, Russia, Iran, or North Korea from being imported or sold in the U.S.",
   "v": 2
  },
  "2026-39": {

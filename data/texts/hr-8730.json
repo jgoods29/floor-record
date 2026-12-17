@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-12",
+ "checked": "2026-12-17",
  "compare": {
   "earlier": "ih",
   "from_earlier": 0.203,
@@ -32,6 +32,17 @@
    ],
    "stage": "As passed by the House",
    "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr8730eh/html/BILLS-119hr8730eh.htm"
+  },
+  {
+   "chars": 1130,
+   "code": "eas",
+   "full_text": true,
+   "parts": [],
+   "sections": 0,
+   "short_titles": [],
+   "stage": "As changed and passed by the Senate",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr8730eas/html/BILLS-119hr8730eas.htm",
+   "whole": false
   }
  ]
 }

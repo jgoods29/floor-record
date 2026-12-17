@@ -2940,11 +2940,23 @@
   "one_sentence": "The bill would make technical changes to the Bipartisan American Affordability and Jobs Act of 2026 and to the amendments that Act made, along with other purposes not described in the available text.",
   "short": "The official title says the bill makes technical changes to the Bipartisan American Affordability and Jobs Act of 2026 and to the amendments made by that Act, and that it serves other purposes. No official summary is available, so the specific provisions cannot be described from the material provided."
  },
+ "s-5985": {
+  "basis": "title",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "This bill would extend the authority of the Export-Import Bank of the United States and make other changes, according to its official title.",
+  "short": "The official title states that this bill would extend the authority of the Export-Import Bank of the United States. It also includes other provisions, but the official summary available for this measure is empty, so its specific details cannot be described here."
+ },
  "s-6": {
   "basis": "summary",
   "model": "claude-haiku-5-5",
   "one_sentence": "The bill would require medical staff to give a child born alive after an abortion or attempted abortion the same care given to any other child of that gestational age, and set penalties for failing to do so.",
   "short": "The bill sets care requirements for a child born alive following an abortion or attempted abortion. A health care practitioner present must provide the same degree of care that would reasonably be given to any other child born alive at that gestational age and must ensure the child is immediately admitted to a hospital. Anyone who knows of a failure to meet these requirements must immediately report it to law enforcement, and violations carry a fine, up to five years in prison, or both. Intentionally killing or attempting to kill a child born alive would be prosecutable as murder, and the mother cannot be criminally prosecuted under the bill, though she may bring a civil action against a practitioner or employee for violations."
+ },
+ "s-6019": {
+  "basis": "title",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "The bill would prohibit threats directed at a minor, according to its official title; the official summary provided does not describe the specific provisions.",
+  "short": "The official title states that the bill would prohibit threats to a minor and address other purposes. No Congressional Research Service summary is available, so the specific penalties, definitions, and other provisions cannot be described from the material provided."
  },
  "s-629": {
   "model": "claude-haiku-5-5",
