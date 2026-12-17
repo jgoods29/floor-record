@@ -1,0 +1,50 @@
+{
+ "checked": "2026-12-17",
+ "compare": {
+  "earlier": "eh",
+  "from_earlier": 0.121,
+  "kept": 0.385,
+  "later": "eas",
+  "verdict": "replaced"
+ },
+ "review": true,
+ "versions": [
+  {
+   "chars": 2400,
+   "code": "ih",
+   "full_text": true,
+   "parts": [],
+   "sections": 2,
+   "short_titles": [
+    "National Park System Long-Term Lease Investment Act"
+   ],
+   "stage": "As introduced in the House",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr4931ih/html/BILLS-119hr4931ih.htm"
+  },
+  {
+   "chars": 3008,
+   "code": "eh",
+   "full_text": true,
+   "parts": [],
+   "sections": 2,
+   "short_titles": [
+    "National Park System Long-Term Lease Investment Act"
+   ],
+   "stage": "As passed by the House",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr4931eh/html/BILLS-119hr4931eh.htm"
+  },
+  {
+   "chars": 8528,
+   "code": "eas",
+   "full_text": true,
+   "parts": [],
+   "sections": 4,
+   "short_titles": [
+    "National Park System Long-Term Lease Investment Act"
+   ],
+   "stage": "As changed and passed by the Senate",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr4931eas/html/BILLS-119hr4931eas.htm",
+   "whole": true
+  }
+ ]
+}

@@ -3893,10 +3893,94 @@
   "plain": "The House passed the bill 218 to 205. It sets rules for college athletes earning money from their name, image, and likeness, and lets schools and conferences jointly sell their sports TV rights, with limits on mergers between big conferences.",
   "v": 2
  },
+ "2026-365": {
+  "model": "claude-haiku-5-5",
+  "name": "Second Division Memorial Extension",
+  "plain": "The House voted to pass a bill extending through 2032 the authority to add commemorative engravings to the Second Division Memorial in Washington, D.C., honoring Second Infantry Division members who died in service. The bill passed 333 to 88 under a fast-track process requiring two-thirds support.",
+  "v": 2
+ },
+ "2026-366": {
+  "model": "claude-haiku-5-5",
+  "name": "National Defense Authorization Act for 2027",
+  "plain": "The House voted on whether to pass this defense bill under a fast-track process, which needed two-thirds of those voting. It failed, 205 in favor to 216 against. The bill would set defense policies and authorize military programs, purchases, and construction for fiscal year 2027.",
+  "v": 2
+ },
+ "2026-367": {
+  "model": "claude-haiku-5-5",
+  "name": "ROTOR Act (Aircraft Tracking and Safety)",
+  "plain": "The House voted 413 to 9 to accept the Senate's version of the ROTOR Act, which strengthens aircraft tracking and communication requirements for helicopters and expands federal aviation safety oversight. The measure now moves forward.",
+  "v": 2
+ },
+ "2026-368": {
+  "model": "claude-haiku-5-5",
+  "name": "Sam Graves Water Resources Development Act of 2026",
+  "plain": "The House passed a bill, 416 to 4, that authorizes or changes certain Army Corps of Engineers water projects, such as harbor, flood-control and dam-safety work, and reauthorizes some EPA drinking water and wastewater programs through 2030.",
+  "v": 2
+ },
+ "2026-369": {
+  "model": "claude-haiku-5-5",
+  "name": "Frederick Douglass Trafficking Victims Prevention and Protection Reauthorization Act",
+  "plain": "The House passed a bill, 376 to 44, to extend federal programs against human trafficking through 2030, including help for trafficking victims and rules on foreign aid to certain humanitarian groups.",
+  "v": 2
+ },
  "2026-37": {
   "model": "claude-haiku-5-5",
   "name": "Pregnancy Centers Funding Through Temporary Assistance Program",
   "plain": "The House voted 215 to 209 to pass a bill that would let states use Temporary Assistance for Needy Families funds for pregnancy centers. The centers would offer services such as counseling, pregnancy education, pregnancy tests, diapers, and baby clothes to mothers, fathers, and families.",
+  "v": 2
+ },
+ "2026-370": {
+  "model": "claude-haiku-5-5",
+  "name": "Unaccompanied Children Protection and Accountability Act",
+  "plain": "The House voted on whether to pass this bill under a fast-track process that required two-thirds support. It failed, 204 for and 213 against. The bill would change detention rules for children who are not U.S. citizens, speed up their return in some cases, and extend the time allowed to transfer unaccompanied children to health officials from 72 hours to 30 days.",
+  "v": 2
+ },
+ "2026-371": {
+  "model": "claude-haiku-5-5",
+  "name": "Fuel Freedom Act of 2026",
+  "plain": "The House voted on whether to pass the Fuel Freedom Act of 2026, which would remove the requirement that transportation fuel contain minimum amounts of renewable fuel such as corn ethanol. The bill failed, 117 in favor to 301 against, under a process that required two-thirds support.",
+  "v": 2
+ },
+ "2026-372": {
+  "model": "claude-haiku-5-5",
+  "name": "Constitutional Amendment Limiting Federal Voting to Citizens",
+  "plain": "The House voted on a proposed constitutional amendment that would make only U.S. citizens eligible to vote in federal elections for President, Vice President, and Congress. It received 250 yes votes and 173 no votes, which fell short of the two-thirds majority needed under the fast-track process, so the measure failed.",
+  "v": 2
+ },
+ "2026-373": {
+  "model": "claude-haiku-5-5",
+  "name": "National Park System Long-Term Lease Investment Act",
+  "plain": "The House voted on whether to accept the Senate's version of this bill, which would let the National Park Service extend long-term leases on park property without competitive bidding if certain conditions are met. The vote failed, 216 in favor to 208 against, falling short of the two-thirds required under this process.",
+  "v": 2
+ },
+ "2026-374": {
+  "model": "claude-haiku-5-5",
+  "name": "District of Columbia Youth Offender Definition Bill",
+  "plain": "The House voted on whether to pass a bill changing how 'youth offender' is defined in the District of Columbia, using a fast-track process that required two-thirds support. It failed, 217 for and 206 against.",
+  "v": 2
+ },
+ "2026-375": {
+  "model": "claude-haiku-5-5",
+  "name": "James T. Woods Act",
+  "plain": "The House voted 423 to 0 to pass the James T. Woods Act under a fast-track process that needs two-thirds approval. Members of both parties voted yes, and no members voted no.",
+  "v": 2
+ },
+ "2026-376": {
+  "model": "claude-haiku-5-5",
+  "name": "Resolution on Senate Amendment to H.R. 6703",
+  "plain": "The House approved, by 408 to 15, a resolution agreeing to changes the Senate made to H.R. 6703 and sending the amended measure onward. The vote used a fast-track process requiring two-thirds of those voting, and it passed with support from both parties.",
+  "v": 2
+ },
+ "2026-377": {
+  "model": "claude-haiku-5-5",
+  "name": "NASA Reauthorization Act of 2026",
+  "plain": "The House voted 413 to 10 to pass the NASA Reauthorization Act of 2026. The bill extends NASA's programs through 2027, including continued space station, moon, and Mars work and planning for the station's eventual retirement.",
+  "v": 2
+ },
+ "2026-378": {
+  "model": "claude-haiku-5-5",
+  "name": "Major Richard Star Take Care of America's Veterans Act",
+  "plain": "The House voted 372 to 51 to accept the Senate's version of this bill, which covers veterans' benefits, health care, counseling, VA staffing and facilities, and the Veterans Community Care Program.",
   "v": 2
  },
  "2026-38": {

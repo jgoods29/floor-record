@@ -386,6 +386,12 @@
   "one_sentence": "This bill would make technical corrections to the SECURE 2.0 Act of 2022 and change several federal tax administration rules, including electronic filing, IRS services, and pandemic unemployment fraud deadlines.",
   "short": "The bill would expand electronic filing of federal tax returns and require the IRS to set up a dashboard of call wait times, expand access to tax information, and send quarterly tax delinquency reminders. It would also expand the authority of the Tax Court, the National Taxpayer Advocate, and the IRS Office of Appeals, and set a framework for who may obtain, use, and retain a tax return preparer identification number. It would extend to 10 years the time limit for certain fraud actions related to pandemic unemployment programs. Finally, it would make technical corrections to retirement plan rules in the SECURE 2.0 Act of 2022, including automatic enrollment, required minimum distribution age, and catch-up contributions."
  },
+ "hr-11424": {
+  "basis": "summary",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "The bill would authorize or change various U.S. Army Corps of Engineers water projects and EPA drinking water and wastewater programs, and address oversight of public buildings.",
+  "short": "The bill authorizes or modifies water resource projects of the U.S. Army Corps of Engineers, such as work on harbors, waterways, flood and storm damage reduction, water supply, dam safety, ecosystem restoration, and harmful algal blooms. It also reauthorizes through fiscal year 2030 and modifies several Environmental Protection Agency drinking water and wastewater programs, including the clean water and drinking water state revolving funds. Additional provisions cover recycling infrastructure programs and oversight of public buildings."
+ },
  "hr-1144": {
   "basis": "summary",
   "model": "claude-haiku-5-5",
@@ -1269,6 +1275,12 @@
   "model": "claude-haiku-5-5",
   "one_sentence": "The bill would limit the District of Columbia government's power to change criminal sentences, lower the youth offender age limit from 24 to 18, and require monthly public reporting of youth offender crime data.",
   "short": "The bill would remove the District of Columbia government's authority to change any criminal sentence already in effect when the bill is enacted. It would also lower the maximum age for youth offender treatment from 24 to 18 and end a court option to impose sentences below mandatory minimums for youth offenders. Finally, it would require the D.C. Attorney General's office to publish and update youth offender crime data monthly on a public website."
+ },
+ "hr-4931": {
+  "basis": "summary",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "The bill would let the National Park Service extend certain long-term leases in national parks without competitive bidding, if specified conditions are met.",
+  "short": "The bill allows the National Park Service to extend existing leases of federal property within national parks without competitive bidding, provided the lessee has held the lease for at least five years, is in compliance with its terms, and the extension is in the best interests of the park unit. Before extending, the Park Service must invite letters of interest from other entities, and it must decline the extension and offer the lease for competitive bidding if a competitor would offer better terms. The bill exempts a lease in the Cape Hatteras National Seashore, sets congressional notification and compliance review requirements, and lets the Park Service end leases that violate their terms. It also allows leases of up to 99 years for redevelopment projects expected to cost over $100 million, if the Park Service determines they are in the park unit's best interest."
  },
  "hr-495": {
   "model": "claude-haiku-5-5",
@@ -2536,6 +2548,12 @@
   "model": "claude-haiku-5-5",
   "one_sentence": "The provided material describes a bill about foreign intelligence surveillance and central bank digital currency, but it does not match the stated title, so the measure's actual purpose cannot be confirmed from it.",
   "short": "The official title refers to restoring the religious heritage of fallen servicemembers, but the attached summary covers a different subject. The summary says the bill reauthorizes Title VII of the Foreign Intelligence Surveillance Act until April 30, 2029, and changes rules for certain searches of U.S. persons' communications under Section 702. It also prohibits Federal Reserve banks from offering financial products to individuals or issuing a central bank digital currency."
+ },
+ "s-1353": {
+  "basis": "summary",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "This bill extends, through September 30, 2032, the authority to add commemorative elements or engravings to the Second Division Memorial in Washington, D.C.'s President's Park.",
+  "short": "The bill extends until September 30, 2032, the authority to modify the Second Division Memorial in President's Park in the District of Columbia. The authority belongs to the Second Indianhead Division Association, Inc., Scholarship and Memorials Foundation. It allows the group to place additional commemorative elements or engravings on the raised platform or stone work. The changes are meant to honor members of the Second Infantry Division who have died in service to the United States."
  },
  "s-1377": {
   "basis": "summary",

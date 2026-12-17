@@ -1,6 +1,12 @@
 {
- "checked": "2026-11-17",
- "compare": null,
+ "checked": "2026-12-17",
+ "compare": {
+  "earlier": "eh",
+  "from_earlier": 0.902,
+  "kept": 0.864,
+  "later": "eas",
+  "verdict": "similar"
+ },
  "review": false,
  "versions": [
   {
@@ -76,6 +82,156 @@
    ],
    "stage": "As introduced in the House",
    "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr9237ih/html/BILLS-119hr9237ih.htm"
+  },
+  {
+   "chars": 731096,
+   "code": "eh",
+   "full_text": true,
+   "parts": [
+    [
+     "Title I",
+     "COMPENSATION",
+     ""
+    ],
+    [
+     "Title II",
+     "EDUCATION AND ECONOMIC OPPORTUNITY",
+     ""
+    ],
+    [
+     "Title III",
+     "HEALTH CARE",
+     ""
+    ],
+    [
+     "Title IV",
+     "ORGANIZATION",
+     ""
+    ],
+    [
+     "Title V",
+     "MEMORIAL AFFAIRS",
+     ""
+    ],
+    [
+     "Title VI",
+     "VETERANS' ASSURING CRITICAL CARE EXPANSIONS TO SUPPORT SERVICEMEMBERS",
+     ""
+    ],
+    [
+     "Subtitle A",
+     "Improvement of Veterans Community Care Program",
+     ""
+    ],
+    [
+     "Subtitle B",
+     "Mental Health Treatment Programs",
+     ""
+    ],
+    [
+     "Subtitle C",
+     "Staffing Matters",
+     ""
+    ],
+    [
+     "Subtitle D",
+     "Optimization of Workforce",
+     ""
+    ],
+    [
+     "Subtitle E",
+     "Veterans Infrastructure and Transformation",
+     ""
+    ],
+    [
+     "Subtitle F",
+     "Other Health Care Matters",
+     ""
+    ]
+   ],
+   "sections": 116,
+   "short_titles": [
+    "Take Care of America's Veterans Act",
+    "Veterans Infrastructure and Transformation Act of 2026"
+   ],
+   "stage": "As passed by the House",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr9237eh/html/BILLS-119hr9237eh.htm"
+  },
+  {
+   "chars": 698048,
+   "code": "eas",
+   "full_text": true,
+   "parts": [
+    [
+     "Title I",
+     "COMPENSATION",
+     ""
+    ],
+    [
+     "Title II",
+     "EDUCATION AND ECONOMIC OPPORTUNITY",
+     ""
+    ],
+    [
+     "Title III",
+     "HEALTH CARE",
+     ""
+    ],
+    [
+     "Title IV",
+     "ORGANIZATION",
+     ""
+    ],
+    [
+     "Title V",
+     "MEMORIAL AFFAIRS",
+     ""
+    ],
+    [
+     "Title VI",
+     "VETERANS' ASSURING CRITICAL CARE EXPANSIONS TO SUPPORT SERVICEMEMBERS",
+     ""
+    ],
+    [
+     "Subtitle A",
+     "Improvement of Veterans Community Care Program",
+     ""
+    ],
+    [
+     "Subtitle B",
+     "Mental Health Treatment Programs",
+     ""
+    ],
+    [
+     "Subtitle C",
+     "Staffing Matters",
+     ""
+    ],
+    [
+     "Subtitle D",
+     "Optimization of Workforce",
+     ""
+    ],
+    [
+     "Subtitle E",
+     "Veterans Infrastructure and Transformation",
+     ""
+    ],
+    [
+     "Subtitle F",
+     "Other Health Care Matters",
+     ""
+    ]
+   ],
+   "sections": 107,
+   "short_titles": [
+    "Major Richard Star Take Care of America's Veterans Act",
+    "Home Affordability for Guard and Reserve Act",
+    "Veterans Infrastructure and Transformation Act of 2026"
+   ],
+   "stage": "As changed and passed by the Senate",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr9237eas/html/BILLS-119hr9237eas.htm",
+   "whole": true
   }
  ]
 }

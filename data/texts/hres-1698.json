@@ -2,5 +2,16 @@
  "checked": "2026-12-17",
  "compare": null,
  "review": false,
- "versions": []
+ "versions": [
+  {
+   "chars": 1364,
+   "code": "eh",
+   "full_text": true,
+   "parts": [],
+   "sections": 0,
+   "short_titles": [],
+   "stage": "As passed by the House",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119hres1698eh/html/BILLS-119hres1698eh.htm"
+  }
+ ]
 }
