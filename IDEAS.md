@@ -194,3 +194,9 @@ From the daily accuracy check. The owner approved the first two; the rest wait o
 - Trending: College Sports Bill (2026-364), Defense Bill Blocked (2026-359), Farm Bill (s2026-307), Iran Vote (2026-354), Government Funding (s2026-305). "Shutdown Deadline" retired.
 - Big votes: House 2026-364, 2026-359, 2026-355. Senate s2026-307, s2026-305, s2026-308.
 - The Anthropic key expired December 11 and summaries failed silently until the owner made a new one on December 16 (no expiry). The update run reports "success" even when every summary request is refused; read the log lines "AI summary for ... failed".
+
+## College Sports Status Line (2026-12-16)
+- Found by the evening check: the vote page for House roll call 364 and the bill page said "Passed both chambers. Waiting on the President." The House had changed the bill, so it goes back to the Senate.
+- Owner approved this line: "The Senate passed it on September 28. The House passed a changed version on December 15. The Senate has to vote on the changes before it can go to the President." It lives under `status` in `editorial.json`. See "Lines About What Happens Next" in STYLE.md.
+- On a phone the seven-step tracker clips its labels ("Senate Ag"). Same as the existing "House Again" case. Not fixed; owner told.
+- Still open: the Olympic coins page (roll call 338) says "Waiting on the President" and nobody has confirmed whether the Senate changed that bill.

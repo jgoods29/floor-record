@@ -41,6 +41,19 @@ class WatchTest(unittest.TestCase):
         self.assertEqual(r["status_not_refreshed"], [{"bill": "hr-185", "last_refreshed": "2026-11-20"}])
 
 
+    def test_senate_bill_the_house_changed_goes_back_to_the_senate(self):
+        from floorrecord.build import bill_track
+        rec = {"latest_action": "Motion to reconsider laid on the table Agreed to without objection.", "history": [["2026-10-05", "Held at the desk."]]}
+        house = [{"date": "2026-12-15", "roll": 364, "question": "On Passage", "result": "Passed"}]
+        senate = [{"date": "2026-09-28", "roll": 250, "info": {"kind": "passage", "outcome": "Passed"}}]
+        note = {"back": "Senate", "since": "2026-12-15", "text": "The Senate has to vote on the changes."}
+        self.assertEqual(bill_track("s", rec, house, svotes=senate)["text"], "Passed both chambers. Waiting on the President.")
+        got = bill_track("s", rec, house, svotes=senate, status=note)
+        self.assertEqual(got["text"], "The Senate has to vote on the changes.")
+        self.assertEqual([s["label"] for s in got["steps"] if s["state"] == "now"], ["Senate Again"])
+        later = senate + [{"date": "2026-12-17", "roll": 311, "info": {"kind": "passage", "outcome": "Passed"}}]
+        self.assertEqual(bill_track("s", rec, house, svotes=later, status=note)["text"], "Passed both chambers. Waiting on the President.")
+
 if __name__ == "__main__":
     unittest.main()
 

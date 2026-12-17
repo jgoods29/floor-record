@@ -186,6 +186,7 @@ Added 2026-12-03 after a miss. The House vote page for the Epstein files bill sa
 - When a "now goes to" line is used, it must be checked again whenever the bill moves. Every build lists lines that no longer match the official record in `watch.json`, under "out_of_date_wording". The morning and evening checks read it.
 - A bill can move with no recorded vote: unanimous consent, a voice vote, a signature, a veto. `watch.json` lists those under "moved_without_a_recorded_vote".
 - When a bill we posted about on Instagram moves, say so to the owner. A slide cannot be edited after posting; the fix is a comment, a caption line, or a new slide.
+- A Senate bill the House changed has not passed both chambers. The official record does not say so in a way the site can read, so the status line said "Waiting on the President" for the college sports bill (S. 4668) on December 16. The fix is a note under `status` in `editorial.json` (bill, `back: Senate`, the date written, and the approved line with dated facts). It adds a "Senate Again" step and drops off by itself once the Senate votes again or agrees to the House version. Check it whenever the bill moves. Added 2026-12-16.
 
 ## How The Owner Edits Slides (Follow This)
 

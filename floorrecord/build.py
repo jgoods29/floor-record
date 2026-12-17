@@ -152,7 +152,7 @@ def bill_status(action):
 PASS_Q = re.compile(r"on passage|suspend the rules and (pass|agree)|agreeing to the (concurrent |joint )?resolution|concur", re.I)
 
 
-def bill_track(kind, rec, mvotes=(), scheduled=False, svotes=(), changed=False):
+def bill_track(kind, rec, mvotes=(), scheduled=False, svotes=(), changed=False, status=None):
     """Where a measure stands, as steps for the chevron tracker. Worked out from the latest official
     action and from the House votes on file, so it is a guide: the official record has the last word."""
     # The newest official line alone is not enough: after "Passed Senate" the record moves on to clerical
@@ -204,6 +204,14 @@ def bill_track(kind, rec, mvotes=(), scheduled=False, svotes=(), changed=False):
                 back = True
     else:
         done = 4 if house == "passed" and senate_passed else 3 if (senate_passed or mvotes or scheduled or "received in the house" in a or "held at the desk" in a) else None
+        # The mirror case: a Senate bill the House changed has not passed both chambers either. The official
+        # record does not say so in a way we can read, so a person records it in editorial.json ("status",
+        # with the date it was written). Cleared once the Senate votes again or agrees to the House's version.
+        if done == 4 and labels[-1] == "Law" and status and status.get("back") == "Senate":
+            again = any(v["date"] > status.get("since", "") for v in svotes) or ("house amendment" in a and ("agreed" in a or "concur" in a))
+            if not again:
+                labels.insert(4, "Senate Again")
+                back = True
     if done is None:
         sent_back = "motion to refer" in a and "agreed" in a
         if house == "failed":
@@ -231,7 +239,9 @@ def bill_track(kind, rec, mvotes=(), scheduled=False, svotes=(), changed=False):
                 "Law": "Signed. Becoming law."}.get(here, f"Waiting on a vote in the {here}.")
         if done >= 3 and here in ("House", "Senate"):
             text = f"Passed the {labels[2]}. Now it is the {here}'s turn."
-        if back:
+        if back and here == "Senate Again":
+            text = status.get("text") or "The House passed a changed version. The Senate must agree to it before it goes to the President."
+        elif back:
             text = "The Senate passed a changed version. The House must agree to it before it goes to the President."
     return {"steps": steps, "text": text}
 
@@ -698,7 +708,8 @@ def main():
         m["name"] = title_case(short_name(m["title"], m["label"]))
         m["topic"] = " · ".join(m["allvotes"][0]["topics"]) if m["allvotes"] else topic_name(m["rec"].get("policy_area", ""))
         m["kind_name"], m["kind_note"] = KIND_NAMES[m["kind"]]
-        m["track"] = bill_track(m["kind"], m["rec"], m["votes"], scheduled=scheduled, svotes=m["svotes"], changed=m["slug"] in (editorial.get("carried") or {}))
+        m["track"] = bill_track(m["kind"], m["rec"], m["votes"], scheduled=scheduled, svotes=m["svotes"], changed=m["slug"] in (editorial.get("carried") or {}),
+                                status=(editorial.get("status") or {}).get(m["slug"]))
         m["changes"] = bill_changes(m, editorial)
         # ---- what the Bills page can be filtered by: where it stands, who introduced it, where it started
         steps = m["track"]["steps"]

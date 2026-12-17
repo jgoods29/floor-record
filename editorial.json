@@ -268,5 +268,12 @@
     "s2026-307",
     "s2026-305",
     "s2026-308"
-  ]
+  ],
+  "status": {
+    "s-4668": {
+      "back": "Senate",
+      "since": "2026-12-15",
+      "text": "The Senate passed it on September 28. The House passed a changed version on December 15. The Senate has to vote on the changes before it can go to the President."
+    }
+  }
 }
