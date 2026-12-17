@@ -210,7 +210,7 @@ def bill_track(kind, rec, mvotes=(), scheduled=False, svotes=(), changed=False, 
         if done == 4 and labels[-1] == "Law" and status and status.get("back") == "Senate":
             again = any(v["date"] > status.get("since", "") for v in svotes) or ("house amendment" in a and ("agreed" in a or "concur" in a))
             if not again:
-                labels.insert(4, "Senate Again")
+                labels.insert(4, "Senate")
                 back = True
     if done is None:
         sent_back = "motion to refer" in a and "agreed" in a
@@ -239,7 +239,7 @@ def bill_track(kind, rec, mvotes=(), scheduled=False, svotes=(), changed=False, 
                 "Law": "Signed. Becoming law."}.get(here, f"Waiting on a vote in the {here}.")
         if done >= 3 and here in ("House", "Senate"):
             text = f"Passed the {labels[2]}. Now it is the {here}'s turn."
-        if back and here == "Senate Again":
+        if back and not house_first:
             text = status.get("text") or "The House passed a changed version. The Senate must agree to it before it goes to the President."
         elif back:
             text = "The Senate passed a changed version. The House must agree to it before it goes to the President."

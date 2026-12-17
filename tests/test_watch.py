@@ -50,7 +50,7 @@ class WatchTest(unittest.TestCase):
         self.assertEqual(bill_track("s", rec, house, svotes=senate)["text"], "Passed both chambers. Waiting on the President.")
         got = bill_track("s", rec, house, svotes=senate, status=note)
         self.assertEqual(got["text"], "The Senate has to vote on the changes.")
-        self.assertEqual([s["label"] for s in got["steps"] if s["state"] == "now"], ["Senate Again"])
+        self.assertEqual([s["label"] for s in got["steps"] if s["state"] == "now"], ["Senate"])
         later = senate + [{"date": "2026-12-17", "roll": 311, "info": {"kind": "passage", "outcome": "Passed"}}]
         self.assertEqual(bill_track("s", rec, house, svotes=later, status=note)["text"], "Passed both chambers. Waiting on the President.")
 

@@ -198,5 +198,5 @@ From the daily accuracy check. The owner approved the first two; the rest wait o
 ## College Sports Status Line (2026-12-16)
 - Found by the evening check: the vote page for House roll call 364 and the bill page said "Passed both chambers. Waiting on the President." The House had changed the bill, so it goes back to the Senate.
 - Owner approved this line: "The Senate passed it on September 28. The House passed a changed version on December 15. The Senate has to vote on the changes before it can go to the President." It lives under `status` in `editorial.json`. See "Lines About What Happens Next" in STYLE.md.
-- On a phone the seven-step tracker clips its labels ("Senate Ag"). Same as the existing "House Again" case. Not fixed; owner told.
+- Owner asked to drop "Again": the step reads "Senate". Seven-step bars use smaller labels on phones so nothing is cut off. The older "House Again" step was left as it is.
 - Still open: the Olympic coins page (roll call 338) says "Waiting on the President" and nobody has confirmed whether the Senate changed that bill.

@@ -855,3 +855,5 @@ a.card > .tags { min-height: 26px; align-items: center; }
 /* a vote whose description is on hold until a person reads the text (December 2026) */
 .heldnote { margin: 0; padding: 12px 16px; border-radius: 14px; background: #FFF6E0; border: 1px solid #F1D48A; font-size: 15px; line-height: 1.4; color: var(--ink); } .heldnote b { display: inline-block; margin-right: 8px; font-size: 12px; letter-spacing: .07em; text-transform: uppercase; }
 .barrow .bt{display:block;padding:0}
+/* seven steps (a bill sent back to a chamber) need tighter labels to fit a phone */
+@media (max-width: 640px) { .track:has(li:nth-child(7)) li { font-size: 9px; letter-spacing: -0.1px; padding-left: 10px; padding-right: 5px; margin-left: -4px; } .track:has(li:nth-child(7)) li:first-child { padding-left: 7px; padding-right: 6px; margin-left: 0; } }
