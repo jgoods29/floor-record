@@ -194,3 +194,6 @@ From the daily accuracy check. The owner approved the first two; the rest wait o
 - Trending: College Sports Bill (2026-364), Defense Bill Blocked (2026-359), Farm Bill (s2026-307), Iran Vote (2026-354), Government Funding (s2026-305). "Shutdown Deadline" retired.
 - Big votes: House 2026-364, 2026-359, 2026-355. Senate s2026-307, s2026-305, s2026-308.
 - The Anthropic key expired December 11 and summaries failed silently until the owner made a new one on December 16 (no expiry). The update run reports "success" even when every summary request is refused; read the log lines "AI summary for ... failed".
+
+## Parked: Veto Override Stat Sheet (2026-12-17)
+- `social/veto_override_2026_12_17.py`: eight slides in the research-packet style (one note, one board; scope in the board title; featured row bold; "Inside The Box"; game log; all-time leaderboard). The owner: "this is cool but not what is needed for today". Parked, not posted. Good follow-up once the Senate has voted. The `board()` helper there is reusable.
