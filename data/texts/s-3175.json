@@ -1,0 +1,37 @@
+{
+ "checked": "2026-12-15",
+ "compare": {
+  "earlier": "is",
+  "from_earlier": 0.428,
+  "kept": 0.875,
+  "later": "es",
+  "verdict": "similar"
+ },
+ "review": false,
+ "versions": [
+  {
+   "chars": 4999,
+   "code": "is",
+   "full_text": true,
+   "parts": [],
+   "sections": 2,
+   "short_titles": [
+    "Community Involvement in Zone Improvement Plans Act of 2025"
+   ],
+   "stage": "As introduced in the Senate",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119s3175is/html/BILLS-119s3175is.htm"
+  },
+  {
+   "chars": 10923,
+   "code": "es",
+   "full_text": true,
+   "parts": [],
+   "sections": 4,
+   "short_titles": [
+    "Community Involvement and Partnership in Zone Improvement Plans Act of 2025"
+   ],
+   "stage": "As passed by the Senate",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119s3175es/html/BILLS-119s3175es.htm"
+  }
+ ]
+}

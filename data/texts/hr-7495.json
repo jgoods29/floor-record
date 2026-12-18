@@ -1,6 +1,12 @@
 {
- "checked": "2026-12-09",
- "compare": null,
+ "checked": "2026-12-12",
+ "compare": {
+  "earlier": "ih",
+  "from_earlier": 0.735,
+  "kept": 0.628,
+  "later": "eh",
+  "verdict": "similar"
+ },
  "review": false,
  "versions": [
   {
@@ -12,6 +18,16 @@
    "short_titles": [],
    "stage": "As introduced in the House",
    "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr7495ih/html/BILLS-119hr7495ih.htm"
+  },
+  {
+   "chars": 3719,
+   "code": "eh",
+   "full_text": true,
+   "parts": [],
+   "sections": 1,
+   "short_titles": [],
+   "stage": "As passed by the House",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr7495eh/html/BILLS-119hr7495eh.htm"
   }
  ]
 }

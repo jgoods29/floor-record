@@ -176,3 +176,33 @@ From the daily accuracy check. The owner approved the first two; the rest wait o
 - Big votes: House pins 2026-343, 2026-345, 2026-344. Senate pins (new `senate_pins` list in `editorial.json`) s2026-300, s2026-298, s2026-299.
 - Two votes got hand-written wording because the automatic wording was wrong or empty. 2026-343 was shown as "Concurrence On Senate Amendment To H.R. 1520" with no description; the text (H.Res. 1689) was read for its dates and table of contents, not every line. s2026-300 was shown as a vote on the "Ukraine Support Act"; two news reports say Senate leaders had picked that bill to carry the year-end funding package. That rests on news, not the record.
 - Later on December 10 the owner asked for two more changes to the vote card, live the same day: the "Show Each Member As A Square" button and the hint beside it were removed, and each party now sits on its own line under a vote total ("183 Republicans" / "160 Democrats" / "1 Independent").
+
+## Friday Email, December 11, 2026: Quieter Colours And Two Fixes (sent on the owner's go)
+
+- The owner said the email had "too much color going on." Red and blue now mean party only (vote bars, the counts under them, each member's circle). Result tags are dark navy, "Close vote" is an outline, "In the news" is a soft green, the three number tiles are grey, Yes is navy and No is an outline, and the coloured stripes on vote cards and member boxes are gone. The Monday email shares the tags.
+- "Went Through" was undercounting: votes marked "Approved" were not counted, and were showing in red. Fixed in `floorrecord/newsletter.py` (`GOOD`). A motion to set something aside that passes is still not counted; the owner was told.
+- Senate roll call 303 (ending debate on the funding bill, 85 to 14) was showing under the old title of the bill it rides on, "To Prohibit Discrimination On The Basis Of Mental Or Physical...". It has hand-written wording now. Both it and the House funding vote say "A final Senate vote was still to come", which must be updated when the Senate votes.
+- Votes on a rule (bringing a bill up for debate) are treated as routine and left out of the email's counts. Two of them failed and made news this week: the college sports bill (roll call 349, 205 to 220) and the defense bill (roll call 351, 197 to 224). The owner knows; nothing was changed.
+
+## College Sports Post (2026-12-16)
+- Exported and delivered: ten slides, `social/college_sports_2026_12_16.py`. Hook chosen by the owner: "What Is Congress Doing To College Sports? Explained".
+- Reusable pieces in that file: the three-step graphic (`stage`), labelled Yes/No tally (`tally`), before-and-after rows (`change`), who-switched box (`flip`).
+- The Monday "This Week" post (`social/this_week_2026_12_14.py`) was drafted but never approved or posted. The Monday email for December 14 was not sent.
+- How the buyout rule's scope was confirmed: the House amendment is page-and-line edits, so match them to the page-numbered Senate print (PDF on govinfo), not the plain text.
+
+## Home Page Refresh (2026-12-16)
+- Trending: College Sports Bill (2026-364), Defense Bill Blocked (2026-359), Farm Bill (s2026-307), Iran Vote (2026-354), Government Funding (s2026-305). "Shutdown Deadline" retired.
+- Big votes: House 2026-364, 2026-359, 2026-355. Senate s2026-307, s2026-305, s2026-308.
+- The Anthropic key expired December 11 and summaries failed silently until the owner made a new one on December 16 (no expiry). The update run reports "success" even when every summary request is refused; read the log lines "AI summary for ... failed".
+
+## Parked: Veto Override Stat Sheet (2026-12-17)
+- `social/veto_override_2026_12_17.py`: eight slides in the research-packet style (one note, one board; scope in the board title; featured row bold; "Inside The Box"; game log; all-time leaderboard). The owner: "this is cool but not what is needed for today". Parked, not posted. Good follow-up once the Senate has voted. The `board()` helper there is reusable.
+
+## Home Page, Story Pages And Tracker Fixes (2026-12-18)
+- Trending: one Epstein label, "Epstein Files: Congress Overrides Veto", first, opening the bill page (an entry in `data/in_the_news.json` can now carry its own `href`). Then Farm Bill, College Sports Bill, Defense Bill.
+- New: "The Whole Story" on a bill page. Hand-written dated steps in `editorial.json` under `stories` (kicker, headline, intro, steps with when / what / detail / vote / major, source), drawn by `templates/_story.html`. First one: H.R. 185. Headline picked by the owner: "Congress Overrules The President". His first wording, "Congress Vetoes President", was not used because only a president can veto.
+- Fixed: a Senate bill the House changed (S. 4668) read "Passed both chambers. Waiting on the President." It now reads "The House passed a changed version. The Senate must agree to it before it goes to the President." Also fixed: a Senate bill the House passed on a recorded vote read "Now it is the House's turn" when the saved history lacked the "Passed Senate" line.
+- Still a gap: a Senate bill the House passed by voice vote has no House roll call, so the tracker cannot see it. Those show up in watch.json under bills that moved without a recorded vote.
+- Friday email: "Went Through" now counts votes where one chamber accepted the other's version; the top votes follow the order of the trending list.
+- `social/final_week_2026_12_18.py`: first draft of the week's scoreboard post, not yet approved.
+- Later the same day the owner rejected the first story block ("Why does it look so bad? The lead of the page being about shortening the bills... who cares?"). Rebuilt as a lead card that matches the top of a vote page: In The News and status pills, headline, three sentences, the House and Senate counts as the biggest thing, "Who Voted No" as member cards with a note each (`no_notes`), then one line per step. On a bill with a story, "How It Changed Along The Way" folds into one closed line at the bottom. Story fields now: headline, status, tag, lead, lead_votes, no_notes, steps (when / what / vote / major), source.

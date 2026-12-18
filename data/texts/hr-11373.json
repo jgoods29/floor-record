@@ -1,0 +1,100 @@
+{
+ "checked": "2026-12-16",
+ "compare": {
+  "earlier": "ih",
+  "from_earlier": 0.107,
+  "kept": 0.955,
+  "later": "eh",
+  "verdict": "expanded"
+ },
+ "review": true,
+ "versions": [
+  {
+   "chars": 26916,
+   "code": "ih",
+   "full_text": true,
+   "parts": [],
+   "sections": 4,
+   "short_titles": [
+    "SECURE 2.0 Technical Corrections Act of 2026"
+   ],
+   "stage": "As introduced in the House",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11373ih/html/BILLS-119hr11373ih.htm"
+  },
+  {
+   "chars": 285007,
+   "code": "eh",
+   "full_text": true,
+   "parts": [
+    [
+     "Title I",
+     "SECURE 2.0 TECHNICAL CORRECTIONS ACT OF 2026",
+     ""
+    ],
+    [
+     "Title II",
+     "TAS ACT",
+     ""
+    ],
+    [
+     "Subtitle A",
+     "Tax Administration and Customer Service",
+     ""
+    ],
+    [
+     "Subtitle B",
+     "American Citizens Abroad",
+     ""
+    ],
+    [
+     "Subtitle C",
+     "Judicial Review",
+     ""
+    ],
+    [
+     "Subtitle D",
+     "Office of the Taxpayer Advocate",
+     ""
+    ],
+    [
+     "Subtitle E",
+     "Tax Return Preparers",
+     ""
+    ],
+    [
+     "Subtitle F",
+     "Appeals",
+     ""
+    ],
+    [
+     "Subtitle G",
+     "Whistleblowers",
+     ""
+    ],
+    [
+     "Subtitle H",
+     "Small Businesses",
+     ""
+    ],
+    [
+     "Subtitle I",
+     "Miscellaneous",
+     ""
+    ],
+    [
+     "Title III",
+     "RECOVER COVID UNEMPLOYMENT FRAUD IN BANKS ACT",
+     ""
+    ]
+   ],
+   "sections": 71,
+   "short_titles": [
+    "SECURE 2.0 Technical Corrections Act of 2026",
+    "Taxpayer Assistance and Service Act",
+    "Recover COVID Unemployment Fraud in Banks Act"
+   ],
+   "stage": "As passed by the House",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11373eh/html/BILLS-119hr11373eh.htm"
+  }
+ ]
+}

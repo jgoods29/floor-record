@@ -1,9 +1,9 @@
 {
   "_about": "Wording a person has approved. 'pins' puts votes at the top of the home page for 90 days. 'votes' sets the name, outcome and one-line explanation for a vote, and always wins over AI or automatic wording. 'carried' marks a bill the Senate is using to carry a different, larger package: Senate vote pages on or after 'since' show the note in place of the summary of the original bill, and the bill page shows the note at the top. 'bills' holds a one-sentence and a short summary a person wrote from the bill's text; it replaces the AI summary. 'reviewed' lists bills whose text changed a lot and whose summary a person has checked against the latest text, with the date and what was checked. A 'carried' entry may also hold 'upcoming': one line shown in the Week Ahead email when the House schedules a vote on the Senate's version. 'changes' holds hand-written lines for the 'How This Bill Changed' timeline on a bill page: per version code, 'what' (one plain sentence), 'added' and 'kept' (short labels). Write them only after reading that version's text. 'reviewed_votes' is a list of vote ids a person has taken off hold after reading the text voted on (see floorrecord/hold.py).",
   "pins": [
-    "2026-343",
-    "2026-345",
-    "2026-344"
+    "2026-379",
+    "2026-364",
+    "2026-366"
   ],
   "votes": {
     "2026-317": {
@@ -162,11 +162,39 @@
     },
     "2026-343": {
       "name": "Short-Term Government Funding Through March 19",
-      "plain": "The House voted 344 to 74 to pass a bill that keeps the government funded through March 19, 2027. It also funds Congress's own operations, military construction and the Department of Veterans Affairs for the 2027 budget year, and extends some health and transportation programs. It came up under a fast-track process that needs two-thirds support. As of December 10, the Senate had not voted on it."
+      "plain": "The House voted 344 to 74 to pass a bill that keeps the government funded through March 19, 2027. It also funds Congress's own operations, military construction and the Department of Veterans Affairs for the 2027 budget year, and extends some health and transportation programs. It came up under a fast-track process that needs two-thirds support. On December 11 the Senate voted 85 to 14 to end debate on it. The Senate agreed to the bill later that day, December 11, 82 to 14."
     },
     "s2026-300": {
       "name": "Senate Year-End Package: Vote To Move Ahead Fails",
       "plain": "The Senate voted 45 to 50 against moving ahead on H.R. 2913, a House bill on Ukraine. Senate leaders had picked that bill to carry a larger year-end package that included short-term government funding. Moving ahead needed 60 votes."
+    },
+    "s2026-303": {
+      "name": "Short-Term Government Funding: Senate Votes To End Debate",
+      "plain": "The Senate voted 85 to 14 to end debate on the House-passed bill that keeps the government funded through March 19, 2027. Ending debate needed 60 votes. The Senate agreed to the bill later that day, December 11, 82 to 14."
+    },
+    "s2026-305": {
+      "name": "Short-Term Government Funding: Senate Agrees, 82 To 14",
+      "plain": "The Senate voted 82 to 14 to agree to the House version of the bill that keeps the government funded through March 19, 2027. It was the last vote in Congress on the bill."
+    },
+    "2026-379": {
+      "name": "Epstein Files Bill: House Overrides The Veto, 415 To 5",
+      "plain": "The House voted 415 to 5 to pass the Epstein Files Transparency Act II again after the President vetoed it on December 16. An override takes two-thirds of the members voting, which was 280. The Senate voted 98 to 1 the same day, December 17, and the bill became Public Law 119-164 without the President's signature. The bill lets state attorneys general, Jeffrey Epstein's victims, and members of Congress sue the U.S. Attorney General in federal court over Epstein records that were withheld or blacked out. The House first passed it 419 to 4 on December 1."
+    },
+    "s2026-316": {
+      "name": "Epstein Files Bill: Senate Overrides The Veto, 98 To 1",
+      "plain": "The Senate voted 98 to 1 to pass the Epstein Files Transparency Act II again after the President vetoed it on December 16. An override takes two-thirds of the senators voting. The House had voted 415 to 5 earlier the same day, December 17, so the bill became Public Law 119-164 without the President's signature. The bill lets state attorneys general, Jeffrey Epstein's victims, and members of Congress sue the U.S. Attorney General in federal court over Epstein records that were withheld or blacked out. The Senate first passed it on December 2 without a recorded vote."
+    },
+    "s2026-317": {
+      "name": "Farm Bill Passes The Senate, 88 To 9",
+      "plain": "The Senate passed the Farm, Food, and National Security Act of 2026, 88 to 9. The bill renews the Department of Agriculture's programs through 2031, including farm support, conservation, food aid and crop insurance. The House passed it 376 to 43 on December 11."
+    },
+    "2026-366": {
+      "name": "Defense Bill Fails Under Fast-Track Rules, 205 To 216",
+      "plain": "The House voted on the yearly defense policy bill under fast-track rules, which need two-thirds to pass. It got 205 yes votes and 216 no votes. Votes to start regular debate on the bill had failed on December 10 (197 to 224) and December 15 (212 to 216)."
+    },
+    "2026-364": {
+      "name": "College Sports Bill Passes The House, 218 To 205",
+      "plain": "The House passed the Protect College Sports Act, 218 to 205, after adding changes to the version the Senate passed 77 to 22 on September 28. The bill sets national rules for college sports: athletes being paid for their name and image, a yearly cap on what schools can pay athletes, transfers, and five years to play. Because the House changed it, the Senate has to vote on the House version."
     }
   },
   "carried": {
@@ -198,8 +226,8 @@
       "short": "The bill has two parts. The first would bar members of Congress, their spouses, and their dependent children from buying stock or other securities of publicly traded companies. To sell, the member would have to file a public notice at least 7 and no more than 14 days ahead. Broad investment funds, small businesses, and trusts the family does not control are not covered. A violation would cost $2,000 or 10 percent of the trade's value, whichever is greater, plus any net gain. The second part would require a valid photo identification to vote in federal elections. A person voting in person without one could cast a provisional ballot, which would count only if, within 3 days, they show identification or sign a statement that they have a religious objection to being photographed. A person voting by mail would have to include a copy of a photo identification, or the last four digits of their Social Security number with a signed statement, or have the ballot notarized. The mail rule would not apply to military voters away from home or to some elderly and disabled voters covered by a federal accessibility law. Written from the bill as passed by the House on July 22, 2026."
     },
     "hr-185": {
-      "one_sentence": "As passed by the House, this bill would let state attorneys general, Jeffrey Epstein's victims, and members of Congress sue the U.S. Attorney General over Epstein records that were withheld or blacked out.",
-      "short": "This bill number first held the Responsible Legislating Act, a long, unrelated bill introduced on January 3, 2025. On December 1, 2026 the House replaced all of its text with the Epstein Files Transparency Act II and passed it, 419 to 4. The new text adds to the 2025 law that ordered the Justice Department to release its Epstein files. State attorneys general, district attorneys, and victims could sue the U.S. Attorney General in federal court over records that were withheld, blacked out, or delayed. A victim could ask for the full records about themselves, with other victims' details still protected. State officials could get full records, including classified ones under court-approved security, for their own investigations. Any member of Congress could ask for full access and should get it within 7 days, and could sue if refused. The Justice Department could not use legal privileges, such as attorney-client privilege, to hold records back, and each blacked-out passage would need its own written reason. Officials who hide, destroy, or falsify these records could be fined or imprisoned under existing federal laws. Written from the text as passed by the House."
+      "one_sentence": "This law lets state attorneys general, Jeffrey Epstein's victims, and members of Congress sue the U.S. Attorney General over Epstein records that were withheld or blacked out.",
+      "short": "This law adds to the 2025 law that ordered the Justice Department to release its Epstein files. State attorneys general, district attorneys, and victims can sue the U.S. Attorney General in federal court over records that were withheld, blacked out, or delayed. A victim can ask for the full records about themselves, with other victims' details still protected. State officials can get full records, including classified ones under court-approved security, for their own investigations. Any member of Congress can ask for full access and should get it within 7 days, and can sue if refused. The Justice Department cannot use legal privileges, such as attorney-client privilege, to hold records back, and each blacked-out passage needs its own written reason. Officials who hide, destroy, or falsify these records can be fined or imprisoned under existing federal laws. Written from the text as passed by the House on December 1, 2026, which is the text that became law. The bill number, H.R. 185, first held a different, unrelated bill."
     }
   },
   "reviewed": {
@@ -257,8 +285,66 @@
   },
   "reviewed_votes": [],
   "senate_pins": [
-    "s2026-300",
-    "s2026-298",
-    "s2026-299"
-  ]
+    "s2026-316",
+    "s2026-317",
+    "s2026-315"
+  ],
+  "stories": {
+    "hr-185": {
+      "headline": "Congress Overrules The President",
+      "status": "Became Law",
+      "tag": "Without A Signature",
+      "lead": "The President vetoed the Epstein Files Transparency Act II on December 16. The next day, the House and the Senate each passed it again by more than two-thirds. That made it law without his signature. It is the first veto Congress has overridden since this Congress began.",
+      "lead_votes": [
+        "2026-379",
+        "s2026-316"
+      ],
+      "steps": [
+        {
+          "when": "Dec. 1",
+          "what": "The House passes it, 419 to 4",
+          "vote": "2026-333"
+        },
+        {
+          "when": "Dec. 2",
+          "what": "The Senate passes it with no objection"
+        },
+        {
+          "when": "Dec. 4",
+          "what": "It goes to the President, who gets ten days"
+        },
+        {
+          "when": "Dec. 16",
+          "what": "The President vetoes it on the last day",
+          "major": true
+        },
+        {
+          "when": "Dec. 17",
+          "what": "The House overrides the veto, 415 to 5",
+          "vote": "2026-379",
+          "major": true
+        },
+        {
+          "when": "Dec. 17",
+          "what": "The Senate overrides the veto, 98 to 1",
+          "vote": "s2026-316",
+          "major": true
+        },
+        {
+          "when": "Dec. 17",
+          "what": "It becomes Public Law 119-164",
+          "major": true
+        }
+      ],
+      "source": "Sources: House roll calls 333 and 379, Senate roll call 316, and the official record of the bill at the Library of Congress.",
+      "no_notes": {
+        "E000246": "Voted yes on December 1",
+        "O000175": "Voted yes on December 1",
+        "H001077": "Also voted no on December 1",
+        "M001177": "Also voted no on December 1",
+        "R000609": "Also voted no on December 1",
+        "T000278": "The only senator to vote no"
+      }
+    }
+  }
 }

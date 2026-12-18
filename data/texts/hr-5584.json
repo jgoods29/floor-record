@@ -1,6 +1,12 @@
 {
- "checked": "2026-12-10",
- "compare": null,
+ "checked": "2026-12-16",
+ "compare": {
+  "earlier": "ih",
+  "from_earlier": 0.953,
+  "kept": 0.927,
+  "later": "eh",
+  "verdict": "similar"
+ },
  "review": false,
  "versions": [
   {
@@ -14,6 +20,18 @@
    ],
    "stage": "As introduced in the House",
    "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr5584ih/html/BILLS-119hr5584ih.htm"
+  },
+  {
+   "chars": 6344,
+   "code": "eh",
+   "full_text": true,
+   "parts": [],
+   "sections": 2,
+   "short_titles": [
+    "Literacy in Future Technologies Artificial Intelligence Act"
+   ],
+   "stage": "As passed by the House",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr5584eh/html/BILLS-119hr5584eh.htm"
   }
  ]
 }

@@ -1,6 +1,12 @@
 {
- "checked": "2026-12-09",
- "compare": null,
+ "checked": "2026-12-12",
+ "compare": {
+  "earlier": "ih",
+  "from_earlier": 0.77,
+  "kept": 0.65,
+  "later": "eh",
+  "verdict": "similar"
+ },
  "review": false,
  "versions": [
   {
@@ -14,6 +20,18 @@
    ],
    "stage": "As introduced in the House",
    "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr8409ih/html/BILLS-119hr8409ih.htm"
+  },
+  {
+   "chars": 1677,
+   "code": "eh",
+   "full_text": true,
+   "parts": [],
+   "sections": 2,
+   "short_titles": [
+    "Post-Disaster Protection Act"
+   ],
+   "stage": "As passed by the House",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr8409eh/html/BILLS-119hr8409eh.htm"
   }
  ]
 }

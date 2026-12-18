@@ -1,6 +1,12 @@
 {
- "checked": "2026-12-09",
- "compare": null,
+ "checked": "2026-12-12",
+ "compare": {
+  "earlier": "ih",
+  "from_earlier": 0.939,
+  "kept": 0.962,
+  "later": "eh",
+  "verdict": "similar"
+ },
  "review": false,
  "versions": [
   {
@@ -14,6 +20,18 @@
    ],
    "stage": "As introduced in the House",
    "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr8735ih/html/BILLS-119hr8735ih.htm"
+  },
+  {
+   "chars": 10590,
+   "code": "eh",
+   "full_text": true,
+   "parts": [],
+   "sections": 4,
+   "short_titles": [
+    "American Sovereignty and Monterey Historic Military Site Study Act"
+   ],
+   "stage": "As passed by the House",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr8735eh/html/BILLS-119hr8735eh.htm"
   }
  ]
 }

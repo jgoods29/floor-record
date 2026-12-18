@@ -1,0 +1,37 @@
+{
+ "checked": "2026-12-15",
+ "compare": {
+  "earlier": "is",
+  "from_earlier": 0.928,
+  "kept": 0.866,
+  "later": "es",
+  "verdict": "similar"
+ },
+ "review": false,
+ "versions": [
+  {
+   "chars": 3693,
+   "code": "is",
+   "full_text": true,
+   "parts": [],
+   "sections": 3,
+   "short_titles": [
+    "Civil Rights Cold Case Records Collection Reauthorization Act"
+   ],
+   "stage": "As introduced in the Senate",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119s1510is/html/BILLS-119s1510is.htm"
+  },
+  {
+   "chars": 3688,
+   "code": "es",
+   "full_text": true,
+   "parts": [],
+   "sections": 3,
+   "short_titles": [
+    "Civil Rights Cold Case Records Collection Reauthorization Act"
+   ],
+   "stage": "As passed by the Senate",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119s1510es/html/BILLS-119s1510es.htm"
+  }
+ ]
+}

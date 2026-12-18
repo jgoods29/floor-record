@@ -1,10 +1,10 @@
 {
- "checked": "2026-11-17",
+ "checked": "2026-12-17",
  "compare": {
-  "earlier": "ih",
-  "from_earlier": 0.462,
-  "kept": 0.628,
-  "later": "eh",
+  "earlier": "eh",
+  "from_earlier": 0.36,
+  "kept": 0.465,
+  "later": "eas",
   "verdict": "similar"
  },
  "review": false,
@@ -54,6 +54,45 @@
    ],
    "stage": "As passed by the House",
    "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr7613eh/html/BILLS-119hr7613eh.htm"
+  },
+  {
+   "chars": 212285,
+   "code": "eas",
+   "full_text": true,
+   "parts": [
+    [
+     "Title I",
+     "CIVIL AVIATION MATTERS",
+     ""
+    ],
+    [
+     "Subtitle A",
+     "Collision Prevention",
+     ""
+    ],
+    [
+     "Subtitle B",
+     "Safety Culture",
+     ""
+    ],
+    [
+     "Subtitle C",
+     "Air Traffic Organization Improvements",
+     ""
+    ],
+    [
+     "Title II",
+     "DEPARTMENT OF DEFENSE MATTERS",
+     ""
+    ]
+   ],
+   "sections": 37,
+   "short_titles": [
+    "Rotorcraft Operations Transparency and Oversight Reform Act"
+   ],
+   "stage": "As changed and passed by the Senate",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr7613eas/html/BILLS-119hr7613eas.htm",
+   "whole": true
   }
  ]
 }

@@ -1,0 +1,37 @@
+{
+ "checked": "2026-12-18",
+ "compare": {
+  "earlier": "is",
+  "from_earlier": 0.781,
+  "kept": 0.632,
+  "later": "es",
+  "verdict": "similar"
+ },
+ "review": false,
+ "versions": [
+  {
+   "chars": 7940,
+   "code": "is",
+   "full_text": true,
+   "parts": [],
+   "sections": 3,
+   "short_titles": [
+    "Safe Access to Cash Act of 2026"
+   ],
+   "stage": "As introduced in the Senate",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119s3798is/html/BILLS-119s3798is.htm"
+  },
+  {
+   "chars": 6654,
+   "code": "es",
+   "full_text": true,
+   "parts": [],
+   "sections": 2,
+   "short_titles": [
+    "Safe Access to Cash Act of 2026"
+   ],
+   "stage": "As passed by the Senate",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119s3798es/html/BILLS-119s3798es.htm"
+  }
+ ]
+}

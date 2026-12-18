@@ -3779,10 +3779,82 @@
   "plain": "The House voted 296 to 126 to pass the Stop Insider Trading Act, using a fast-track process that skips amendments and requires a two-thirds vote. Most Republicans and about two-fifths of Democrats voted yes.",
   "v": 2
  },
+ "2026-348": {
+  "model": "claude-haiku-5-5",
+  "name": "Student Athlete Name and Likeness Rights Bill Procedure",
+  "plain": "The House voted 212 to 211 to end debate on a rule for considering a bill that would protect student athletes' rights to their name, image, and likeness and promote fair competition in college sports. This was a procedural step, not the final vote on the bill itself.",
+  "v": 2
+ },
+ "2026-349": {
+  "model": "claude-haiku-5-5",
+  "name": "Debate Rules for College Athlete Pay Bill",
+  "plain": "The House voted on the rules for debating a bill to protect college athletes' name, image, and likeness rights and promote fair competition. The rules were rejected, 205 in favor to 220 against, so the House did not move ahead with that debate.",
+  "v": 2
+ },
  "2026-35": {
   "model": "claude-haiku-5-5",
   "name": "House Debate Rules for Three Measures",
   "plain": "The House voted 213 to 210 to approve the rules for debating three separate measures, including ones on pregnancy centers, pregnant students' rights, and a federal land withdrawal in Minnesota. This was a procedural step that sets debate time and allowed amendments, not a vote on the measures themselves.",
+  "v": 2
+ },
+ "2026-350": {
+  "model": "claude-haiku-5-5",
+  "name": "Rules for Defense and Intelligence Bills",
+  "plain": "The House voted 212 to 210 to end debate and move toward a final vote on procedures for two bills: one authorizing military and defense spending and military personnel levels for 2027, and one renewing a federal surveillance law. This was a procedural vote, not a vote on the bills themselves.",
+  "v": 2
+ },
+ "2026-351": {
+  "model": "claude-haiku-5-5",
+  "name": "Debate Rules for Defense and Surveillance Bills",
+  "plain": "The House voted on the rules for debating two measures: a yearly defense authorization bill and a bill to renew a foreign intelligence surveillance law. The rules failed, 197 to 224, so the debate rules were not approved. This was a procedural step, not a vote on the measures themselves.",
+  "v": 2
+ },
+ "2026-352": {
+  "model": "claude-haiku-5-5",
+  "name": "Procedural Vote on Farm Programs Bill",
+  "plain": "The House voted 409 to 8 to end debate and move to a final vote on a bill to reform and continue Department of Agriculture programs through fiscal year 2031. This vote was procedural, not the final vote on the bill itself.",
+  "v": 2
+ },
+ "2026-353": {
+  "model": "claude-haiku-5-5",
+  "name": "Debate Rules for Farm Bill",
+  "plain": "The House voted 404 to 17 to approve the rules for debating a bill that would reform and continue Department of Agriculture programs through fiscal year 2031. This was a procedural step that sets how the debate will run, not a vote on the bill itself.",
+  "v": 2
+ },
+ "2026-354": {
+  "model": "claude-haiku-5-5",
+  "name": "Directing Removal of U.S. Forces from Iran Hostilities",
+  "plain": "The House approved a resolution directing the President to remove U.S. armed forces from hostilities against Iran, unless Congress has authorized the action or a declaration of war exists. Forces needed to defend the U.S., an ally, or a partner from imminent attack are exempt. The vote was 213 in favor and 208 against.",
+  "v": 2
+ },
+ "2026-355": {
+  "model": "claude-haiku-5-5",
+  "name": "Farm Bill",
+  "plain": "The House passed the Farm, Food, and National Security Act of 2026, 376 to 43, a bill that renews and changes Department of Agriculture programs through 2031, including farm support, conservation, nutrition assistance, and rules for E15 fuel and beef labeling.",
+  "v": 2
+ },
+ "2026-356": {
+  "model": "claude-haiku-5-5",
+  "name": "Procedural Resolution on Senate Amendments to H.R. 2290",
+  "plain": "The House voted 358 to 6 to approve a resolution that accepts changes the Senate made to a bill and sends the revised version forward. The vote used a fast-track process requiring two-thirds of those voting.",
+  "v": 2
+ },
+ "2026-357": {
+  "model": "claude-haiku-5-5",
+  "name": "Tax Law Corrections and Clarifications Bill",
+  "plain": "The House passed a bill, 355 to 9, that makes technical fixes to recent tax and retirement rules, expands electronic tax filing, requires the IRS to post call wait times, and extends the time to bring fraud charges over certain pandemic unemployment programs to 10 years.",
+  "v": 2
+ },
+ "2026-358": {
+  "model": "claude-haiku-5-5",
+  "name": "Procedural Vote on Defense Authorization and Adams Commission Bills",
+  "plain": "The House voted 213 to 210 to end debate and move to a final vote on a rule that sets the terms for considering two bills. The rule covers a defense authorization bill and a Senate change to a bill reauthorizing the Adams Memorial Commission. This was not a vote on either bill itself.",
+  "v": 2
+ },
+ "2026-359": {
+  "model": "claude-haiku-5-5",
+  "name": "Debate Rules for Defense Authorization Bill",
+  "plain": "The House voted on the rules for debating a bill that would authorize military activities, military construction, and defense energy programs for fiscal year 2027, plus a Senate change to a bill reauthorizing the Adams Memorial Commission. The rules failed, 212 in favor and 216 opposed.",
   "v": 2
  },
  "2026-36": {
@@ -3791,16 +3863,142 @@
   "plain": "The House voted 209 to 213 on whether to send the bill back to committee, and the motion failed, so the bill moved toward a final vote. The bill would let states use Temporary Assistance for Needy Families funds for pregnancy centers that support protecting the life of the mother and unborn child and offer services such as counseling, pregnancy testing, diapers, and baby clothes.",
   "v": 2
  },
+ "2026-360": {
+  "model": "claude-haiku-5-5",
+  "name": "Rule Vote on College Athlete Pay Bill",
+  "plain": "The House voted 212 to 211 to end debate and move toward a final vote on a bill protecting college athletes' name, image, and likeness rights. This was a procedural vote, not a vote on the bill itself.",
+  "v": 2
+ },
+ "2026-361": {
+  "model": "claude-haiku-5-5",
+  "name": "Debate Rules for College Athlete Pay Bill",
+  "plain": "The House approved the rules for debating a bill on student athletes' name, image, and likeness rights and fair competition in college sports, by 213 to 211. The vote set debate time and allowed amendments; it did not vote on the bill itself.",
+  "v": 2
+ },
+ "2026-362": {
+  "model": "claude-haiku-5-5",
+  "name": "Criminal Background Checks for House Employees",
+  "plain": "The House voted on a resolution requiring background checks and foreign-ties disclosure for certain House employees, starting in 2028. It failed, 220 to 202, because it did not reach the two-thirds majority required under the fast-track process used.",
+  "v": 2
+ },
+ "2026-363": {
+  "model": "claude-haiku-5-5",
+  "name": "Motion to Send College Sports Bill Back to Committee",
+  "plain": "The House voted 208 to 209 on whether to send the Protect College Sports Act of 2026 back to committee, a step that could have delayed or changed it before a final vote. The motion failed, so the bill moved on toward a final vote. The bill would set rules for college athletes earning money from their name, image, and likeness, and allow some schools and conferences to jointly sell media rights.",
+  "v": 2
+ },
+ "2026-364": {
+  "model": "claude-haiku-5-5",
+  "name": "Protect College Sports Act of 2026",
+  "plain": "The House passed the bill 218 to 205. It sets rules for college athletes earning money from their name, image, and likeness, and lets schools and conferences jointly sell their sports TV rights, with limits on mergers between big conferences.",
+  "v": 2
+ },
+ "2026-365": {
+  "model": "claude-haiku-5-5",
+  "name": "Second Division Memorial Extension",
+  "plain": "The House voted to pass a bill extending through 2032 the authority to add commemorative engravings to the Second Division Memorial in Washington, D.C., honoring Second Infantry Division members who died in service. The bill passed 333 to 88 under a fast-track process requiring two-thirds support.",
+  "v": 2
+ },
+ "2026-366": {
+  "model": "claude-haiku-5-5",
+  "name": "National Defense Authorization Act for 2027",
+  "plain": "The House voted on whether to pass this defense bill under a fast-track process, which needed two-thirds of those voting. It failed, 205 in favor to 216 against. The bill would set defense policies and authorize military programs, purchases, and construction for fiscal year 2027.",
+  "v": 2
+ },
+ "2026-367": {
+  "model": "claude-haiku-5-5",
+  "name": "ROTOR Act (Aircraft Tracking and Safety)",
+  "plain": "The House voted 413 to 9 to accept the Senate's version of the ROTOR Act, which strengthens aircraft tracking and communication requirements for helicopters and expands federal aviation safety oversight. The measure now moves forward.",
+  "v": 2
+ },
+ "2026-368": {
+  "model": "claude-haiku-5-5",
+  "name": "Sam Graves Water Resources Development Act of 2026",
+  "plain": "The House passed a bill, 416 to 4, that authorizes or changes certain Army Corps of Engineers water projects, such as harbor, flood-control and dam-safety work, and reauthorizes some EPA drinking water and wastewater programs through 2030.",
+  "v": 2
+ },
+ "2026-369": {
+  "model": "claude-haiku-5-5",
+  "name": "Frederick Douglass Trafficking Victims Prevention and Protection Reauthorization Act",
+  "plain": "The House passed a bill, 376 to 44, to extend federal programs against human trafficking through 2030, including help for trafficking victims and rules on foreign aid to certain humanitarian groups.",
+  "v": 2
+ },
  "2026-37": {
   "model": "claude-haiku-5-5",
   "name": "Pregnancy Centers Funding Through Temporary Assistance Program",
   "plain": "The House voted 215 to 209 to pass a bill that would let states use Temporary Assistance for Needy Families funds for pregnancy centers. The centers would offer services such as counseling, pregnancy education, pregnancy tests, diapers, and baby clothes to mothers, fathers, and families.",
   "v": 2
  },
+ "2026-370": {
+  "model": "claude-haiku-5-5",
+  "name": "Unaccompanied Children Protection and Accountability Act",
+  "plain": "The House voted on whether to pass this bill under a fast-track process that required two-thirds support. It failed, 204 for and 213 against. The bill would change detention rules for children who are not U.S. citizens, speed up their return in some cases, and extend the time allowed to transfer unaccompanied children to health officials from 72 hours to 30 days.",
+  "v": 2
+ },
+ "2026-371": {
+  "model": "claude-haiku-5-5",
+  "name": "Fuel Freedom Act of 2026",
+  "plain": "The House voted on whether to pass the Fuel Freedom Act of 2026, which would remove the requirement that transportation fuel contain minimum amounts of renewable fuel such as corn ethanol. The bill failed, 117 in favor to 301 against, under a process that required two-thirds support.",
+  "v": 2
+ },
+ "2026-372": {
+  "model": "claude-haiku-5-5",
+  "name": "Constitutional Amendment Limiting Federal Voting to Citizens",
+  "plain": "The House voted on a proposed constitutional amendment that would make only U.S. citizens eligible to vote in federal elections for President, Vice President, and Congress. It received 250 yes votes and 173 no votes, which fell short of the two-thirds majority needed under the fast-track process, so the measure failed.",
+  "v": 2
+ },
+ "2026-373": {
+  "model": "claude-haiku-5-5",
+  "name": "National Park System Long-Term Lease Investment Act",
+  "plain": "The House voted on whether to accept the Senate's version of this bill, which would let the National Park Service extend long-term leases on park property without competitive bidding if certain conditions are met. The vote failed, 216 in favor to 208 against, falling short of the two-thirds required under this process.",
+  "v": 2
+ },
+ "2026-374": {
+  "model": "claude-haiku-5-5",
+  "name": "District of Columbia Youth Offender Definition Bill",
+  "plain": "The House voted on whether to pass a bill changing how 'youth offender' is defined in the District of Columbia, using a fast-track process that required two-thirds support. It failed, 217 for and 206 against.",
+  "v": 2
+ },
+ "2026-375": {
+  "model": "claude-haiku-5-5",
+  "name": "James T. Woods Act",
+  "plain": "The House voted 423 to 0 to pass the James T. Woods Act under a fast-track process that needs two-thirds approval. Members of both parties voted yes, and no members voted no.",
+  "v": 2
+ },
+ "2026-376": {
+  "model": "claude-haiku-5-5",
+  "name": "Resolution on Senate Amendment to H.R. 6703",
+  "plain": "The House approved, by 408 to 15, a resolution agreeing to changes the Senate made to H.R. 6703 and sending the amended measure onward. The vote used a fast-track process requiring two-thirds of those voting, and it passed with support from both parties.",
+  "v": 2
+ },
+ "2026-377": {
+  "model": "claude-haiku-5-5",
+  "name": "NASA Reauthorization Act of 2026",
+  "plain": "The House voted 413 to 10 to pass the NASA Reauthorization Act of 2026. The bill extends NASA's programs through 2027, including continued space station, moon, and Mars work and planning for the station's eventual retirement.",
+  "v": 2
+ },
+ "2026-378": {
+  "model": "claude-haiku-5-5",
+  "name": "Major Richard Star Take Care of America's Veterans Act",
+  "plain": "The House voted 372 to 51 to accept the Senate's version of this bill, which covers veterans' benefits, health care, counseling, VA staffing and facilities, and the Veterans Community Care Program.",
+  "v": 2
+ },
+ "2026-379": {
+  "model": "claude-haiku-5-5",
+  "name": "Epstein Files Transparency Act II Veto Override",
+  "plain": "The House voted 415 to 5 to override the President's veto of the Epstein Files Transparency Act II, which strengthens disclosure requirements for Jeffrey Epstein-related records and lets victims, state prosecutors, and Members of Congress sue the Justice Department for noncompliance.",
+  "v": 2
+ },
  "2026-38": {
   "model": "claude-haiku-5-5",
   "name": "Lifting Mining Protections in Minnesota's Boundary Waters Region",
   "plain": "The House voted 214 to 208 to pass the measure, which would end a 20-year ban on mineral and geothermal leasing across about 225,504 acres of national forest land in Cook, Lake, and Saint Louis Counties, Minnesota.",
+  "v": 2
+ },
+ "2026-380": {
+  "model": "claude-haiku-5-5",
+  "name": "Connected Vehicle Security Act",
+  "plain": "The House voted 405 to 7 to accept the Senate's version of the Connected Vehicle Security Act. The measure would ban cars, related software, and vehicle connectivity hardware linked to China, Russia, Iran, or North Korea from being imported or sold in the U.S.",
   "v": 2
  },
  "2026-39": {
@@ -6873,6 +7071,54 @@
   "model": "claude-haiku-5-5",
   "name": "Ukraine Support Act: vote to move ahead fails",
   "plain": "The Senate voted 45 to 50 on whether to end debate and begin work on the Ukraine Support Act, which would provide aid to Ukraine and some European countries and penalize Russia. The 60 votes needed were not reached, so the Senate stayed on debate and the bill was blocked for now.",
+  "v": 1
+ },
+ "s2026-302": {
+  "model": "claude-haiku-5-5",
+  "name": "Request for Information on Venezuela's Human Rights Practices",
+  "plain": "The Senate voted on whether to take a resolution asking for information on Venezuela's human rights practices out of committee so the full Senate could consider it. The motion was rejected, 46 in favor and 50 against, so the resolution stays in committee.",
+  "v": 1
+ },
+ "s2026-303": {
+  "model": "claude-haiku-5-5",
+  "name": "Ending debate on a funding and extensions bill",
+  "plain": "The Senate voted 85 to 14 to end debate and move ahead on a bill that provides full-year 2027 funding for the legislative branch, military construction and veterans affairs, and temporary funding for other agencies through March 19, 2027. The bill also bars organ transplant providers that receive federal funds from denying transplants based on disability.",
+  "v": 1
+ },
+ "s2026-304": {
+  "model": "claude-haiku-5-5",
+  "name": "Setting aside a budget rule for a funding and extensions bill",
+  "plain": "The Senate voted 70 to 25 to set aside a budget rule that a senator said the bill broke, so the bill could go ahead. The vote needed 60 votes, and it reached that number. The bill would provide full-year funding for the legislative branch, military construction and veterans affairs, and temporary funding for other agencies through March 19, 2027.",
+  "v": 1
+ },
+ "s2026-305": {
+  "model": "claude-haiku-5-5",
+  "name": "Funding bill for veterans, Congress, and military construction",
+  "plain": "The Senate voted 82 to 14 to agree to a motion on a bill that would provide full-year funding for the legislative branch, military construction, and veterans affairs. It would also keep other federal agencies funded at current levels through March 19, 2027, and bar organ transplant programs from denying access based on disability.",
+  "v": 1
+ },
+ "s2026-307": {
+  "model": "claude-haiku-5-5",
+  "name": "Senate vote to advance the farm bill",
+  "plain": "The Senate voted 83 to 6 to end debate and move ahead on the Farm, Food, and National Security Act of 2026, which covers farm programs, food aid, nutrition assistance, and fuel and beef labeling rules. The 60 votes needed were reached, but this was a step toward considering the bill, not its final passage.",
+  "v": 1
+ },
+ "s2026-315": {
+  "model": "claude-haiku-5-5",
+  "name": "Vote to advance the farm bill",
+  "plain": "The Senate voted 92 to 7 to end debate and move ahead on the Farm, Food, and National Security Act of 2026, a bill that covers farm programs, food aid, nutrition assistance, and fuel rules. The vote needed 60 votes, and it received 92.",
+  "v": 1
+ },
+ "s2026-316": {
+  "model": "claude-haiku-5-5",
+  "name": "Senate overrides veto of Epstein files disclosure bill",
+  "plain": "The Senate voted 98 to 1 to override the President's veto of the Epstein Files Transparency Act II, which would require the Justice Department to release Epstein-related records without withholding them under common legal privileges, require written reasons for each redaction, and allow victims, state prosecutors and members of Congress to sue to enforce the law.",
+  "v": 1
+ },
+ "s2026-317": {
+  "model": "claude-haiku-5-5",
+  "name": "Farm, Food, and National Security Act of 2026",
+  "plain": "The Senate passed the Farm, Food, and National Security Act of 2026 by 88 votes to 9. The bill reauthorizes farm and food programs through 2031, including changes to crop support, conservation, nutrition assistance, and rural development, and allows year-round sales of E15 fuel.",
   "v": 1
  },
  "s2026-35": {

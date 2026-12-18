@@ -1,32 +1,27 @@
 [
   {
-    "vote": "2026-343",
-    "label": "Short-Term Government Funding: How Each House Member Voted",
-    "until": "2026-12-17",
-    "short": "Shutdown Deadline"
+    "vote": "2026-379",
+    "label": "Congress Overrides The President's Veto Of The Epstein Files Bill: How Each House Member Voted",
+    "until": "2026-12-26",
+    "short": "Epstein Files: Congress Overrides Veto",
+    "href": "bills/hr-185/"
   },
   {
-    "vote": "2026-345",
-    "label": "Stock Trading Ban Fails In The House: How Each Member Voted",
-    "until": "2026-12-17",
-    "short": "Stock Trading Ban"
+    "vote": "s2026-317",
+    "label": "Farm Bill Passes The Senate: How Each Senator Voted",
+    "until": "2026-12-25",
+    "short": "Farm Bill"
   },
   {
-    "vote": "s2026-298",
-    "label": "Saudi Nuclear Agreement: The Senate Vote On Taking Up A Resolution Against It",
-    "until": "2026-12-16",
-    "short": "Saudi Nuclear Deal"
+    "vote": "2026-364",
+    "label": "College Sports Bill Passes The House: How Each Member Voted",
+    "until": "2026-12-23",
+    "short": "College Sports Bill"
   },
   {
-    "vote": "2026-344",
-    "label": "Motion To Table Impeachment Of President Trump: How Each House Member Voted",
-    "until": "2026-12-16",
-    "short": "Impeachment Vote"
-  },
-  {
-    "vote": "2026-333",
-    "label": "Epstein Files Transparency Act II: How Each House Member Voted",
-    "until": "2026-12-16",
-    "short": "Epstein Files"
+    "vote": "2026-366",
+    "label": "Defense Bill Fails A Third Time: How Each House Member Voted",
+    "until": "2026-12-23",
+    "short": "Defense Bill"
   }
 ]

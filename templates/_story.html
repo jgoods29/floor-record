@@ -1,0 +1,19 @@
+{# The lead of a bill page when the bill is a big story. Written by hand in editorial.json under "stories"; the counts come
+   from the roll calls it names. Looks like the card at the top of a vote page so every page reads the same way. #}
+{% if story %}<section class="nl-vcard nl-news st-card" aria-labelledby="st-h">
+<div class="nl-tagrow"><span class="pill nl-hot">In The News</span>{% if story.status %}<span class="pill">{{ story.status }}</span>{% endif %}{% if story.tag %}<span>{{ story.tag }}</span>{% endif %}</div>
+<h2 class="h1" id="st-h">{{ story.headline }}</h2>
+{% if story.lead %}<p class="lede">{{ story.lead }}</p>{% endif %}
+{% if story.scores %}<div class="st-scores">{% for s in story.scores %}
+<a class="st-score" href="{{ root }}{{ s.v.pre }}votes/{{ s.v.id }}/"><span class="label">{{ s.chamber }} · {{ s.v.date|nicedate }}</span>
+<span class="st-nums"><span><b class="big">{{ s.v.totals.yea }}</b><i>Yea</i></span><span><b class="big dim2">{{ s.v.totals.nay }}</b><i>Nay</i></span></span>
+<span class="small muted">{% if s.needed %}It needed {{ s.needed }}. {% endif %}See who voted how</span></a>{% endfor %}</div>{% endif %}
+{% if story.nays %}<div class="stack" style="gap:14px"><div class="nl-k">Who Voted No</div>
+<div class="nl-four">{% for n in story.nays %}
+<a class="nl-who" href="{{ root }}{{ n.pre }}members/{{ n.p.bioguide }}/"><span class="nl-av {{ n.p.party }}" aria-hidden="true">{{ n.p.initials }}</span><h3>{{ n.p.name }}</h3><p>{{ n.p.party_name }} · {{ n.p.seat }}</p><span class="nl-chip">Nay</span>{% if n.note %}<p class="small">{{ n.note }}</p>{% endif %}</a>{% endfor %}</div></div>{% endif %}
+<div class="nl-k">How It Happened</div>
+<ol class="st-steps">{% for s in story.steps %}
+<li{% if s.major %} class="on"{% endif %}><span class="st-when">{{ s.when }}</span><span class="st-what">{% if s.vote %}<a href="{{ root }}{{ "senate/" if s.vote.startswith("s") else "" }}votes/{{ s.vote }}/">{{ s.what }}</a>{% else %}{{ s.what }}{% endif %}</span></li>{% endfor %}
+</ol>
+{% if story.source %}<p class="nl-fine">{{ story.source }}</p>{% endif %}
+</section>{% endif %}

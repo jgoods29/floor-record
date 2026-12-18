@@ -1,0 +1,171 @@
+{
+ "checked": "2026-12-18",
+ "compare": {
+  "earlier": "ih",
+  "from_earlier": 0.999,
+  "kept": 0.998,
+  "later": "eh",
+  "verdict": "similar"
+ },
+ "review": false,
+ "versions": [
+  {
+   "chars": 747575,
+   "code": "ih",
+   "full_text": true,
+   "parts": [
+    [
+     "Title I",
+     "WATER RESOURCES DEVELOPMENT",
+     ""
+    ],
+    [
+     "Subtitle A",
+     "General Provisions",
+     ""
+    ],
+    [
+     "Subtitle B",
+     "Studies and Reports",
+     ""
+    ],
+    [
+     "Subtitle C",
+     "Deauthorizations and Modifications",
+     ""
+    ],
+    [
+     "Subtitle D",
+     "Water Resources Infrastructure",
+     ""
+    ],
+    [
+     "Subtitle E",
+     "Dam Safety",
+     ""
+    ],
+    [
+     "Title II",
+     "DRINKING WATER AND WASTEWATER INFRASTRUCTURE",
+     ""
+    ],
+    [
+     "Subtitle A",
+     "Clean Water Act Provisions",
+     ""
+    ],
+    [
+     "Subtitle B",
+     "Safe Drinking Water Act Provisions",
+     ""
+    ],
+    [
+     "Subtitle C",
+     "General Provisions",
+     ""
+    ],
+    [
+     "Subtitle D",
+     "Clean Water Geographic Programs",
+     ""
+    ],
+    [
+     "Title III",
+     "RECYCLING",
+     ""
+    ],
+    [
+     "Title IV",
+     "STRENGTHENING OVERSIGHT OF PUBLIC BUILDINGS",
+     ""
+    ]
+   ],
+   "sections": 243,
+   "short_titles": [
+    "Sam Graves Water Resources Development Act of 2026",
+    "Water Resources Development Act of 2026"
+   ],
+   "stage": "As introduced in the House",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11424ih/html/BILLS-119hr11424ih.htm"
+  },
+  {
+   "chars": 747225,
+   "code": "eh",
+   "full_text": true,
+   "parts": [
+    [
+     "Title I",
+     "WATER RESOURCES DEVELOPMENT",
+     ""
+    ],
+    [
+     "Subtitle A",
+     "General Provisions",
+     ""
+    ],
+    [
+     "Subtitle B",
+     "Studies and Reports",
+     ""
+    ],
+    [
+     "Subtitle C",
+     "Deauthorizations and Modifications",
+     ""
+    ],
+    [
+     "Subtitle D",
+     "Water Resources Infrastructure",
+     ""
+    ],
+    [
+     "Subtitle E",
+     "Dam Safety",
+     ""
+    ],
+    [
+     "Title II",
+     "DRINKING WATER AND WASTEWATER INFRASTRUCTURE",
+     ""
+    ],
+    [
+     "Subtitle A",
+     "Clean Water Act Provisions",
+     ""
+    ],
+    [
+     "Subtitle B",
+     "Safe Drinking Water Act Provisions",
+     ""
+    ],
+    [
+     "Subtitle C",
+     "General Provisions",
+     ""
+    ],
+    [
+     "Subtitle D",
+     "Clean Water Geographic Programs",
+     ""
+    ],
+    [
+     "Title III",
+     "RECYCLING",
+     ""
+    ],
+    [
+     "Title IV",
+     "STRENGTHENING OVERSIGHT OF PUBLIC BUILDINGS",
+     ""
+    ]
+   ],
+   "sections": 243,
+   "short_titles": [
+    "Sam Graves Water Resources Development Act of 2026",
+    "Water Resources Development Act of 2026"
+   ],
+   "stage": "As passed by the House",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11424eh/html/BILLS-119hr11424eh.htm"
+  }
+ ]
+}

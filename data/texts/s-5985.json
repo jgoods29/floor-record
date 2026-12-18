@@ -1,0 +1,33 @@
+{
+ "checked": "2026-12-17",
+ "compare": null,
+ "review": false,
+ "versions": [
+  {
+   "chars": 61989,
+   "code": "es",
+   "full_text": true,
+   "parts": [
+    [
+     "Title I",
+     "EXTENSION",
+     ""
+    ],
+    [
+     "Title II",
+     "MODIFICATIONS OF PROGRAMS AND AUTHORITIES",
+     ""
+    ],
+    [
+     "Title III",
+     "ADMINISTRATIVE MATTERS",
+     ""
+    ]
+   ],
+   "sections": 26,
+   "short_titles": [],
+   "stage": "As passed by the Senate",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5985es/html/BILLS-119s5985es.htm"
+  }
+ ]
+}

@@ -1,10 +1,10 @@
 {
- "checked": "2026-12-03",
+ "checked": "2026-12-12",
  "compare": {
-  "earlier": "is",
-  "from_earlier": 0.955,
-  "kept": 0.917,
-  "later": "es",
+  "earlier": "es",
+  "from_earlier": 0.866,
+  "kept": 0.911,
+  "later": "eah",
   "verdict": "similar"
  },
  "review": false,
@@ -32,6 +32,19 @@
    ],
    "stage": "As passed by the Senate",
    "url": "https://www.govinfo.gov/content/pkg/BILLS-119s432es/html/BILLS-119s432es.htm"
+  },
+  {
+   "chars": 6594,
+   "code": "eah",
+   "full_text": true,
+   "parts": [],
+   "sections": 3,
+   "short_titles": [
+    "Fort Ontario Holocaust Refugee Shelter National Historical Park Establishment Act"
+   ],
+   "stage": "As changed and passed by the House",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119s432eah/html/BILLS-119s432eah.htm",
+   "whole": true
   }
  ]
 }

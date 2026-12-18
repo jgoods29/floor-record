@@ -1,0 +1,139 @@
+{
+ "checked": "2026-12-18",
+ "compare": {
+  "earlier": "ih",
+  "from_earlier": 0.204,
+  "kept": 0.412,
+  "later": "eh",
+  "verdict": "replaced"
+ },
+ "review": true,
+ "versions": [
+  {
+   "chars": 168802,
+   "code": "ih",
+   "full_text": true,
+   "parts": [
+    [
+     "Title I",
+     "AUTHORIZATION OF APPROPRIATIONS",
+     ""
+    ],
+    [
+     "Title II",
+     "EXPLORATION",
+     ""
+    ],
+    [
+     "Title III",
+     "SPACE OPERATIONS",
+     ""
+    ],
+    [
+     "Subtitle A",
+     "Policy",
+     ""
+    ],
+    [
+     "Subtitle B",
+     "International Space Station",
+     ""
+    ],
+    [
+     "Subtitle C",
+     "Future Activities and Other Provisions",
+     ""
+    ],
+    [
+     "Title IV",
+     "SPACE TECHNOLOGY",
+     ""
+    ],
+    [
+     "Title V",
+     "AERONAUTICS",
+     ""
+    ],
+    [
+     "Title VI",
+     "SCIENCE",
+     ""
+    ],
+    [
+     "Title VII",
+     "STEM EDUCATION",
+     ""
+    ],
+    [
+     "Title VIII",
+     "POLICY OF NASA",
+     ""
+    ]
+   ],
+   "sections": 71,
+   "short_titles": [
+    "NASA Reauthorization Act of 2026"
+   ],
+   "stage": "As introduced in the House",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr7273ih/html/BILLS-119hr7273ih.htm"
+  },
+  {
+   "chars": 358302,
+   "code": "eh",
+   "full_text": true,
+   "parts": [
+    [
+     "Title I",
+     "AUTHORIZATION OF APPROPRIATIONS",
+     ""
+    ],
+    [
+     "Title II",
+     "EXPLORATION",
+     ""
+    ],
+    [
+     "Title III",
+     "SPACE OPERATIONS",
+     ""
+    ],
+    [
+     "Title IV",
+     "SPACE TECHNOLOGY",
+     ""
+    ],
+    [
+     "Title V",
+     "AERONAUTICS",
+     ""
+    ],
+    [
+     "Title VI",
+     "SCIENCE",
+     ""
+    ],
+    [
+     "Title VII",
+     "GENERAL",
+     ""
+    ],
+    [
+     "Subtitle A",
+     "STEM",
+     ""
+    ],
+    [
+     "Subtitle B",
+     "Policy",
+     ""
+    ]
+   ],
+   "sections": 125,
+   "short_titles": [
+    "NASA Authorization Act of 2026"
+   ],
+   "stage": "As passed by the House",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr7273eh/html/BILLS-119hr7273eh.htm"
+  }
+ ]
+}

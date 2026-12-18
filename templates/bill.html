@@ -16,7 +16,8 @@
 {% if b.title != b.name %}<p class="fine" style="font-size:14px;max-width:760px">Official title: {{ b.title }}</p>{% endif %}
 </div>
 
-{% include "_changes.html" %}
+{% include "_story.html" %}
+{% if not story %}{% include "_changes.html" %}{% endif %}
 <div class="row" style="align-items:flex-start;gap:32px">
 <div class="stack" style="flex:999 1 560px;min-width:0">
 {% if note %}<section class="card stack" style="gap:12px"><h2 class="label">Good to know</h2><p style="max-width:680px">{{ note }}</p></section>{% endif %}
@@ -61,5 +62,6 @@
 <span><a href="{{ b.congress_url }}">Official record on Congress.gov</a></span></div>
 </aside>
 </div>
+{% if story and b.changes %}<details class="bt-fold"><summary>How the text of the bill changed along the way</summary>{% include "_changes.html" %}</details>{% endif %}
 </div>
 {% endblock %}

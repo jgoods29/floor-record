@@ -1,6 +1,12 @@
 {
- "checked": "2026-12-10",
- "compare": null,
+ "checked": "2026-12-16",
+ "compare": {
+  "earlier": "ih",
+  "from_earlier": 0.977,
+  "kept": 0.965,
+  "later": "eh",
+  "verdict": "similar"
+ },
  "review": false,
  "versions": [
   {
@@ -14,6 +20,18 @@
    ],
    "stage": "As introduced in the House",
    "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2805ih/html/BILLS-119hr2805ih.htm"
+  },
+  {
+   "chars": 14388,
+   "code": "eh",
+   "full_text": true,
+   "parts": [],
+   "sections": 6,
+   "short_titles": [
+    "Proper Leadership to Align Networks for Broadband Act"
+   ],
+   "stage": "As passed by the House",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2805eh/html/BILLS-119hr2805eh.htm"
   }
  ]
 }

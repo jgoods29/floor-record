@@ -1,0 +1,37 @@
+{
+ "checked": "2026-12-11",
+ "compare": {
+  "earlier": "is",
+  "from_earlier": 0.955,
+  "kept": 0.921,
+  "later": "es",
+  "verdict": "similar"
+ },
+ "review": false,
+ "versions": [
+  {
+   "chars": 6261,
+   "code": "is",
+   "full_text": true,
+   "parts": [],
+   "sections": 2,
+   "short_titles": [
+    "Bring Animals Relief and Kibble Act of 2025"
+   ],
+   "stage": "As introduced in the Senate",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119s1939is/html/BILLS-119s1939is.htm"
+  },
+  {
+   "chars": 6313,
+   "code": "es",
+   "full_text": true,
+   "parts": [],
+   "sections": 2,
+   "short_titles": [
+    "Bring Animals Relief and Kibble Act of 2025"
+   ],
+   "stage": "As passed by the Senate",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119s1939es/html/BILLS-119s1939es.htm"
+  }
+ ]
+}

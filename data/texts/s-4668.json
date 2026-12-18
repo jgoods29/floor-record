@@ -1,5 +1,5 @@
 {
- "checked": "2026-11-17",
+ "checked": "2026-12-17",
  "compare": {
   "earlier": "is",
   "from_earlier": 0.561,
@@ -60,6 +60,25 @@
    ],
    "stage": "As passed by the Senate",
    "url": "https://www.govinfo.gov/content/pkg/BILLS-119s4668es/html/BILLS-119s4668es.htm"
+  },
+  {
+   "chars": 71143,
+   "code": "eah",
+   "full_text": true,
+   "parts": [
+    [
+     "Title IV",
+     "IGNITE HBCU EXCELLENCE",
+     ""
+    ]
+   ],
+   "sections": 13,
+   "short_titles": [
+    "Institutional Grants for New Infrastructure, Technology, and Education for HBCU Excellence Act"
+   ],
+   "stage": "As changed and passed by the House",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119s4668eah/html/BILLS-119s4668eah.htm",
+   "whole": false
   }
  ]
 }
