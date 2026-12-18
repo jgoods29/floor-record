@@ -7115,6 +7115,12 @@
   "plain": "The Senate voted 98 to 1 to override the President's veto of the Epstein Files Transparency Act II, which would require the Justice Department to release Epstein-related records without withholding them under common legal privileges, require written reasons for each redaction, and allow victims, state prosecutors and members of Congress to sue to enforce the law.",
   "v": 1
  },
+ "s2026-317": {
+  "model": "claude-haiku-5-5",
+  "name": "Farm, Food, and National Security Act of 2026",
+  "plain": "The Senate passed the Farm, Food, and National Security Act of 2026 by 88 votes to 9. The bill reauthorizes farm and food programs through 2031, including changes to crop support, conservation, nutrition assistance, and rural development, and allows year-round sales of E15 fuel.",
+  "v": 1
+ },
  "s2026-35": {
   "model": "claude-haiku-5-5",
   "name": "Senate vote on IRS corporate minimum tax rule for partnerships",

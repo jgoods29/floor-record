@@ -2327,10 +2327,10 @@
   "short": "The measure would require employees in Members' offices and in House committee offices to undergo a criminal background check conducted by the Capitol Police within 90 days of starting work. Covered employees would also have to report to the Clerk of the House certain foreign ties, such as acting as an agent of a foreign government or political party, receiving payments from or holding contracts with foreign governments, or being a citizen or national of another country. Results would be shared only with the head of the employing office and kept confidential, except to obtain legal advice. The requirements would take effect January 1, 2028."
  },
  "hres-1698": {
-  "basis": "title",
+  "basis": "summary",
   "model": "claude-haiku-5-5",
-  "one_sentence": "This House resolution sets the rules for floor debate on S. 4668, a bill about college athletes' name, image, and likeness rights and fair competition in intercollegiate sports.",
-  "short": "The measure is a procedural resolution that provides for the House to consider S. 4668, a bill to protect the name, image, and likeness rights of student athletes and to promote fair competition in intercollegiate athletics. The official title does not describe the bill's specific provisions, and no official summary is available in the material provided. Based on this material, the details of what S. 4668 would require cannot be determined."
+  "one_sentence": "This House resolution sets the terms for floor debate on a bill, S. 4668, concerning student athletes' name, image, and likeness rights in college sports.",
+  "short": "The measure is a resolution that provides for the House to consider S. 4668, a bill about protecting the name, image, and likeness rights of student athletes and promoting fair competition in intercollegiate athletics. The official material describes only this procedural step and does not set out the bill's specific provisions. For details of what S. 4668 would actually do, its full text would need to be consulted."
  },
  "hres-1699": {
   "basis": "title",
