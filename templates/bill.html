@@ -5,24 +5,19 @@
 <div class="wrap page">
 <div class="stack">
 <div class="eyebrow"><a href="{{ root }}{{ c }}bills/" style="text-decoration:none;color:inherit">Bills</a><span aria-hidden="true">·</span><span>{{ b.kind_name }}</span></div>
-<h1 class="h1" style="font-size:clamp(30px,4.4vw,52px)">{{ b.name }}</h1>
-<button type="button" class="btn sm follow" data-follow="fr-bills" data-id="{{ b.slug }}" data-what="bill" style="align-self:flex-start">Follow this bill</button>
-<div class="tags"><span class="tag split">{{ b.label }}</span>{% if b.topic %}<span class="tag proc">{{ b.topic }}</span>{% endif %}</div>
 {% if b.coming %}<div class="card comingbox"><span class="label purple">Coming Up For A Vote</span>
 <span class="h3">On The House Schedule {{ (b.coming.when or "soon")|title }}</span>
 <span>{{ b.coming.how }}{% if b.coming.note %}: {{ b.coming.note }}{% endif %}</span>
 <span class="small muted">A vote that has not happened yet is the one you can still change. The box at the bottom of this page shows how to reach your representative.{% if b.coming.doc %} <a href="{{ b.coming.doc }}" rel="noopener">Read the bill text</a>.{% endif %}</span></div>
-{% endif %}<div class="trackbox"><span class="label">Where it stands</span>{{ m.track(b.track) }}<span class="track-text">{{ b.track.text }} <a class="small" href="{{ root }}{{ c }}start/#s3">How a bill becomes a law</a></span></div>
-{% if b.title != b.name %}<p class="fine" style="font-size:14px;max-width:760px">Official title: {{ b.title }}</p>{% endif %}
+{% endif %}{% include "_lead.html" %}
 </div>
 
-{% include "_story.html" %}
-{% if not story %}{% include "_changes.html" %}{% endif %}
+
 <div class="row" style="align-items:flex-start;gap:32px">
 <div class="stack" style="flex:999 1 560px;min-width:0">
 {% if note %}<section class="card stack" style="gap:12px"><h2 class="label">Good to know</h2><p style="max-width:680px">{{ note }}</p></section>{% endif %}
 {% if ai %}
-<section class="card tint stack" style="gap:12px"><h2 class="label">In one sentence{% if ai.basis != 'person' %} · AI-written{% endif %}</h2><p style="font-size:20px;line-height:1.4;font-weight:500">{{ ai.one_sentence }}</p></section>
+{% if story %}<section class="card tint stack" style="gap:12px"><h2 class="label">In one sentence{% if ai.basis != 'person' %} · AI-written{% endif %}</h2><p style="font-size:20px;line-height:1.4;font-weight:500">{{ ai.one_sentence }}</p></section>{% endif %}
 <section class="card stack" style="gap:12px"><h2 class="h3">The short version{% if ai.basis != 'person' %} <span class="tag proc" style="vertical-align:middle">AI-written</span>{% endif %}</h2><p style="max-width:680px">{{ ai.short }}</p>
 <p class="small muted">{% if ai.basis == 'person' %}Written from the text of the bill and checked by a person.{% else %}{% if ai.basis == 'title' %}Drafted by AI from the bill's official title only, because the Library of Congress has not published a summary yet. It can contain mistakes, and it will be redone when the official summary appears.{% else %}Drafted by AI from the official title and the Congressional Research Service summary, then shown as-is. It can contain mistakes. The official summary is below so you can compare.{% endif %}{% endif %}{% if unchecked %} This bill's text changed a lot between versions, and this summary has not been checked against the latest text yet.{% endif %}</p></section>
 {% endif %}
@@ -62,6 +57,6 @@
 <span><a href="{{ b.congress_url }}">Official record on Congress.gov</a></span></div>
 </aside>
 </div>
-{% if story and b.changes %}<details class="bt-fold"><summary>How the text of the bill changed along the way</summary>{% include "_changes.html" %}</details>{% endif %}
+{% if b.changes %}{% if story %}<details class="bt-fold"><summary>How the text of the bill changed along the way</summary>{% include "_changes.html" %}</details>{% else %}{% include "_changes.html" %}{% endif %}{% endif %}
 </div>
 {% endblock %}

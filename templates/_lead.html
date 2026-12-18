@@ -1,0 +1,25 @@
+{# What every bill page opens with (test site, December 2026): the same card as the top of a vote page. What happened, the
+   counts, then where it stands. A bill with a hand-written story (editorial.json, "stories") gets its headline, who voted
+   no and a short timeline in the same card. Background, such as how the text changed, comes after the summary. #}
+{% set sc = story.scores if story and story.scores else b.lead.scores %}
+<section class="nl-vcard st-card{% if story %} nl-news{% endif %}" aria-labelledby="lead-h">
+<div class="nl-tagrow">{% if story %}<span class="pill nl-hot">In The News</span>{% endif %}{% if (story and story.status) or b.lead.status %}<span class="pill">{{ story.status if story and story.status else b.lead.status }}</span>{% endif %}<span>{{ b.label }}{% if b.topic %} · {{ b.topic }}{% endif %}</span>
+<button type="button" class="btn sm follow" data-follow="fr-bills" data-id="{{ b.slug }}" data-what="bill" style="margin-left:auto">Follow this bill</button></div>
+<h1 class="h1" id="lead-h">{{ story.headline if story else b.name }}</h1>
+{% if story %}<p class="st-sub">{{ b.name }}</p>{% endif %}
+{% if story and story.lead %}<p class="lede">{{ story.lead }}</p>{% elif ai %}<p class="lede">{{ ai.one_sentence }}{% if ai.basis != 'person' %} <span class="tag proc" style="vertical-align:middle">AI-written</span>{% endif %}</p>{% endif %}
+{% if sc %}<div class="st-scores">{% for s in sc %}
+<a class="st-score" href="{{ root }}{{ s.v.pre }}votes/{{ s.v.id }}/"><span class="label">{{ s.chamber }} · {{ s.v.date|nicedate }} · {{ s.v.info.outcome }}</span>
+<span class="st-nums"><span><b class="big">{{ s.v.totals.yea }}</b><i>Yea</i></span><span><b class="big dim2">{{ s.v.totals.nay }}</b><i>Nay</i></span></span>
+<span class="small muted">{% if s.needed %}It needed {{ s.needed }}. {% endif %}See who voted how</span></a>{% endfor %}</div>{% endif %}
+{% if story and story.nays %}<div class="stack" style="gap:14px"><div class="nl-k">Who Voted No</div>
+<div class="nl-four">{% for n in story.nays %}
+<a class="nl-who" href="{{ root }}{{ n.pre }}members/{{ n.p.bioguide }}/"><span class="nl-av {{ n.p.party }}" aria-hidden="true">{{ n.p.initials }}</span><h3>{{ n.p.name }}</h3><p>{{ n.p.party_name }} · {{ n.p.seat }}</p><span class="nl-chip">Nay</span>{% if n.note %}<p class="small">{{ n.note }}</p>{% endif %}</a>{% endfor %}</div></div>{% endif %}
+{% if story and story.steps %}<div class="nl-k">How It Happened</div>
+<ol class="st-steps">{% for s in story.steps %}
+<li{% if s.major %} class="on"{% endif %}><span class="st-when">{{ s.when }}</span><span class="st-what">{% if s.vote %}<a href="{{ root }}{{ "senate/" if s.vote.startswith("s") else "" }}votes/{{ s.vote }}/">{{ s.what }}</a>{% else %}{{ s.what }}{% endif %}</span></li>{% endfor %}
+</ol>{% endif %}
+<div class="trackbox" style="margin:0"><span class="label">Where it stands</span>{{ m.track(b.track) }}<span class="track-text">{{ b.track.text }} <a class="small" href="{{ root }}{{ c }}start/#s3">How a bill becomes a law</a></span></div>
+{% if story and story.source %}<p class="nl-fine">{{ story.source }}</p>{% endif %}
+{% if b.title != b.name %}<p class="nl-fine">Official title: {{ b.title }}</p>{% endif %}
+</section>

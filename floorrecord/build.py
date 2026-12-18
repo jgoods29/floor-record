@@ -149,6 +149,29 @@ def bill_status(action):
     return "Introduced", False
 
 
+def bill_lead(m):
+    """What a bill page opens with: one short status label and the newest final vote in each chamber, so the page
+    leads the way a vote page does. Worked out from the votes on file and the tracker; nothing here is written by hand."""
+    text = (m.get("track") or {}).get("text", "")
+    status = ("Became Law" if text.startswith("Became law") else "Vetoed" if "vetoed" in text.lower()
+              else "Waiting On The President" if text.startswith("Passed both chambers")
+              else "Back To The Senate" if text.startswith("The House passed a changed version")
+              else "Back To The House" if text.startswith("The Senate passed a changed version")
+              else "Did Not Pass" if "did not get enough votes" in text
+              else "Passed The House" if text.startswith("Passed the House") else "Passed The Senate" if text.startswith("Passed the Senate")
+              else "Passed" if text.startswith("Passed") else "In Committee" if text.startswith("With a committee")
+              else "Waiting On A Vote" if text.startswith("Waiting on a vote") else "")
+    final = ("passage", "pass", "suspend_pass", "veto_override")
+    scores = []
+    for label, pool in (("The House", m.get("votes") or []), ("The Senate", m.get("svotes") or [])):
+        v = next((v for v in pool if v["info"]["kind"] in final), None)
+        if v:
+            cast = v["totals"]["yea"] + v["totals"]["nay"]
+            scores.append({"v": v, "chamber": label, "needed": -(-cast * 2 // 3) if v["info"].get("two_thirds") else None})
+    scores.sort(key=lambda s: (s["v"]["date"], s["v"]["roll"]))
+    return {"status": status, "scores": scores}
+
+
 PASS_Q = re.compile(r"on passage|suspend the rules and (pass|agree)|agreeing to the (concurrent |joint )?resolution|concur", re.I)
 
 
@@ -725,6 +748,7 @@ def main():
         m["kind_name"], m["kind_note"] = KIND_NAMES[m["kind"]]
         m["track"] = bill_track(m["kind"], m["rec"], m["votes"], scheduled=scheduled, svotes=m["svotes"], changed=m["slug"] in (editorial.get("carried") or {}))
         m["changes"] = bill_changes(m, editorial)
+        m["lead"] = bill_lead(m)
         # ---- what the Bills page can be filtered by: where it stands, who introduced it, where it started
         steps = m["track"]["steps"]
         now = next((st["label"] for st in steps if st["state"] == "now"), "")
