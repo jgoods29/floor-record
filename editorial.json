@@ -1,9 +1,9 @@
 {
   "_about": "Wording a person has approved. 'pins' puts votes at the top of the home page for 90 days. 'votes' sets the name, outcome and one-line explanation for a vote, and always wins over AI or automatic wording. 'carried' marks a bill the Senate is using to carry a different, larger package: Senate vote pages on or after 'since' show the note in place of the summary of the original bill, and the bill page shows the note at the top. 'bills' holds a one-sentence and a short summary a person wrote from the bill's text; it replaces the AI summary. 'reviewed' lists bills whose text changed a lot and whose summary a person has checked against the latest text, with the date and what was checked. A 'carried' entry may also hold 'upcoming': one line shown in the Week Ahead email when the House schedules a vote on the Senate's version. 'changes' holds hand-written lines for the 'How This Bill Changed' timeline on a bill page: per version code, 'what' (one plain sentence), 'added' and 'kept' (short labels). Write them only after reading that version's text. 'reviewed_votes' is a list of vote ids a person has taken off hold after reading the text voted on (see floorrecord/hold.py).",
   "pins": [
+    "2026-379",
     "2026-364",
-    "2026-359",
-    "2026-355"
+    "2026-366"
   ],
   "votes": {
     "2026-317": {
@@ -175,6 +175,26 @@
     "s2026-305": {
       "name": "Short-Term Government Funding: Senate Agrees, 82 To 14",
       "plain": "The Senate voted 82 to 14 to agree to the House version of the bill that keeps the government funded through March 19, 2027. It was the last vote in Congress on the bill."
+    },
+    "2026-379": {
+      "name": "Epstein Files Bill: House Overrides The Veto, 415 To 5",
+      "plain": "The House voted 415 to 5 to pass the Epstein Files Transparency Act II again after the President vetoed it on December 16. An override takes two-thirds of the members voting, which was 280. The Senate voted 98 to 1 the same day, December 17, and the bill became Public Law 119-164 without the President's signature. The bill lets state attorneys general, Jeffrey Epstein's victims, and members of Congress sue the U.S. Attorney General in federal court over Epstein records that were withheld or blacked out. The House first passed it 419 to 4 on December 1."
+    },
+    "s2026-316": {
+      "name": "Epstein Files Bill: Senate Overrides The Veto, 98 To 1",
+      "plain": "The Senate voted 98 to 1 to pass the Epstein Files Transparency Act II again after the President vetoed it on December 16. An override takes two-thirds of the senators voting. The House had voted 415 to 5 earlier the same day, December 17, so the bill became Public Law 119-164 without the President's signature. The bill lets state attorneys general, Jeffrey Epstein's victims, and members of Congress sue the U.S. Attorney General in federal court over Epstein records that were withheld or blacked out. The Senate first passed it on December 2 without a recorded vote."
+    },
+    "s2026-317": {
+      "name": "Farm Bill Passes The Senate, 88 To 9",
+      "plain": "The Senate passed the Farm, Food, and National Security Act of 2026, 88 to 9. The bill renews the Department of Agriculture's programs through 2031, including farm support, conservation, food aid and crop insurance. The House passed it 376 to 43 on December 11."
+    },
+    "2026-366": {
+      "name": "Defense Bill Fails Under Fast-Track Rules, 205 To 216",
+      "plain": "The House voted on the yearly defense policy bill under fast-track rules, which need two-thirds to pass. It got 205 yes votes and 216 no votes. Votes to start regular debate on the bill had failed on December 10 (197 to 224) and December 15 (212 to 216)."
+    },
+    "2026-364": {
+      "name": "College Sports Bill Passes The House, 218 To 205",
+      "plain": "The House passed the Protect College Sports Act, 218 to 205, after adding changes to the version the Senate passed 77 to 22 on September 28. The bill sets national rules for college sports: athletes being paid for their name and image, a yearly cap on what schools can pay athletes, transfers, and five years to play. Because the House changed it, the Senate has to vote on the House version."
     }
   },
   "carried": {
@@ -265,8 +285,59 @@
   },
   "reviewed_votes": [],
   "senate_pins": [
-    "s2026-307",
-    "s2026-305",
-    "s2026-308"
-  ]
+    "s2026-316",
+    "s2026-317",
+    "s2026-315"
+  ],
+  "stories": {
+    "hr-185": {
+      "kicker": "The Whole Story",
+      "headline": "Congress Overrules The President",
+      "intro": "Seven steps in seventeen days. Each one is a recorded vote or a dated entry in the official record.",
+      "steps": [
+        {
+          "when": "December 1, 2026",
+          "what": "The House Passes It, 419 To 4",
+          "detail": "The bill adds to the 2025 law that ordered the Justice Department to release its Epstein files. It lets state attorneys general, victims and members of Congress sue over records that were withheld or blacked out.",
+          "vote": "2026-333"
+        },
+        {
+          "when": "December 2, 2026",
+          "what": "The Senate Passes It With No Objection",
+          "detail": "No senator objected, so there was no recorded vote."
+        },
+        {
+          "when": "December 4, 2026",
+          "what": "It Goes To The President",
+          "detail": "The President gets ten days, not counting Sundays, to sign a bill or send it back. The tenth day was December 16."
+        },
+        {
+          "when": "December 16, 2026",
+          "what": "The President Vetoes It",
+          "detail": "A veto sends the bill back to Congress. It becomes law anyway if two-thirds of the House and two-thirds of the Senate vote for it again.",
+          "major": true
+        },
+        {
+          "when": "December 17, 2026",
+          "what": "The House Overrides The Veto, 415 To 5",
+          "detail": "It needed 280, which is two-thirds of the members voting.",
+          "vote": "2026-379",
+          "major": true
+        },
+        {
+          "when": "December 17, 2026",
+          "what": "The Senate Overrides The Veto, 98 To 1",
+          "detail": "It needed two-thirds of the senators voting.",
+          "vote": "s2026-316",
+          "major": true
+        },
+        {
+          "when": "December 17, 2026",
+          "what": "It Becomes Law Without A Signature",
+          "detail": "It is Public Law 119-164. This is the first veto Congress has overridden since this Congress began in January 2025. The House tried twice before, on January 8, 2026, and fell short both times."
+        }
+      ],
+      "source": "Sources: House roll calls 333 and 379, Senate roll call 316, and the bill's official record at the Library of Congress."
+    }
+  }
 }

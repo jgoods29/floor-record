@@ -197,3 +197,11 @@ From the daily accuracy check. The owner approved the first two; the rest wait o
 
 ## Parked: Veto Override Stat Sheet (2026-12-17)
 - `social/veto_override_2026_12_17.py`: eight slides in the research-packet style (one note, one board; scope in the board title; featured row bold; "Inside The Box"; game log; all-time leaderboard). The owner: "this is cool but not what is needed for today". Parked, not posted. Good follow-up once the Senate has voted. The `board()` helper there is reusable.
+
+## Home Page, Story Pages And Tracker Fixes (2026-12-18)
+- Trending: one Epstein label, "Epstein Files: Congress Overrides Veto", first, opening the bill page (an entry in `data/in_the_news.json` can now carry its own `href`). Then Farm Bill, College Sports Bill, Defense Bill.
+- New: "The Whole Story" on a bill page. Hand-written dated steps in `editorial.json` under `stories` (kicker, headline, intro, steps with when / what / detail / vote / major, source), drawn by `templates/_story.html`. First one: H.R. 185. Headline picked by the owner: "Congress Overrules The President". His first wording, "Congress Vetoes President", was not used because only a president can veto.
+- Fixed: a Senate bill the House changed (S. 4668) read "Passed both chambers. Waiting on the President." It now reads "The House passed a changed version. The Senate must agree to it before it goes to the President." Also fixed: a Senate bill the House passed on a recorded vote read "Now it is the House's turn" when the saved history lacked the "Passed Senate" line.
+- Still a gap: a Senate bill the House passed by voice vote has no House roll call, so the tracker cannot see it. Those show up in watch.json under bills that moved without a recorded vote.
+- Friday email: "Went Through" now counts votes where one chamber accepted the other's version; the top votes follow the order of the trending list.
+- `social/final_week_2026_12_18.py`: first draft of the week's scoreboard post, not yet approved.

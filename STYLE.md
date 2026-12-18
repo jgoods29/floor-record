@@ -272,3 +272,5 @@ The owner asked that every note and fix he gives be studied and turned into a ru
   - A tag with no key is a question the slide does not answer. Do not fix a confusing label by adding an explainer: cut sentences and turn what is left into a number, an arrow or a label.
   - Every row in a list follows one pattern. Never invent a new kind of label mid-slide ("New."). When the point is a change, show before and after (grey box, arrow, green box).
   - Detail that complicates a slide (who then voted against the bill, why nobody knows the reasons) goes in the caption.
+- Trending labels (2026-12-18): use the word people would search for ("Epstein"), not the procedural term ("Veto Override"). One label per story, not one per chamber, and the page it opens should tell the whole story, not one vote.
+- Headlines (2026-12-18): he reaches for the punchiest wording first ("Congress Vetoes President"). If it is not accurate, say so plainly and offer numbered accurate options close to his; he picks one ("Congress Overrules The President").

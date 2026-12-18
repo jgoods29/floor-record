@@ -1,0 +1,14 @@
+{# The whole story of a bill in dated steps, written by hand in editorial.json under "stories". Every step is a recorded
+   vote or a dated official action. Uses the same look as "How It Changed Along The Way". #}
+{% if story %}<section class="card bt" aria-labelledby="st-h">
+<div class="bt-head"><span class="bt-k">{{ story.kicker or "The Whole Story" }}</span><h2 class="h2" id="st-h">{{ story.headline }}</h2>{% if story.intro %}<p class="muted">{{ story.intro }}</p>{% endif %}</div>
+<ol class="bt-list">{% for s in story.steps %}
+<li class="bt-stop{% if s.major %} bt-major{% endif %}"><div class="bt-rail"><span class="bt-dot">{{ loop.index }}</span></div><div class="bt-body">
+<div class="bt-when">{{ s.when }}</div>
+<div class="bt-name">{{ s.what }}</div>
+{% if s.detail %}<p class="bt-what">{{ s.detail }}</p>{% endif %}
+{% if s.vote %}<div class="bt-links"><a class="small strong" href="{{ root }}{{ "senate/" if s.vote.startswith("s") else "" }}votes/{{ s.vote }}/">See who voted how</a></div>{% endif %}
+</div></li>{% endfor %}
+</ol>
+{% if story.source %}<p class="small muted" style="margin:0">{{ story.source }}</p>{% endif %}
+</section>{% endif %}

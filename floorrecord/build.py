@@ -203,7 +203,28 @@ def bill_track(kind, rec, mvotes=(), scheduled=False, svotes=(), changed=False):
                 labels.insert(4, "House Again")
                 back = True
     else:
-        done = 4 if house == "passed" and senate_passed else 3 if (senate_passed or mvotes or scheduled or "received in the house" in a or "held at the desk" in a) else None
+        # A Senate bill only reaches a House vote after the Senate has passed it, and the saved history does
+        # not always keep the "Passed Senate" line (S. 6019, December 2026, read "Now it is the House's turn"
+        # after the House had passed it 423 to 0).
+        senate_done = senate_passed or bool(mvotes) or "held at the desk" in a or "received in the house" in a
+        done = 4 if house == "passed" and senate_done else 3 if (senate_passed or mvotes or scheduled or "received in the house" in a or "held at the desk" in a) else None
+        # The mirror case: a Senate bill the House changed has not passed both chambers either. The Senate must
+        # agree to the House's version first (S. 4668, December 2026: the page said "Waiting on the President"
+        # for three days). Known from the House passing it "as amended", from a rule that adopts an amendment,
+        # from the official action ("House message", "House amendment"), or from editorial.json ("carried").
+        # Cleared once the Senate votes to agree, or the record shows it went to the President.
+        if done == 4 and labels[-1] == "Law":
+            passed_on = max((v["date"] for v in mvotes if PASS_Q.search(v.get("question") or "")
+                             and (v.get("result") or "").lower().startswith(("passed", "agreed"))), default="")
+            amended = any("as amended" in (v.get("question") or "").lower() and (v.get("result") or "").lower().startswith(("passed", "agreed")) for v in mvotes)
+            changed = (changed or amended or "house message" in a or "house amendment" in a or "with an amendment" in a
+                       or "with amendments" in a or "is considered adopted" in a or "considered as adopted" in a)
+            agreed = (any(v["date"] >= passed_on and re.search(r"concur", (v.get("question") or "") + " " + (v.get("title") or ""), re.I)
+                          and re.match(r"passed|agreed", (v.get("info") or {}).get("outcome") or "", re.I) for v in svotes)
+                      or ("house amendment" in a and "senate agreed" in a) or "senate concurred" in a)
+            if changed and not agreed:
+                labels.insert(4, "Senate Again")
+                back = "senate"
     if done is None:
         sent_back = "motion to refer" in a and "agreed" in a
         if house == "failed":
@@ -231,7 +252,9 @@ def bill_track(kind, rec, mvotes=(), scheduled=False, svotes=(), changed=False):
                 "Law": "Signed. Becoming law."}.get(here, f"Waiting on a vote in the {here}.")
         if done >= 3 and here in ("House", "Senate"):
             text = f"Passed the {labels[2]}. Now it is the {here}'s turn."
-        if back:
+        if back == "senate":
+            text = "The House passed a changed version. The Senate must agree to it before it goes to the President."
+        elif back:
             text = "The Senate passed a changed version. The House must agree to it before it goes to the President."
     return {"steps": steps, "text": text}
 
@@ -626,12 +649,14 @@ def main():
     test_site = bool(os.environ.get("FLOORRECORD_TEST"))
     today_iso = date.today().isoformat()
     news_ids = {n.get("vote") for n in read_json(DATA / "in_the_news.json", []) if (n.get("until") or "9999") >= today_iso}
+    # The order of the trending list is the owner's order, so the Friday email leads with the same story.
+    news_rank = {n.get("vote"): i for i, n in enumerate(read_json(DATA / "in_the_news.json", [])) if (n.get("until") or "9999") >= today_iso}
     # ---- the "trending" row under the menu on every page: hand-picked, never automatic. In-the-news votes that have a
     # short name come first, then any extra links in data/pulse.json. Each entry drops off after its "until" date.
     pulse, seen = [], set()
     for n in read_json(DATA / "in_the_news.json", []):
         if n.get("short") and n["short"] not in seen and (n.get("until") or "9999") >= today_iso:
-            seen.add(n["short"]); pulse.append({"label": n["short"], "href": ("senate/" if n["vote"].startswith("s") else "") + f"votes/{n['vote']}/", "hot": not pulse})
+            seen.add(n["short"]); pulse.append({"label": n["short"], "href": n.get("href") or ("senate/" if n["vote"].startswith("s") else "") + f"votes/{n['vote']}/", "hot": not pulse})
     for n in read_json(DATA / "pulse.json", []):
         if n.get("label") and n["label"] not in seen and (n.get("until") or "9999") >= today_iso:
             seen.add(n["label"]); pulse.append({"label": n["label"], "href": n["href"], "hot": False})
@@ -872,7 +897,7 @@ def main():
         "term": f"{ordinal(cfg['congress'])} Congress",
         "week": [{"id": v["id"], "pre": v["pre"], "chamber": v["chamber"], "date": v["date"], "name": v["info"]["name"], "plain": v["info"].get("plain") or "",
                   "outcome": v["info"]["outcome"], "yea": v["totals"]["yea"], "nay": v["totals"]["nay"], "close": any(k == "close" for k, _ in v["tags"]),
-                  "news": v["id"] in news_ids, "now": since_vote(v, measures, bills),
+                  "news": v["id"] in news_ids, "news_rank": news_rank.get(v["id"], 99), "now": since_vote(v, measures, bills),
                   "pos": {r[0]: r[3] for r in v["positions"]},
                   "by": {side: [sum(1 for r in v["positions"] if r[3] == side and r[1] == pty) for pty in ("R", "D")]
                          + [sum(1 for r in v["positions"] if r[3] == side and r[1] not in ("R", "D"))] for side in ("yea", "nay")}}
@@ -1264,7 +1289,7 @@ def main():
         act = ({"topic": bt["topics"][0], "key": bt["topic_keys"][0]} if bt and bt["topics"]
                else {"topic": m["topic"], "key": tkey} if tkey in valid_topics else {"topic": "", "key": ""})
         for pre, ch in (("", HOUSE), ("senate/", SENATE)) if svotes else (("", HOUSE),):
-            render(f"{pre}bills/{m['slug']}/index.html", "bill.html", 3 if pre else 2, section="bills", c=pre, ch=ch, b=m, ai=summaries.get(m["slug"]),
+            render(f"{pre}bills/{m['slug']}/index.html", "bill.html", 3 if pre else 2, section="bills", c=pre, ch=ch, b=m, ai=summaries.get(m["slug"]), story=(editorial.get("stories") or {}).get(m["slug"]),
                    note=((editorial.get("carried") or {}).get(m["slug"]) or {}).get("note", ""),
                    text=text_view(m["slug"]), unchecked=bool(m["slug"] in changed_bills and not changed_bills[m["slug"]]["checked"]),
                    act=act, sponsor=people.get(m["rec"].get("sponsor")))

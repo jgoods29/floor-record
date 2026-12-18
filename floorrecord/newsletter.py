@@ -57,14 +57,15 @@ STEPS = ("Taken Up", "Not Taken Up", "Set Aside", "Debate Ended", "Debate Not En
 
 
 def top_votes(week, n=6):
-    """The votes to lead the Friday email with. In the news first, then anything that became law, then final votes from closest to widest.
+    """The votes to lead the Friday email with. In the news first, in the order of the trending list, then anything that became law, then final votes from closest to widest.
     A vote on a step (taking a measure up, setting one aside) only fills a place a final vote did not."""
     def margin(v): return abs(v["yea"] - v["nay"]) / max(1, v["yea"] + v["nay"])
-    order = sorted(week, key=lambda v: (not v.get("news"), not (v.get("now") or "").startswith("Became law"), v["outcome"] in STEPS, v["outcome"] == "Confirmed", margin(v), v["id"]))
+    order = sorted(week, key=lambda v: (not v.get("news"), v.get("news_rank", 99), not (v.get("now") or "").startswith("Became law"), v["outcome"] in STEPS, v["outcome"] == "Confirmed", margin(v), v["id"]))
     return order[:n]
 
 
-GOOD = ("Passed", "Approved", "Confirmed", "Adopted", "Taken Up", "Debate Ended", "Agreed To", "Vote Forced", "Veto Overridden")
+GOOD = ("Passed", "Approved", "Confirmed", "Adopted", "Taken Up", "Debate Ended", "Agreed To", "Vote Forced", "Veto Overridden",
+        "Senate Version Accepted", "House Version Accepted")
 
 
 def section(title, inner):
