@@ -7109,6 +7109,12 @@
   "plain": "The Senate voted 92 to 7 to end debate and move ahead on the Farm, Food, and National Security Act of 2026, a bill that covers farm programs, food aid, nutrition assistance, and fuel rules. The vote needed 60 votes, and it received 92.",
   "v": 1
  },
+ "s2026-316": {
+  "model": "claude-haiku-5-5",
+  "name": "Senate overrides veto of Epstein files disclosure bill",
+  "plain": "The Senate voted 98 to 1 to override the President's veto of the Epstein Files Transparency Act II, which would require the Justice Department to release Epstein-related records without withholding them under common legal privileges, require written reasons for each redaction, and allow victims, state prosecutors and members of Congress to sue to enforce the law.",
+  "v": 1
+ },
  "s2026-35": {
   "model": "claude-haiku-5-5",
   "name": "Senate vote on IRS corporate minimum tax rule for partnerships",
