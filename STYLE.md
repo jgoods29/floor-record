@@ -274,3 +274,5 @@ The owner asked that every note and fix he gives be studied and turned into a ru
   - Detail that complicates a slide (who then voted against the bill, why nobody knows the reasons) goes in the caption.
 - Trending labels (2026-12-18): use the word people would search for ("Epstein"), not the procedural term ("Veto Override"). One label per story, not one per chamber, and the page it opens should tell the whole story, not one vote.
 - Headlines (2026-12-18): he reaches for the punchiest wording first ("Congress Vetoes President"). If it is not accurate, say so plainly and offer numbered accurate options close to his; he picks one ("Congress Overrules The President").
+- Page leads (2026-12-18): every page opens the way a vote page does: what happened, the numbers big, who voted against by name. Background (how the text changed, word counts, the history of a bill number) never leads; it goes last or folds away. A new block must look like what is already on the site. "Information needs to be delivered concisely on all pages."
+- Who voted no is news. When a vote is lopsided, name the few on the short side as member cards near the top.

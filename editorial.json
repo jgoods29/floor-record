@@ -226,8 +226,8 @@
       "short": "The bill has two parts. The first would bar members of Congress, their spouses, and their dependent children from buying stock or other securities of publicly traded companies. To sell, the member would have to file a public notice at least 7 and no more than 14 days ahead. Broad investment funds, small businesses, and trusts the family does not control are not covered. A violation would cost $2,000 or 10 percent of the trade's value, whichever is greater, plus any net gain. The second part would require a valid photo identification to vote in federal elections. A person voting in person without one could cast a provisional ballot, which would count only if, within 3 days, they show identification or sign a statement that they have a religious objection to being photographed. A person voting by mail would have to include a copy of a photo identification, or the last four digits of their Social Security number with a signed statement, or have the ballot notarized. The mail rule would not apply to military voters away from home or to some elderly and disabled voters covered by a federal accessibility law. Written from the bill as passed by the House on July 22, 2026."
     },
     "hr-185": {
-      "one_sentence": "As passed by the House, this bill would let state attorneys general, Jeffrey Epstein's victims, and members of Congress sue the U.S. Attorney General over Epstein records that were withheld or blacked out.",
-      "short": "This bill number first held the Responsible Legislating Act, a long, unrelated bill introduced on January 3, 2025. On December 1, 2026 the House replaced all of its text with the Epstein Files Transparency Act II and passed it, 419 to 4. The new text adds to the 2025 law that ordered the Justice Department to release its Epstein files. State attorneys general, district attorneys, and victims could sue the U.S. Attorney General in federal court over records that were withheld, blacked out, or delayed. A victim could ask for the full records about themselves, with other victims' details still protected. State officials could get full records, including classified ones under court-approved security, for their own investigations. Any member of Congress could ask for full access and should get it within 7 days, and could sue if refused. The Justice Department could not use legal privileges, such as attorney-client privilege, to hold records back, and each blacked-out passage would need its own written reason. Officials who hide, destroy, or falsify these records could be fined or imprisoned under existing federal laws. Written from the text as passed by the House."
+      "one_sentence": "This law lets state attorneys general, Jeffrey Epstein's victims, and members of Congress sue the U.S. Attorney General over Epstein records that were withheld or blacked out.",
+      "short": "This law adds to the 2025 law that ordered the Justice Department to release its Epstein files. State attorneys general, district attorneys, and victims can sue the U.S. Attorney General in federal court over records that were withheld, blacked out, or delayed. A victim can ask for the full records about themselves, with other victims' details still protected. State officials can get full records, including classified ones under court-approved security, for their own investigations. Any member of Congress can ask for full access and should get it within 7 days, and can sue if refused. The Justice Department cannot use legal privileges, such as attorney-client privilege, to hold records back, and each blacked-out passage needs its own written reason. Officials who hide, destroy, or falsify these records can be fined or imprisoned under existing federal laws. Written from the text as passed by the House on December 1, 2026, which is the text that became law. The bill number, H.R. 185, first held a different, unrelated bill."
     }
   },
   "reviewed": {
@@ -291,53 +291,60 @@
   ],
   "stories": {
     "hr-185": {
-      "kicker": "The Whole Story",
       "headline": "Congress Overrules The President",
-      "intro": "Seven steps in seventeen days. Each one is a recorded vote or a dated entry in the official record.",
+      "status": "Became Law",
+      "tag": "Without A Signature",
+      "lead": "The President vetoed the Epstein Files Transparency Act II on December 16. The next day, the House and the Senate each passed it again by more than two-thirds. That made it law without his signature. It is the first veto Congress has overridden since this Congress began.",
+      "lead_votes": [
+        "2026-379",
+        "s2026-316"
+      ],
       "steps": [
         {
-          "when": "December 1, 2026",
-          "what": "The House Passes It, 419 To 4",
-          "detail": "The bill adds to the 2025 law that ordered the Justice Department to release its Epstein files. It lets state attorneys general, victims and members of Congress sue over records that were withheld or blacked out.",
+          "when": "Dec. 1",
+          "what": "The House passes it, 419 to 4",
           "vote": "2026-333"
         },
         {
-          "when": "December 2, 2026",
-          "what": "The Senate Passes It With No Objection",
-          "detail": "No senator objected, so there was no recorded vote."
+          "when": "Dec. 2",
+          "what": "The Senate passes it with no objection"
         },
         {
-          "when": "December 4, 2026",
-          "what": "It Goes To The President",
-          "detail": "The President gets ten days, not counting Sundays, to sign a bill or send it back. The tenth day was December 16."
+          "when": "Dec. 4",
+          "what": "It goes to the President, who gets ten days"
         },
         {
-          "when": "December 16, 2026",
-          "what": "The President Vetoes It",
-          "detail": "A veto sends the bill back to Congress. It becomes law anyway if two-thirds of the House and two-thirds of the Senate vote for it again.",
+          "when": "Dec. 16",
+          "what": "The President vetoes it on the last day",
           "major": true
         },
         {
-          "when": "December 17, 2026",
-          "what": "The House Overrides The Veto, 415 To 5",
-          "detail": "It needed 280, which is two-thirds of the members voting.",
+          "when": "Dec. 17",
+          "what": "The House overrides the veto, 415 to 5",
           "vote": "2026-379",
           "major": true
         },
         {
-          "when": "December 17, 2026",
-          "what": "The Senate Overrides The Veto, 98 To 1",
-          "detail": "It needed two-thirds of the senators voting.",
+          "when": "Dec. 17",
+          "what": "The Senate overrides the veto, 98 to 1",
           "vote": "s2026-316",
           "major": true
         },
         {
-          "when": "December 17, 2026",
-          "what": "It Becomes Law Without A Signature",
-          "detail": "It is Public Law 119-164. This is the first veto Congress has overridden since this Congress began in January 2025. The House tried twice before, on January 8, 2026, and fell short both times."
+          "when": "Dec. 17",
+          "what": "It becomes Public Law 119-164",
+          "major": true
         }
       ],
-      "source": "Sources: House roll calls 333 and 379, Senate roll call 316, and the bill's official record at the Library of Congress."
+      "source": "Sources: House roll calls 333 and 379, Senate roll call 316, and the official record of the bill at the Library of Congress.",
+      "no_notes": {
+        "E000246": "Voted yes on December 1",
+        "O000175": "Voted yes on December 1",
+        "H001077": "Also voted no on December 1",
+        "M001177": "Also voted no on December 1",
+        "R000609": "Also voted no on December 1",
+        "T000278": "The only senator to vote no"
+      }
     }
   }
 }

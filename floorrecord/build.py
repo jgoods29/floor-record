@@ -955,6 +955,24 @@ def main():
     # ---- in the news: older votes worth resurfacing because the people or bills in them are back in the headlines.
     # Hand-picked in data/in_the_news.json; each entry drops off by itself after its "until" date.
     by_id = {v["id"]: v for v in votes + svotes}
+
+    def story_for(slug):
+        """The hand-written lead for a bill page (editorial.json, "stories"), with the real counts of the votes it names."""
+        st = (editorial.get("stories") or {}).get(slug)
+        if not st:
+            return None
+        st = dict(st, scores=[])
+        for vid in st.get("lead_votes") or []:
+            v = by_id.get(vid)
+            if v:
+                cast = v["totals"]["yea"] + v["totals"]["nay"]
+                st["scores"].append({"v": v, "chamber": "The Senate" if vid.startswith("s") else "The House",
+                                     "needed": -(-cast * 2 // 3) if v["info"].get("two_thirds") else None})
+                pool = speople if vid.startswith("s") else people
+                for r in sorted((r for r in v["positions"] if r[3] == "nay"), key=lambda r: pool[r[0]]["sort"]):
+                    st.setdefault("nays", []).append({"p": pool[r[0]], "pre": "senate/" if vid.startswith("s") else "",
+                                                      "note": (st.get("no_notes") or {}).get(r[0], "")})
+        return st
     news = [{"v": by_id[n["vote"]], "label": n.get("label") or by_id[n["vote"]]["info"]["name"]}
             for n in read_json(DATA / "in_the_news.json", [])
             if n.get("vote") in by_id and (n.get("until") or "9999") >= date.today().isoformat()][:4]
@@ -1289,7 +1307,7 @@ def main():
         act = ({"topic": bt["topics"][0], "key": bt["topic_keys"][0]} if bt and bt["topics"]
                else {"topic": m["topic"], "key": tkey} if tkey in valid_topics else {"topic": "", "key": ""})
         for pre, ch in (("", HOUSE), ("senate/", SENATE)) if svotes else (("", HOUSE),):
-            render(f"{pre}bills/{m['slug']}/index.html", "bill.html", 3 if pre else 2, section="bills", c=pre, ch=ch, b=m, ai=summaries.get(m["slug"]), story=(editorial.get("stories") or {}).get(m["slug"]),
+            render(f"{pre}bills/{m['slug']}/index.html", "bill.html", 3 if pre else 2, section="bills", c=pre, ch=ch, b=m, ai=summaries.get(m["slug"]), story=story_for(m["slug"]),
                    note=((editorial.get("carried") or {}).get(m["slug"]) or {}).get("note", ""),
                    text=text_view(m["slug"]), unchecked=bool(m["slug"] in changed_bills and not changed_bills[m["slug"]]["checked"]),
                    act=act, sponsor=people.get(m["rec"].get("sponsor")))
