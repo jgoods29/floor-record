@@ -1,10 +1,10 @@
 {
- "checked": "2026-12-01",
+ "checked": "2026-12-19",
  "compare": {
-  "earlier": "is",
-  "from_earlier": 0.911,
-  "kept": 0.895,
-  "later": "es",
+  "earlier": "es",
+  "from_earlier": 0.945,
+  "kept": 0.973,
+  "later": "enr",
   "verdict": "similar"
  },
  "review": false,
@@ -32,6 +32,18 @@
    ],
    "stage": "As passed by the Senate",
    "url": "https://www.govinfo.gov/content/pkg/BILLS-119s4394es/html/BILLS-119s4394es.htm"
+  },
+  {
+   "chars": 9692,
+   "code": "enr",
+   "full_text": true,
+   "parts": [],
+   "sections": 5,
+   "short_titles": [
+    "Promoting Police Leadership Act"
+   ],
+   "stage": "As sent to the President",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119s4394enr/html/BILLS-119s4394enr.htm"
   }
  ]
 }

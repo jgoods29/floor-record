@@ -1,6 +1,12 @@
 {
- "checked": "2026-12-17",
- "compare": null,
+ "checked": "2026-12-19",
+ "compare": {
+  "earlier": "es",
+  "from_earlier": 0.978,
+  "kept": 0.989,
+  "later": "enr",
+  "verdict": "similar"
+ },
  "review": false,
  "versions": [
   {
@@ -33,6 +39,37 @@
    ],
    "stage": "As passed by the Senate",
    "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6019es/html/BILLS-119s6019es.htm"
+  },
+  {
+   "chars": 24425,
+   "code": "enr",
+   "full_text": true,
+   "parts": [
+    [
+     "Title I",
+     "SAFE ACT",
+     ""
+    ],
+    [
+     "Title II",
+     "ENDING COERCION OF CHILDREN AND HARM ONLINE",
+     ""
+    ],
+    [
+     "Title III",
+     "STOP SEXTORTION",
+     ""
+    ]
+   ],
+   "sections": 12,
+   "short_titles": [
+    "James T. Woods Act",
+    "Sentencing Accountability For Exploitation Act",
+    "Ending Coercion of Children and Harm Online Act",
+    "Stop Sextortion Act"
+   ],
+   "stage": "As sent to the President",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6019enr/html/BILLS-119s6019enr.htm"
   }
  ]
 }

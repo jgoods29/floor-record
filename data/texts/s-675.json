@@ -1,10 +1,10 @@
 {
- "checked": "2026-12-09",
+ "checked": "2026-12-19",
  "compare": {
-  "earlier": "is",
-  "from_earlier": 0.846,
-  "kept": 0.846,
-  "later": "es",
+  "earlier": "es",
+  "from_earlier": 0.891,
+  "kept": 0.944,
+  "later": "enr",
   "verdict": "similar"
  },
  "review": false,
@@ -32,6 +32,18 @@
    ],
    "stage": "As passed by the Senate",
    "url": "https://www.govinfo.gov/content/pkg/BILLS-119s675es/html/BILLS-119s675es.htm"
+  },
+  {
+   "chars": 4103,
+   "code": "enr",
+   "full_text": true,
+   "parts": [],
+   "sections": 3,
+   "short_titles": [
+    "Theodore Roosevelt Presidential Library Act"
+   ],
+   "stage": "As sent to the President",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119s675enr/html/BILLS-119s675enr.htm"
   }
  ]
 }
