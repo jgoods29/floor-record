@@ -1025,6 +1025,12 @@
   "one_sentence": "The bill would require the Federal Protective Service to improve how it tests, trains, and tracks the contract security guards who protect federal buildings, and to report on these efforts to Congress.",
   "short": "Within one year, the Federal Protective Service would set up performance testing and improvement rules for contract security personnel, including standards for covert test data, quarterly reviews, and required corrective training for anyone who fails a covert test. Within 180 days, the agency would assess whether to replace or upgrade its system for tracking guard availability, and would create a plan and procedures for notifying building tenants about staffing absences or coverage gaps. The agency would report to Congress on these steps as they are completed and in annual updates."
  },
+ "hr-3447": {
+  "basis": "summary",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "The Chip Security Act would require certain advanced computer chips to include security features, such as location verification, before they are exported or transferred abroad.",
+  "short": "The bill directs the Department of Commerce to require covered integrated circuit products, such as advanced computing chips, to include security mechanisms, including location verification, before they are exported, reexported, or transferred to a foreign country. License holders would have to promptly report credible information that a product has been diverted or tampered with. Commerce must also assess whether additional security mechanisms are needed, adopt them if so, and report to Congress within two years and annually for three years after enactment."
+ },
  "hr-3486": {
   "model": "claude-haiku-5-5",
   "one_sentence": "The bill would increase criminal penalties for certain non-U.S. nationals who illegally enter or reenter the United States, including some who later commit felonies.",
@@ -1436,6 +1442,12 @@
   "model": "claude-haiku-5-5",
   "one_sentence": "The AI for Main Street Act would require Small Business Development Centers to help small businesses evaluate artificial intelligence, including sharing best practices and guidance on using it for planning around unexpected circumstances.",
   "short": "The bill directs Small Business Development Centers to assist small businesses in evaluating artificial intelligence. The assistance includes providing best practices for using AI. It also includes guidance on using AI to plan for unexpected circumstances."
+ },
+ "hr-5853": {
+  "basis": "summary",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "The bill would raise the maximum civil penalty for each violation of U.S. export control rules under the Export Control Reform Act of 2018 to $1.2 million or four times the transaction value, whichever is greater.",
+  "short": "The bill amends the Export Control Reform Act of 2018, which governs the export of certain goods, technology, and services. Under current law, the maximum civil penalty for each violation is $300,000 or twice the value of the transaction, whichever is greater. The bill would increase that maximum to $1.2 million or four times the transaction value, whichever is greater. The Department of Commerce's Bureau of Industry and Security adjusts the current maximum annually for inflation."
  },
  "hr-586": {
   "model": "claude-haiku-5-5",
@@ -2544,6 +2556,12 @@
   "one_sentence": "The bill would require the Department of Health and Human Services to conduct an interagency review aimed at advancing lung cancer research, prevention, and awareness for women and underserved populations.",
   "short": "The bill directs the Department of Health and Human Services to carry out an interagency review of lung cancer efforts focused on women and underserved populations. The review must assess existing research and current knowledge gaps, and identify opportunities for collaborative research into the causes of lung cancer and into prevention, screening, diagnosis, and treatment. It must also provide recommendations for a national lung cancer screening strategy and a public education campaign."
  },
+ "s-1262": {
+  "basis": "summary",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "The bill would require the Forest Service to release its reversionary interest in about 31.83 acres of Black River State Forest land if Wisconsin offers to exchange it for about 37.27 acres owned by Deli, Inc.",
+  "short": "The bill directs the Secretary of Agriculture to release the Forest Service's reversionary interest in roughly 31.83 acres within the Black River State Forest in Millston, Wisconsin. The release applies if the State of Wisconsin offers to exchange those acres for roughly 37.27 acres of land owned by Deli, Inc., a sphagnum moss production business. The Forest Service's interest normally requires the state forest land to be used for public purposes. After the release, the Forest Service must provide a quitclaim deed as soon as practicable."
+ },
  "s-1318": {
   "model": "claude-haiku-5-5",
   "one_sentence": "The provided material describes a bill about foreign intelligence surveillance and central bank digital currency, but it does not match the stated title, so the measure's actual purpose cannot be confirmed from it.",
@@ -2576,6 +2594,12 @@
   "model": "claude-haiku-5-5",
   "one_sentence": "The bill extends for four years the authority of a board that reviews and releases government records on unsolved civil rights cases from 1940 to 1979.",
   "short": "The bill extends the Civil Rights Cold Case Records Review Board's authority by four years; the board's authority is currently set to expire in January 2027. It requires state and local governments to send certain cold case records to the National Archives and Records Administration for inclusion in the Civil Rights Cold Case Records Collection. The review board may reimburse state and local governments, upon request, for certain costs of transmitting these records."
+ },
+ "s-1514": {
+  "basis": "summary",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "The bill would move about 72 acres of Washington land from the Forest Service to the Interior Department to be held in trust for the Quinault Indian Nation as part of its reservation.",
+  "short": "The bill transfers roughly 72 acres of specified Washington lands from the U.S. Forest Service to the Department of the Interior, which must take the land into trust for the Quinault Indian Nation. The land taken into trust would become part of the tribe's reservation, and gaming would be prohibited on it. For purposes of the trust transfer, Interior must meet hazardous substance disclosure requirements, but is not otherwise required to clean up or abate any contamination."
  },
  "s-1582": {
   "model": "claude-haiku-5-5",
@@ -2656,6 +2680,12 @@
   "one_sentence": "The bill would extend through fiscal year 2031 and update a Bureau of Reclamation program that improves snowpack measurements used to forecast water supply in western states.",
   "short": "The bill reauthorizes the Snow Water Supply Forecasting Program of the Bureau of Reclamation through fiscal year 2031 and modifies it. It directs the Bureau to use, to the greatest extent practicable, technologies that integrate accurate, timely, and spatially complete snowpack measurements and models when setting water supply forecasts or allocations for federal water contractors. The program's framework would emphasize deploying such technologies, along with improving forecasts, linking measurements and modeling to forecasts in real time, and building partners' capacity to use them."
  },
+ "s-2440": {
+  "basis": "title",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "Directs the Secretary of Agriculture to transfer certain National Forest System land in Franklin County, Mississippi, to another party, along with other purposes not specified in the title.",
+  "short": "The bill would require the Secretary of Agriculture to convey specified National Forest System land located in Franklin County, Mississippi. The official title also mentions 'other purposes,' but no further provisions are described in the available material. No official summary is available, so the recipient of the land and the terms of the conveyance cannot be determined from the provided text."
+ },
  "s-2503": {
   "model": "claude-haiku-5-5",
   "one_sentence": "The ROTOR Act would require most aircraft to carry ADS-B In equipment, limit the military sensitive-mission exception to ADS-B Out tracking, and expand federal audits and aviation safety oversight.",
@@ -2702,6 +2732,12 @@
   "one_sentence": "The bill would transfer Forest Service land, water rights, and a dam in Ouray County, Colorado, to the City of Ouray at no cost for public open-space recreation.",
   "short": "The bill directs the Forest Service to convey to the City of Ouray, Colorado, about 45 acres around Crystal Reservoir, along with the reservoir, Full Moon Dam, and related water rights, at no cost except for necessary surveys. The land must stay open to the public for recreation such as fishing, and it reverts to the United States if used in violation of the conveyance. The city would take responsibility for Full Moon Dam and must avoid unneeded development and harm to upstream wetlands. After the transfer, the Forest Service must recognize a perpetual easement for the Red Mountain Ditch for the city's use related to the reservoir."
  },
+ "s-277": {
+  "basis": "summary",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "Directs the Forest Service to release its reversionary interest and convey its mineral interest in a 0.62-acre Chester County, Tennessee parcel to the state, resolving a church encroachment.",
+  "short": "The bill would transfer the Forest Service's interest in a roughly 0.62-acre parcel within Chickasaw State Forest in Chester County, Tennessee, to the state. The Forest Service conveyed the parcel to Tennessee in 1955 but kept a right to reclaim it if it stopped being used for public purposes, and the bill would release that right. The bill also requires the Forest Service to convey its mineral interest in the parcel, by quitclaim deed without warranty or payment, with the state covering the agency's administrative costs. The land transfer is intended to resolve the encroachment of Bethel Baptist Church on the parcel, and no appraisal, environmental review, or other report would be required."
+ },
  "s-2806": {
   "basis": "summary",
   "model": "claude-haiku-5-5",
@@ -2742,6 +2778,12 @@
   "model": "claude-haiku-5-5",
   "one_sentence": "The bill would generally bar private parties from suing in U.S. courts to enforce certain foreign court judgments or arbitration awards tied to U.S. sanctions or export controls.",
   "short": "The bill generally prohibits private parties from filing civil claims in federal or state court to enforce certain judgments or arbitration awards issued by foreign courts. The ban applies when the foreign ruling arose from a contract dispute in which complying with U.S. sanctions impeded performance, or when the foreign court based its jurisdiction on U.S. sanctions or export controls, or on a foreign law passed in response to them. The federal government is exempt and may still bring these claims. The prohibition also applies to claims pending on or after the date of enactment."
+ },
+ "s-296": {
+  "basis": "summary",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "The bill would reduce what Arkansas River Valley communities in Colorado must repay the Bureau of Reclamation for building the Arkansas Valley Conduit, a water pipeline from Pueblo Reservoir.",
+  "short": "The bill would reduce payments that communities in the Arkansas River Valley owe the Bureau of Reclamation for constructing the Arkansas Valley Conduit, a pipeline in Colorado that delivers water from Pueblo Reservoir. It would remove interest payments on the project. It would also extend the repayment period to 100 years."
  },
  "s-3012": {
   "basis": "summary",
@@ -2958,6 +3000,12 @@
   "one_sentence": "The bill would prohibit threats directed at a minor, according to its official title; the official summary provided does not describe the specific provisions.",
   "short": "The official title states that the bill would prohibit threats to a minor and address other purposes. No Congressional Research Service summary is available, so the specific penalties, definitions, and other provisions cannot be described from the material provided."
  },
+ "s-620": {
+  "basis": "summary",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "This bill would let the Department of Health and Human Services, through the Indian Health Service, fund veterinary public health services in tribal communities to prevent diseases that spread between animals and people.",
+  "short": "The bill authorizes the Indian Health Service to fund veterinary public health work, such as disease surveillance and vaccination, in areas where zoonotic diseases are present in humans and wildlife. It allows the Department of Health and Human Services to assign veterinary public health officers from the U.S. Public Health Service Commissioned Corps to those areas and requires a biennial report to Congress on the program. The bill also names the Indian Health Service as a coordinating agency in the National One Health Framework and directs the Department of Agriculture to study how to deliver oral rabies vaccines to wildlife in Arctic regions."
+ },
  "s-629": {
   "model": "claude-haiku-5-5",
   "one_sentence": "The act expands and revises federal emergency conservation and forest restoration payment programs for farmers and private forest owners hit by natural disasters.",
@@ -2974,6 +3022,12 @@
   "model": "claude-haiku-5-5",
   "one_sentence": "The bill lets the Interior Department give grants and loan federal artifacts to a foundation to establish a Theodore Roosevelt Presidential Library in Medora, North Dakota.",
   "short": "The bill authorizes the Department of the Interior to provide grants to the Theodore Roosevelt Presidential Library Foundation for establishing a presidential library in Medora, North Dakota, to offer public materials and educational services about Theodore Roosevelt's life. The foundation must first obtain matching funds from North Dakota or other nonfederal sources before receiving these grants. The grants cannot be used for the library's maintenance or operations. The bill also allows Interior to loan federal museum artifacts and objects relating to Roosevelt to the foundation."
+ },
+ "s-71": {
+  "basis": "summary",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "The bill would require new Amtrak passenger trains to include baby changing tables in at least one restroom in each car.",
+  "short": "The bill applies to Amtrak-owned passenger rail trains that Amtrak solicits for purchase after the bill is enacted. Under the bill, each car must have a baby changing table in at least one restroom, including an restroom that complies with the Americans with Disabilities Act of 1990."
  },
  "s-723": {
   "model": "claude-haiku-5-5",

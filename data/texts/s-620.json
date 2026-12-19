@@ -1,0 +1,37 @@
+{
+ "checked": "2026-12-19",
+ "compare": {
+  "earlier": "is",
+  "from_earlier": 0.955,
+  "kept": 0.914,
+  "later": "es",
+  "verdict": "similar"
+ },
+ "review": false,
+ "versions": [
+  {
+   "chars": 5568,
+   "code": "is",
+   "full_text": true,
+   "parts": [],
+   "sections": 5,
+   "short_titles": [
+    "Veterinary Services to Improve Public Health in Rural Communities Act"
+   ],
+   "stage": "As introduced in the Senate",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119s620is/html/BILLS-119s620is.htm"
+  },
+  {
+   "chars": 5560,
+   "code": "es",
+   "full_text": true,
+   "parts": [],
+   "sections": 5,
+   "short_titles": [
+    "Veterinary Services to Improve Public Health in Rural Communities Act"
+   ],
+   "stage": "As passed by the Senate",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119s620es/html/BILLS-119s620es.htm"
+  }
+ ]
+}

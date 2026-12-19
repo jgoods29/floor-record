@@ -1,0 +1,37 @@
+{
+ "checked": "2026-12-19",
+ "compare": {
+  "earlier": "is",
+  "from_earlier": 0.391,
+  "kept": 0.529,
+  "later": "es",
+  "verdict": "similar"
+ },
+ "review": false,
+ "versions": [
+  {
+   "chars": 2300,
+   "code": "is",
+   "full_text": true,
+   "parts": [],
+   "sections": 2,
+   "short_titles": [
+    "Discouraging Exploitative Assassination, Tragedy, and Harm Betting in Event Trading Systems Act"
+   ],
+   "stage": "As introduced in the Senate",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119s4035is/html/BILLS-119s4035is.htm"
+  },
+  {
+   "chars": 3102,
+   "code": "es",
+   "full_text": true,
+   "parts": [],
+   "sections": 3,
+   "short_titles": [
+    "Discouraging Exploitative Assassination, Tragedy, and Harm Betting in Event Trading Systems Act"
+   ],
+   "stage": "As passed by the Senate",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119s4035es/html/BILLS-119s4035es.htm"
+  }
+ ]
+}

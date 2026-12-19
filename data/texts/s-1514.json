@@ -1,0 +1,37 @@
+{
+ "checked": "2026-12-19",
+ "compare": {
+  "earlier": "is",
+  "from_earlier": 0.72,
+  "kept": 0.793,
+  "later": "es",
+  "verdict": "similar"
+ },
+ "review": false,
+ "versions": [
+  {
+   "chars": 3148,
+   "code": "is",
+   "full_text": true,
+   "parts": [],
+   "sections": 2,
+   "short_titles": [
+    "Quinault Indian Nation Land Transfer Act"
+   ],
+   "stage": "As introduced in the Senate",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119s1514is/html/BILLS-119s1514is.htm"
+  },
+  {
+   "chars": 3740,
+   "code": "es",
+   "full_text": true,
+   "parts": [],
+   "sections": 2,
+   "short_titles": [
+    "Quinault Indian Nation Land Transfer Act"
+   ],
+   "stage": "As passed by the Senate",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119s1514es/html/BILLS-119s1514es.htm"
+  }
+ ]
+}

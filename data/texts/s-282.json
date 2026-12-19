@@ -1,0 +1,37 @@
+{
+ "checked": "2026-12-19",
+ "compare": {
+  "earlier": "is",
+  "from_earlier": 0.963,
+  "kept": 0.936,
+  "later": "es",
+  "verdict": "similar"
+ },
+ "review": false,
+ "versions": [
+  {
+   "chars": 6801,
+   "code": "is",
+   "full_text": true,
+   "parts": [],
+   "sections": 5,
+   "short_titles": [
+    "Katahdin Woods and Waters National Monument Access Act"
+   ],
+   "stage": "As introduced in the Senate",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119s282is/html/BILLS-119s282is.htm"
+  },
+  {
+   "chars": 6850,
+   "code": "es",
+   "full_text": true,
+   "parts": [],
+   "sections": 5,
+   "short_titles": [
+    "Katahdin Woods and Waters National Monument Access Act"
+   ],
+   "stage": "As passed by the Senate",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119s282es/html/BILLS-119s282es.htm"
+  }
+ ]
+}
