@@ -1,6 +1,12 @@
 {
- "checked": "2026-12-17",
- "compare": null,
+ "checked": "2026-12-20",
+ "compare": {
+  "earlier": "es",
+  "from_earlier": 0.991,
+  "kept": 0.996,
+  "later": "enr",
+  "verdict": "similar"
+ },
  "review": false,
  "versions": [
   {
@@ -28,6 +34,32 @@
    "short_titles": [],
    "stage": "As passed by the Senate",
    "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5985es/html/BILLS-119s5985es.htm"
+  },
+  {
+   "chars": 55273,
+   "code": "enr",
+   "full_text": true,
+   "parts": [
+    [
+     "Title I",
+     "EXTENSION",
+     ""
+    ],
+    [
+     "Title II",
+     "MODIFICATIONS OF PROGRAMS AND AUTHORITIES",
+     ""
+    ],
+    [
+     "Title III",
+     "ADMINISTRATIVE MATTERS",
+     ""
+    ]
+   ],
+   "sections": 26,
+   "short_titles": [],
+   "stage": "As sent to the President",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5985enr/html/BILLS-119s5985enr.htm"
   }
  ]
 }
