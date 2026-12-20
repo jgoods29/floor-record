@@ -3000,6 +3000,12 @@
   "one_sentence": "The bill would prohibit threats directed at a minor, according to its official title; the official summary provided does not describe the specific provisions.",
   "short": "The official title states that the bill would prohibit threats to a minor and address other purposes. No Congressional Research Service summary is available, so the specific penalties, definitions, and other provisions cannot be described from the material provided."
  },
+ "s-6088": {
+  "basis": "title",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "Would require the Commerce Department's Under Secretary for Industry and Security to obtain a license before certain integrated circuits can be exported, reexported, or transferred within another country.",
+  "short": "The bill directs the Under Secretary of Commerce for Industry and Security to require a license for the export, reexport, or in-country transfer of certain integrated circuits. The official title also indicates the bill contains other provisions, but the available material does not describe them. No official summary was available, so the specific circuits covered and other details cannot be confirmed from the source text."
+ },
  "s-620": {
   "basis": "summary",
   "model": "claude-haiku-5-5",
