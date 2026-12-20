@@ -7121,6 +7121,30 @@
   "plain": "The Senate passed the Farm, Food, and National Security Act of 2026 by 88 votes to 9. The bill reauthorizes farm and food programs through 2031, including changes to crop support, conservation, nutrition assistance, and rural development, and allows year-round sales of E15 fuel.",
   "v": 1
  },
+ "s2026-332": {
+  "model": "claude-haiku-5-5",
+  "name": "Senate vote to advance college sports bill",
+  "plain": "The Senate voted 71 to 27 to end debate and move ahead on the Protect College Sports Act of 2026, which sets rules for college athletes' name, image, and likeness deals and allows schools and conferences to jointly sell sports broadcast rights. The 60-vote threshold was reached, so the Senate can continue work on the bill.",
+  "v": 1
+ },
+ "s2026-333": {
+  "model": "claude-haiku-5-5",
+  "name": "Motion on the Protect College Sports Act of 2026",
+  "plain": "The Senate voted 71 to 27 to agree to a motion on the Protect College Sports Act of 2026, a bill setting rules for college athletes' name, image, and likeness deals and allowing schools and conferences to jointly sell certain sports broadcast rights. The vote was on the motion itself, not a final vote on the bill.",
+  "v": 1
+ },
+ "s2026-339": {
+  "model": "claude-haiku-5-5",
+  "name": "Extending Second Division Memorial Modification Authority",
+  "plain": "The Senate voted 73 to 25 to agree to a motion that required 60 votes, so it cleared that threshold. The motion concerns a bill that would extend, through September 30, 2032, the authority to add commemorative engravings to the Second Division Memorial in Washington, D.C., honoring Second Infantry Division members who died in service.",
+  "v": 1
+ },
+ "s2026-340": {
+  "model": "claude-haiku-5-5",
+  "name": "Senate vote on starting work on the 2027 defense bill",
+  "plain": "The Senate voted on whether to end debate and begin work on the National Defense Authorization Act for Fiscal Year 2027, a bill setting policy for military programs and defense spending. The vote was 56 in favor and 42 against, short of the 60 votes needed, so the Senate did not move ahead on it.",
+  "v": 1
+ },
  "s2026-35": {
   "model": "claude-haiku-5-5",
   "name": "Senate vote on IRS corporate minimum tax rule for partnerships",
