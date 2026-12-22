@@ -1,6 +1,12 @@
 {
- "checked": "2026-12-20",
- "compare": null,
+ "checked": "2026-12-22",
+ "compare": {
+  "earlier": "es",
+  "from_earlier": 0.995,
+  "kept": 0.997,
+  "later": "enr",
+  "verdict": "similar"
+ },
  "review": false,
  "versions": [
   {
@@ -14,6 +20,18 @@
    ],
    "stage": "As passed by the Senate",
    "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088es/html/BILLS-119s6088es.htm"
+  },
+  {
+   "chars": 113967,
+   "code": "enr",
+   "full_text": true,
+   "parts": [],
+   "sections": 7,
+   "short_titles": [
+    "Export Controls Modernization Act of 2026"
+   ],
+   "stage": "As sent to the President",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm"
   }
  ]
 }
