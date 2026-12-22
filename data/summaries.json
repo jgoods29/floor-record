@@ -2356,6 +2356,12 @@
   "one_sentence": "This is a procedural resolution setting the terms for House floor debate on H.R. 11245, a bill to reauthorize Title VII of the Foreign Intelligence Surveillance Act of 1978.",
   "short": "The official title says this measure provides for consideration of H.R. 11245, which would reauthorize Title VII of the Foreign Intelligence Surveillance Act of 1978. The official title describes the measure as a procedural step for debating that bill rather than as the bill's substance. No official summary is available, so the specific provisions of H.R. 11245 cannot be described from the material provided."
  },
+ "hres-1705": {
+  "basis": "summary",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "This resolution calls on government officials and community leaders to educate the public about the contributions of Indian Americans and honors Indian American servicemembers.",
+  "short": "The resolution urges the executive branch and state and local leaders to teach the public about the contributions of the Indian American community and to highlight its stories and voices. It also honors the contributions of Indian American servicemembers. As a resolution, it expresses the sentiments of Congress and does not create new laws or programs."
+ },
  "hres-177": {
   "model": "claude-haiku-5-5",
   "one_sentence": "This House resolution sets procedural rules for floor debate on three joint resolutions that would disapprove of federal agency rules on appliance energy standards, rubber tire manufacturing emissions, and marine archaeological resources.",
@@ -2681,10 +2687,10 @@
   "short": "The bill reauthorizes the Snow Water Supply Forecasting Program of the Bureau of Reclamation through fiscal year 2031 and modifies it. It directs the Bureau to use, to the greatest extent practicable, technologies that integrate accurate, timely, and spatially complete snowpack measurements and models when setting water supply forecasts or allocations for federal water contractors. The program's framework would emphasize deploying such technologies, along with improving forecasts, linking measurements and modeling to forecasts in real time, and building partners' capacity to use them."
  },
  "s-2440": {
-  "basis": "title",
+  "basis": "summary",
   "model": "claude-haiku-5-5",
-  "one_sentence": "Directs the Secretary of Agriculture to transfer certain National Forest System land in Franklin County, Mississippi, to another party, along with other purposes not specified in the title.",
-  "short": "The bill would require the Secretary of Agriculture to convey specified National Forest System land located in Franklin County, Mississippi. The official title also mentions 'other purposes,' but no further provisions are described in the available material. No official summary is available, so the recipient of the land and the terms of the conveyance cannot be determined from the provided text."
+  "one_sentence": "The bill would direct the Forest Service to sell about 310.7 acres of Homochitto National Forest land in Franklin County, Mississippi, to a state-linked alliance for public recreation and wildlife habitat.",
+  "short": "The Forest Service would convey roughly 310.7 acres of the Homochitto National Forest in Franklin County, Mississippi, to the Scenic Rivers Development Alliance, a Mississippi state instrumentality. The alliance would pay fair market value in cash, cover closing costs, and must use the land for public recreation and fish and wildlife habitat, without reselling it to a private entity or subdividing it into residential lots. The alliance would also take on upkeep and dam safety responsibility for the Okhissa Lake Dam, while the Forest Service keeps certain road and trail easements and all subsurface rights. Sale proceeds would go to a federal fund for acquiring National Forest System land."
  },
  "s-2503": {
   "model": "claude-haiku-5-5",
@@ -2743,6 +2749,12 @@
   "model": "claude-haiku-5-5",
   "one_sentence": "The bill would automatically provide funding at prior-year rates when annual appropriations are not enacted before the fiscal year begins, to prevent a government shutdown.",
   "short": "If the appropriations bills for a fiscal year have not been enacted before that fiscal year starts, and no continuing appropriations are in effect, this bill would provide funding. The funding would be set at the rate of operations from the prior fiscal year. It would allow programs, projects, and activities funded in the preceding year to continue."
+ },
+ "s-282": {
+  "basis": "summary",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "Would let the Interior Department expand the Katahdin Woods and Waters National Monument in Maine by acquiring specified land, without using eminent domain, while keeping existing outdoor recreation and fiddlehead gathering allowed.",
+  "short": "The bill allows the Department of the Interior to acquire specified land to expand the Katahdin Woods and Waters National Monument in Maine, but bars the use of eminent domain for that purpose. On the newly acquired land, Interior must allow hunting, fishing, and other outdoor recreation that existed before the acquisition, and must generally allow noncommercial gathering of fiddlehead ferns, subject to limits that protect the monument's resources. The bill also requires public education with local communities and tribal governments about the land's natural and cultural history, permits noncommercial timber harvests and safety coordination with visitors, and allows Interior to acquire up to 10 acres nearby for visitor services and administration."
  },
  "s-284": {
   "model": "claude-haiku-5-5",
@@ -2854,6 +2866,12 @@
   "one_sentence": "The bill would give federal money to some people with bronze or catastrophic marketplace plans for their health savings accounts, change Medicaid and CHIP rules for certain noncitizens, and restrict coverage of gender-transition procedures.",
   "short": "For 2026 and 2027, the bill would have the Department of Health and Human Services deposit $1,000 or $1,500 a year into health savings accounts for eligible people aged 18 to 64 with bronze or catastrophic plans and income up to 700% of the federal poverty level. Starting in 2027, it would provide funds for cost-sharing reductions for some people with silver plans and allow anyone to enroll in a catastrophic plan. It would also lower the enhanced federal Medicaid matching rate for states that cover certain noncitizens who are not qualified aliens, make coverage during status verification optional, and bar exchange plans and federal Medicaid and CHIP payments from covering gender-transition procedures."
  },
+ "s-3467": {
+  "basis": "summary",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "This bill extends through fiscal year 2030 a federal grant program that helps states and tribes improve swimming pool and spa safety, such as preventing drownings and drain entrapment of small children.",
+  "short": "The bill reauthorizes the Pool Safely Grant Program through fiscal year 2030 and expands it along with related education and awareness activities. Grants go to states and tribes that have enacted certain pool and spa safety requirements, such as barriers to prevent drowning and drain entrapment of small children. The Consumer Product Safety Commission would prioritize grants in areas with many drowning or entrapment incidents, conduct outreach about the grants, and require recipients to report how they used the funds. The commission's annual report on the program would include information such as the number of applicants and an evaluation of the program's effectiveness."
+ },
  "s-356": {
   "model": "claude-haiku-5-5",
   "one_sentence": "This bill extends and modifies the Secure Rural Schools program, which makes payments to states and counties containing federal land for schools, roads, and related services.",
@@ -2889,6 +2907,12 @@
   "one_sentence": "The bill sets deadlines and new duties for the Justice Department's handling of death and disability benefit claims under the Public Safety Officers' Benefits program for injured or killed public safety officers and their survivors.",
   "short": "The bill requires the Bureau of Justice Assistance to tell claimants within 90 days of receiving a claim what information is missing, and generally to decide eligibility within 270 days of a completed claim. If a public agency does not provide requested information within 30 days, the bureau must use its subpoena authority to obtain it. The bill also requires ongoing outreach about the program, reporting on causes of claim delays, implementation of a 2024 Government Accountability Office report's recommendations, and an annual GAO audit of claims pending more than one year."
  },
+ "s-3923": {
+  "basis": "summary",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "The bill would extend and expand federal weather forecasting, monitoring, and research programs run by NOAA through fiscal year 2031.",
+  "short": "The bill reauthorizes through FY2031 several NOAA programs, including the U.S. Weather Research Program, the Integrated Ocean Observing System, and the VORTEX-USA tornado research experiment. It directs NOAA to set up programs to improve radar accuracy, forecasting in underserved areas, and coastal flood forecasting, and lets NOAA contract with private companies for weather data. The bill also calls for upgraded weather communication systems, precipitation and soil moisture forecasting efforts for agriculture and water management, research on harmful algal blooms, floods, droughts, landslides, and wildfires, and cybersecurity improvements for the U.S. Academic Research Fleet."
+ },
  "s-3971": {
   "model": "claude-haiku-5-5",
   "one_sentence": "The bill would extend and modify federal programs that give competitive research and development awards to small businesses, adding security risk reviews and other changes.",
@@ -2899,6 +2923,12 @@
   "model": "claude-haiku-5-5",
   "one_sentence": "The bill would require the President to impose visa and property sanctions on foreign persons who knowingly engage in or facilitate forced organ harvesting in China.",
   "short": "The bill requires the President to impose visa and property-blocking sanctions on foreign persons who knowingly and directly engage in or facilitate forced organ harvesting in China. Forced organ harvesting is defined as removing organs from a person through coercion, abduction, deception, fraud, or abuse of power or a position of vulnerability. The bill allows exceptions to the sanctions in certain circumstances related to national security or humanitarian assistance. The State Department must also report on China's organ transplant policies and practices, and the sanctions requirement ends five years after enactment."
+ },
+ "s-4035": {
+  "basis": "summary",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "The DEATH BETS Act would bar entities registered with the Commodity Futures Trading Commission from listing or accepting certain bets tied to terrorism, assassination, war, U.S. military operations, or deaths.",
+  "short": "The bill prohibits CFTC-registered entities from listing or accepting any agreement, contract, transaction, or swap that references terrorism, assassination, war, a U.S. Armed Forces military operation, or similar activity. It also bars contracts whose event, when listed, is reasonably expected to resolve mainly based on the death of an individual."
  },
  "s-432": {
   "basis": "summary",
@@ -2975,6 +3005,12 @@
   "model": "claude-haiku-5-5",
   "one_sentence": "The bill would authorize depositing specified interest payments into a water rights development fund for the Shoshone-Paiute Tribes of the Duck Valley Reservation.",
   "short": "The bill is a technical correction to the 2025 act concerning the Shoshone-Paiute Tribes of the Duck Valley Reservation water rights settlement. It authorizes the deposit of specified interest payments into the Shoshone-Paiute Tribes Water Rights Development Fund. The fund was established in 2009 under the settlement agreement for the tribes' water rights."
+ },
+ "s-5691": {
+  "basis": "summary",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "This bill would allow the Peace Corps name and logo to be used on death announcements, gravestones, plaques, and other grave markers for people who served as Peace Corps volunteers, officers, or employees.",
+  "short": "The bill authorizes the use of the Peace Corps name and logo on any death announcement, gravestone, plaque, or other grave marker for a person who served with the Peace Corps. Covered individuals include volunteers, officers, and employees of the agency. The summary provided does not describe any further conditions or procedures."
  },
  "s-5848": {
   "basis": "title",

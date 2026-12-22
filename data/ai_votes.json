@@ -4001,6 +4001,24 @@
   "plain": "The House voted 405 to 7 to accept the Senate's version of the Connected Vehicle Security Act. The measure would ban cars, related software, and vehicle connectivity hardware linked to China, Russia, Iran, or North Korea from being imported or sold in the U.S.",
   "v": 2
  },
+ "2026-381": {
+  "model": "claude-haiku-5-5",
+  "name": "Franklin County Forest Land Transfer",
+  "plain": "The House voted on whether to pass a bill that would sell about 310 acres of Homochitto National Forest land in Mississippi to a state-linked group for public recreation and wildlife habitat. The bill failed, 159 in favor to 173 against, under a process that required two-thirds support.",
+  "v": 2
+ },
+ "2026-382": {
+  "model": "claude-haiku-5-5",
+  "name": "Export Controls Modernization Act",
+  "plain": "The House voted 331 to 0 to pass the Export Controls Modernization Act, which was considered under a fast-track process that bars amendments and requires two-thirds support. Members of both parties voted in favor.",
+  "v": 2
+ },
+ "2026-383": {
+  "model": "claude-haiku-5-5",
+  "name": "Texas Wildfire Relief Payments Tax Treatment",
+  "plain": "The House voted on whether to accept the Senate's version of a bill treating payments from the Texas Smokehouse Creek and Windy Deuce wildfires as qualified wildfire relief. The measure failed, with 182 in favor and 150 against, short of the two-thirds needed under this process.",
+  "v": 2
+ },
  "2026-39": {
   "model": "claude-haiku-5-5",
   "name": "Rules for Two Spending Bills",
