@@ -1,10 +1,10 @@
 {
- "checked": "2026-12-19",
+ "checked": "2026-12-25",
  "compare": {
-  "earlier": "is",
-  "from_earlier": 0.762,
-  "kept": 0.873,
-  "later": "es",
+  "earlier": "es",
+  "from_earlier": 0.999,
+  "kept": 0.999,
+  "later": "enr",
   "verdict": "similar"
  },
  "review": false,
@@ -145,6 +145,75 @@
    ],
    "stage": "As passed by the Senate",
    "url": "https://www.govinfo.gov/content/pkg/BILLS-119s3923es/html/BILLS-119s3923es.htm"
+  },
+  {
+   "chars": 441712,
+   "code": "enr",
+   "full_text": true,
+   "parts": [
+    [
+     "Title I",
+     "REAUTHORIZATION OF THE WEATHER RESEARCH AND FORECASTING INNOVATION ACT OF 2017",
+     ""
+    ],
+    [
+     "Title II",
+     "ENHANCING FEDERAL WEATHER FORECASTING AND INNOVATION",
+     ""
+    ],
+    [
+     "Title III",
+     "COMMERCIAL WEATHER AND ENVIRONMENTAL OBSERVATIONS",
+     ""
+    ],
+    [
+     "Title IV",
+     "COMMUNICATING WEATHER TO THE PUBLIC",
+     ""
+    ],
+    [
+     "Title V",
+     "IMPROVING WEATHER INFORMATION FOR AGRICULTURE AND WATER MANAGEMENT",
+     ""
+    ],
+    [
+     "Title VI",
+     "HARMFUL ALGAL BLOOM AND HYPOXIA RESEARCH AND CONTROL",
+     ""
+    ],
+    [
+     "Title VII",
+     "FIRE READY NATION",
+     ""
+    ],
+    [
+     "Title VIII",
+     "PRECIPITATION ESTIMATES AND LANDSLIDE PREPAREDNESS",
+     ""
+    ],
+    [
+     "Title IX",
+     "IMPROVING CYBERSECURITY AND TELECOMMUNICATIONS FOR OCEANIC RESEARCH",
+     ""
+    ],
+    [
+     "Title X",
+     "INTEGRATED OCEAN OBSERVATION SYSTEM REAUTHORIZATION ACT OF",
+     ""
+    ],
+    [
+     "Title XI",
+     "OTHER AUTHORITIES",
+     ""
+    ]
+   ],
+   "sections": 87,
+   "short_titles": [
+    "Weather Research and Forecasting Innovation Reauthorization Act of 2026",
+    "Integrated Ocean Observation System Reauthorization Act of 2026"
+   ],
+   "stage": "As sent to the President",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119s3923enr/html/BILLS-119s3923enr.htm"
   }
  ]
 }

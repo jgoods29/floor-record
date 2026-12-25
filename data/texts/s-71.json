@@ -1,10 +1,10 @@
 {
- "checked": "2026-12-19",
+ "checked": "2026-12-25",
  "compare": {
-  "earlier": "is",
-  "from_earlier": 0.491,
-  "kept": 0.599,
-  "later": "es",
+  "earlier": "es",
+  "from_earlier": 0.884,
+  "kept": 0.94,
+  "later": "enr",
   "verdict": "similar"
  },
  "review": false,
@@ -32,6 +32,18 @@
    ],
    "stage": "As passed by the Senate",
    "url": "https://www.govinfo.gov/content/pkg/BILLS-119s71es/html/BILLS-119s71es.htm"
+  },
+  {
+   "chars": 4201,
+   "code": "enr",
+   "full_text": true,
+   "parts": [],
+   "sections": 2,
+   "short_titles": [
+    "Baby Changing on Board Act"
+   ],
+   "stage": "As sent to the President",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119s71enr/html/BILLS-119s71enr.htm"
   }
  ]
 }

@@ -1,10 +1,10 @@
 {
- "checked": "2026-12-19",
+ "checked": "2026-12-25",
  "compare": {
-  "earlier": "is",
-  "from_earlier": 0.963,
-  "kept": 0.936,
-  "later": "es",
+  "earlier": "es",
+  "from_earlier": 0.803,
+  "kept": 0.796,
+  "later": "enr",
   "verdict": "similar"
  },
  "review": false,
@@ -32,6 +32,31 @@
    ],
    "stage": "As passed by the Senate",
    "url": "https://www.govinfo.gov/content/pkg/BILLS-119s282es/html/BILLS-119s282es.htm"
+  },
+  {
+   "chars": 6412,
+   "code": "eah",
+   "full_text": true,
+   "parts": [],
+   "sections": 5,
+   "short_titles": [
+    "Katahdin Woods and Waters National Monument Access Act"
+   ],
+   "stage": "As changed and passed by the House",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119s282eah/html/BILLS-119s282eah.htm",
+   "whole": true
+  },
+  {
+   "chars": 6228,
+   "code": "enr",
+   "full_text": true,
+   "parts": [],
+   "sections": 5,
+   "short_titles": [
+    "Katahdin Woods and Waters National Monument Access Act"
+   ],
+   "stage": "As sent to the President",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119s282enr/html/BILLS-119s282enr.htm"
   }
  ]
 }

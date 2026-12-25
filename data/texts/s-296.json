@@ -1,10 +1,10 @@
 {
- "checked": "2026-12-19",
+ "checked": "2026-12-25",
  "compare": {
-  "earlier": "is",
-  "from_earlier": 0.853,
-  "kept": 0.753,
-  "later": "es",
+  "earlier": "es",
+  "from_earlier": 0.752,
+  "kept": 0.863,
+  "later": "enr",
   "verdict": "similar"
  },
  "review": false,
@@ -32,6 +32,18 @@
    ],
    "stage": "As passed by the Senate",
    "url": "https://www.govinfo.gov/content/pkg/BILLS-119s296es/html/BILLS-119s296es.htm"
+  },
+  {
+   "chars": 1995,
+   "code": "enr",
+   "full_text": true,
+   "parts": [],
+   "sections": 2,
+   "short_titles": [
+    "Finish the Arkansas Valley Conduit Act"
+   ],
+   "stage": "As sent to the President",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119s296enr/html/BILLS-119s296enr.htm"
   }
  ]
 }

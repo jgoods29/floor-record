@@ -1,10 +1,10 @@
 {
- "checked": "2026-12-19",
+ "checked": "2026-12-25",
  "compare": {
-  "earlier": "is",
-  "from_earlier": 0.83,
-  "kept": 0.663,
-  "later": "es",
+  "earlier": "es",
+  "from_earlier": 0.957,
+  "kept": 0.976,
+  "later": "enr",
   "verdict": "similar"
  },
  "review": false,
@@ -32,6 +32,18 @@
    ],
    "stage": "As passed by the Senate",
    "url": "https://www.govinfo.gov/content/pkg/BILLS-119s3467es/html/BILLS-119s3467es.htm"
+  },
+  {
+   "chars": 10823,
+   "code": "enr",
+   "full_text": true,
+   "parts": [],
+   "sections": 4,
+   "short_titles": [
+    "Virginia Graeme Baker Pool and Spa Safety Reauthorization Act"
+   ],
+   "stage": "As sent to the President",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119s3467enr/html/BILLS-119s3467enr.htm"
   }
  ]
 }

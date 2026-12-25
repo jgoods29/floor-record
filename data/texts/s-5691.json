@@ -1,10 +1,10 @@
 {
- "checked": "2026-12-19",
+ "checked": "2026-12-25",
  "compare": {
-  "earlier": "is",
-  "from_earlier": 0.842,
-  "kept": 0.759,
-  "later": "es",
+  "earlier": "es",
+  "from_earlier": 0.784,
+  "kept": 0.883,
+  "later": "enr",
   "verdict": "similar"
  },
  "review": false,
@@ -32,6 +32,18 @@
    ],
    "stage": "As passed by the Senate",
    "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5691es/html/BILLS-119s5691es.htm"
+  },
+  {
+   "chars": 2248,
+   "code": "enr",
+   "full_text": true,
+   "parts": [],
+   "sections": 2,
+   "short_titles": [
+    "Memorializing Peace Corps Service Act"
+   ],
+   "stage": "As sent to the President",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5691enr/html/BILLS-119s5691enr.htm"
   }
  ]
 }
