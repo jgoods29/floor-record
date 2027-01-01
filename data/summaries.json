@@ -1574,6 +1574,12 @@
   "one_sentence": "The Main Street Capital Access Act would loosen and modify federal banking rules on forming banks, regulatory oversight, bank mergers, and various asset-based requirements.",
   "short": "The bill gives new banks three years to meet certain capital requirements and lowers the leverage ratio for some rural community banks. It directs financial regulators to tailor their actions to each institution's risk and business model and to review regulations more often. It also eases bank merger rules, including allowing approval of some mergers without considering whether they would be noncompetitive or monopolistic, and raises asset thresholds so more firms are exempt from certain fees, reports, and approvals."
  },
+ "hr-7": {
+  "basis": "summary",
+  "model": "claude-haiku-5-5",
+  "one_sentence": "The bill would permanently bar federal funds from paying for abortions or health coverage that includes abortions, and would ban qualified health plans from covering abortions.",
+  "short": "The bill would make permanent a restriction, now typically added to yearly spending bills as the Hyde Amendment, on using federal funds for abortions, and would extend it to all federal funds and to the District of Columbia budget. It would also bar abortions in federal health care facilities and by federal employees. Exceptions would apply in cases of rape, incest, or when a physical condition endangers a woman's life. The bill would also prohibit qualified health plans from including abortion coverage."
+ },
  "hr-7006": {
   "model": "claude-haiku-5-5",
   "one_sentence": "This bill would provide fiscal year 2026 funding for federal financial services, general government, national security, and foreign affairs programs, including two of the twelve regular appropriations bills.",
